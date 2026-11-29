@@ -1,5 +1,5 @@
 {
-  "next": 27,
+  "next": 28,
   "posted": [
     {
       "idx": 98,
@@ -194,6 +194,13 @@
       "title": "Machine learning basics in 5 Minutes: What You Actually Need to Know",
       "media_id": "18126181957993596",
       "posted_at": "2026-11-29T17:13:42Z",
+      "type": "reel"
+    },
+    {
+      "idx": 27,
+      "title": "CS degree vs bootcamp in 5 Minutes: What You Actually Need to Know",
+      "media_id": "17949857052086253",
+      "posted_at": "2026-11-29T19:13:39Z",
       "type": "reel"
     }
   ],
