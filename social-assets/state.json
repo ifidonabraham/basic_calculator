@@ -1,5 +1,5 @@
 {
-  "next": 26,
+  "next": 27,
   "posted": [
     {
       "idx": 98,
@@ -187,6 +187,13 @@
       "title": "Relational databases and SQL in 5 Minutes: What You Actually Need to Know",
       "media_id": "18127812520936152",
       "posted_at": "2026-11-29T13:14:10Z",
+      "type": "reel"
+    },
+    {
+      "idx": 26,
+      "title": "Machine learning basics in 5 Minutes: What You Actually Need to Know",
+      "media_id": "18126181957993596",
+      "posted_at": "2026-11-29T17:13:42Z",
       "type": "reel"
     }
   ],
