@@ -1,5 +1,5 @@
 {
-  "next": 24,
+  "next": 25,
   "posted": [
     {
       "idx": 98,
@@ -173,6 +173,13 @@
       "title": "HTML and CSS evolution in 5 Minutes: What You Actually Need to Know",
       "media_id": "18577142503078237",
       "posted_at": "2026-11-29T06:14:44Z",
+      "type": "reel"
+    },
+    {
+      "idx": 24,
+      "title": "Networking basics (TCP/IP) in 5 Minutes: What You Actually Need to Know",
+      "media_id": "18102073286208173",
+      "posted_at": "2026-11-29T10:13:54Z",
       "type": "reel"
     }
   ],
