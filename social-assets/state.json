@@ -1,5 +1,5 @@
 {
-  "next": 29,
+  "next": 30,
   "posted": [
     {
       "idx": 98,
@@ -208,6 +208,13 @@
       "title": "Where Firewalls Actually Show Up in Real Tech Jobs",
       "media_id": "18106991642412148",
       "posted_at": "2026-11-30T06:14:33Z",
+      "type": "reel"
+    },
+    {
+      "idx": 29,
+      "title": "Where Git Actually Shows Up in Real Tech Jobs",
+      "media_id": "17921634573548767",
+      "posted_at": "2026-11-30T10:15:47Z",
       "type": "reel"
     }
   ],
