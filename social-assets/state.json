@@ -1,5 +1,5 @@
 {
-  "next": 28,
+  "next": 29,
   "posted": [
     {
       "idx": 98,
@@ -201,6 +201,13 @@
       "title": "CS degree vs bootcamp in 5 Minutes: What You Actually Need to Know",
       "media_id": "17949857052086253",
       "posted_at": "2026-11-29T19:13:39Z",
+      "type": "reel"
+    },
+    {
+      "idx": 28,
+      "title": "Where Firewalls Actually Show Up in Real Tech Jobs",
+      "media_id": "18106991642412148",
+      "posted_at": "2026-11-30T06:14:33Z",
       "type": "reel"
     }
   ],
