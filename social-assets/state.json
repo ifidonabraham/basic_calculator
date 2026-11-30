@@ -1,5 +1,5 @@
 {
-  "next": 30,
+  "next": 31,
   "posted": [
     {
       "idx": 98,
@@ -215,6 +215,13 @@
       "title": "Where Git Actually Shows Up in Real Tech Jobs",
       "media_id": "17921634573548767",
       "posted_at": "2026-11-30T10:15:47Z",
+      "type": "reel"
+    },
+    {
+      "idx": 30,
+      "title": "Where HTML and CSS evolution Actually Shows Up in Real Tech Jobs",
+      "media_id": "18114131165246418",
+      "posted_at": "2026-11-30T13:14:31Z",
       "type": "reel"
     }
   ],
