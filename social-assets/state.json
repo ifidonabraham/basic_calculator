@@ -1,5 +1,5 @@
 {
-  "next": 35,
+  "next": 36,
   "posted": [
     {
       "idx": 98,
@@ -250,6 +250,13 @@
       "title": "Where CS Degree vs Bootcamp Shows Up in Real Tech Jobs",
       "media_id": "18121717538046263",
       "posted_at": "2026-12-01T10:14:52Z",
+      "type": "reel"
+    },
+    {
+      "idx": 35,
+      "title": "The Research Behind Firewalls: What's Actually Changed",
+      "media_id": "17998129314028996",
+      "posted_at": "2026-12-01T13:14:46Z",
       "type": "reel"
     }
   ],
