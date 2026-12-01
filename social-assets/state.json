@@ -1,5 +1,5 @@
 {
-  "next": 33,
+  "next": 34,
   "posted": [
     {
       "idx": 98,
@@ -236,6 +236,13 @@
       "title": "Where SQL Shows Up in Real Tech Jobs",
       "media_id": "18659557666018902",
       "posted_at": "2026-11-30T19:14:12Z",
+      "type": "reel"
+    },
+    {
+      "idx": 33,
+      "title": "Where Machine Learning Basics Actually Shows Up in Real Tech Jobs",
+      "media_id": "18118580429028087",
+      "posted_at": "2026-12-01T06:14:51Z",
       "type": "reel"
     }
   ],
