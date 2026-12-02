@@ -1,5 +1,5 @@
 {
-  "next": 41,
+  "next": 42,
   "posted": [
     {
       "idx": 98,
@@ -292,6 +292,13 @@
       "title": "The Research Behind Machine learning basics: What's Actually Changed",
       "media_id": "17989141101102560",
       "posted_at": "2026-12-02T13:20:00Z",
+      "type": "reel"
+    },
+    {
+      "idx": 41,
+      "title": "The Research Behind CS degree vs bootcamp: What's Actually Changed",
+      "media_id": "18035508539879145",
+      "posted_at": "2026-12-02T17:14:57Z",
       "type": "reel"
     }
   ],
