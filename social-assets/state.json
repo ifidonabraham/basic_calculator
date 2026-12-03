@@ -1,5 +1,5 @@
 {
-  "next": 45,
+  "next": 46,
   "posted": [
     {
       "idx": 98,
@@ -320,6 +320,13 @@
       "title": "JavaScript frameworks: 2005 vs Today",
       "media_id": "18145244728627005",
       "posted_at": "2026-12-03T10:14:49Z",
+      "type": "reel"
+    },
+    {
+      "idx": 45,
+      "title": "DNS: 2005 vs Today",
+      "media_id": "18110277275531069",
+      "posted_at": "2026-12-03T13:14:35Z",
       "type": "reel"
     }
   ],
