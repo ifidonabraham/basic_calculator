@@ -1,0 +1,88 @@
+<!doctype html><meta charset=utf-8>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070b16;font-family:Inter,'DejaVu Sans',sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 40%,#1b2a55 0%,#070b16 70%)}
+#flash{position:absolute;inset:0;background:#ef4444;opacity:0}
+.big{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-3px;line-height:1}
+.cap{position:absolute;left:80px;right:80px;text-align:center;font-weight:800;font-size:70px;line-height:1.12}
+.cap b{color:#38bdf8}.cap r{color:#f87171}.cap g{color:#4ade80}
+#grid{position:absolute;left:140px;top:720px;width:800px;height:800px}
+.tile{position:absolute;width:220px;height:220px;border-radius:52px;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;box-shadow:0 20px 60px #0009}
+.tile .pw{position:absolute;bottom:-62px;left:-30px;right:-30px;text-align:center;font:700 30px 'DejaVu Sans Mono',monospace;color:#cbd5e1;white-space:nowrap}
+svg{position:absolute;left:0;top:0}
+.badge{position:absolute;left:50%;top:1600px;transform:translateX(-50%);background:#4ade80;color:#052e16;font-weight:900;font-size:56px;padding:22px 48px;border-radius:80px;white-space:nowrap}
+#handle{position:absolute;bottom:150px;left:0;right:0;text-align:center;font-size:38px;font-weight:700;color:#94a3b8}
+#prog{position:absolute;top:0;left:0;height:12px;background:linear-gradient(90deg,#38bdf8,#a78bfa)}
+.stamp{position:absolute;font-weight:900;font-size:44px;color:#f87171;border:6px solid #f87171;border-radius:16px;padding:6px 18px;transform:rotate(-12deg)}
+</style>
+<div id=bg></div><div id=flash></div>
+<div id=h1 class=big style="top:640px;font-size:150px;white-space:nowrap">1 password</div>
+<div id=h2 class=big style="top:860px;font-size:130px;color:#f87171;white-space:nowrap">every account</div>
+<div id=h3 class=cap style="top:1180px;color:#94a3b8;font-weight:700;font-size:56px">Here's how that goes wrong 👇</div>
+<div id=c1 class=cap style="top:330px">One site you use<br>gets <r>breached</r></div>
+<div id=c2 class=cap style="top:330px">Attackers try that same<br>login <r>everywhere else</r></div>
+<div id=c3 class=cap style="top:330px">It's called<br><r>credential stuffing</r></div>
+<div id=c4 class=cap style="top:330px;font-size:62px">The fix: a <g>password manager</g><br>One <g>unique</g> password per site</div>
+<div id=grid><svg id=lines width=800 height=800></svg></div>
+<div id=st class=stamp style="left:150px;top:640px">BREACHED</div>
+<div id=badge class=badge>+ turn on 2FA</div>
+<div id=e1 class=big style="top:640px;font-size:120px">Save this.</div>
+<div id=e2 class=cap style="top:860px;font-size:76px">Change your <b>reused</b><br>passwords tonight.</div>
+<div id=e3 class=cap style="top:1180px;font-size:52px;color:#94a3b8;font-weight:700">How many sites share<br>your password? 👀</div>
+<div id=handle>@ifidonabraham249</div>
+<div id=prog></div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);            // ease out cubic
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const win=(t,a,b,fi=.35,fo=.35)=>clamp((t-a)/fi)*clamp((b-t)/fo); // visible window
+const T=20.5;
+const apps=[['M','#ef4444'],['G','#3b82f6'],['B','#22c55e'],['S','#f59e0b'],['P','#a855f7'],['W','#14b8a6'],['N','#ec4899'],['A','#6366f1'],['D','#f97316']];
+const grid=$('grid');const tiles=[];
+const pwOld='hunter2', pwNew=['k9#Vq2!xLm','Rf7$wPz0Qe','b2N!t8Yh*u','Lq0@zX5mWc','e6&Tg1Kp9s','Zw3%nB7rUa','h8^Ds4Vj2y','Pm5*cQ9xLe','t1!Gy6Nb#k'];
+apps.forEach(([l,c],i)=>{const d=document.createElement('div');d.className='tile';d.innerHTML=l+'<div class=pw></div>';
+ d.style.left=(i%3)*290+'px';d.style.top=Math.floor(i/3)*290+'px';d.dataset.c=c;grid.appendChild(d);tiles.push(d)});
+const ln=$('lines');const centers=tiles.map((_,i)=>[(i%3)*290+110,Math.floor(i/3)*290+110]);
+const lines=tiles.map((_,i)=>{const p=document.createElementNS('http://www.w3.org/2000/svg','line');p.setAttribute('stroke','#f87171');p.setAttribute('stroke-width','10');p.setAttribute('stroke-linecap','round');ln.appendChild(p);return p});
+const order=[1,2,3,5,4,6,7,8];
+function typed(s,p){return s.slice(0,Math.round(s.length*clamp(p)))}
+window.render=t=>{
+ $('prog').style.width=clamp(t/T)*100+'%';
+ // background pulse on beats (100bpm)
+ const beat=(t%0.6)/0.6;$('bg').style.transform='scale('+(1+0.03*Math.exp(-beat*6))+')';
+ // HOOK 0-3
+ let a=win(t,0,3,.01,.3);const h1=back((t-0.0)/0.5),h2=back((t-0.7)/0.5);
+ $('h1').style.opacity=a*clamp(t/0.15);$('h1').style.transform=`scale(${0.4+0.6*h1})`;
+ $('h2').style.opacity=a*clamp((t-0.7)/0.15);$('h2').style.transform=`scale(${0.4+0.6*h2}) rotate(${-4*(1-eo((t-0.7)/0.6))}deg)`;
+ $('h3').style.opacity=a*clamp((t-1.6)/0.3);$('h3').style.transform=`translateY(${40*(1-eo((t-1.6)/0.5))}px)`;
+ $('flash').style.opacity=0.35*Math.exp(-Math.max(0,t-0.7)*8)*(t>0.7?1:0)+0.5*Math.exp(-Math.max(0,t-3.9)*7)*(t>3.9?1:0);
+ // captions
+ [['c1',3,6.8],['c2',6.8,10.6],['c3',10.6,13.2],['c4',13.2,17.4]].forEach(([id,s,e])=>{const v=win(t,s,e,.3,.25);
+  $(id).style.opacity=v;$(id).style.transform=`translateY(${50*(1-eo((t-s)/.45))}px)`});
+ // grid in 3-17.4
+ const g=win(t,3,17.4,.4,.3);grid.style.opacity=g;
+ grid.style.transform=`scale(${0.85+0.15*eo((t-3)/0.6)})`+(t>3.9&&t<4.4?` translateX(${Math.sin(t*90)*14*(4.4-t)}px)`:'');
+ tiles.forEach((d,i)=>{const pop=back((t-3-i*0.06)/0.45);d.style.transform=`scale(${clamp(pop,0,1.2)})`;
+  let col=d.dataset.c, pw='';
+  const hit = i==0 ? 3.9 : 6.9 + order.indexOf(i)*0.32;
+  const fixed = 13.6 + i*0.28;
+  if(t<fixed){ if(t>=3.4) pw=pwOld; if(t>=hit) col='#7f1d1d'; d.style.outline=t>=hit?'8px solid #f87171':'none'}
+  else { col='#14532d'; d.style.outline='8px solid #4ade80'; pw=typed(pwNew[i],(t-fixed)/0.5)}
+  d.style.background=col; d.querySelector('.pw').textContent=pw;
+  d.querySelector('.pw').style.color=t>=fixed?'#86efac':(t>=hit?'#fca5a5':'#cbd5e1');
+ });
+ // attack lines from tile0
+ lines.forEach((p,i)=>{if(i==0)return;const s=6.9+order.indexOf(i)*0.32-0.3;const k=eo((t-s)/0.3)*(t<13.4?1:0);
+  const [x0,y0]=centers[0],[x1,y1]=centers[i];p.setAttribute('x1',x0);p.setAttribute('y1',y0);
+  p.setAttribute('x2',x0+(x1-x0)*k);p.setAttribute('y2',y0+(y1-y0)*k);p.style.opacity=k>0?0.85*win(t,s,13.4,.05,.3):0});
+ // stamp
+ const sv=win(t,3.9,6.8,.01,.3);$('st').style.opacity=sv;$('st').style.transform=`rotate(-12deg) scale(${1+1.5*(1-eo((t-3.9)/0.25))})`;
+ // badge
+ const bv=win(t,15.8,17.4,.01,.25);$('badge').style.opacity=bv;$('badge').style.transform=`translateX(-50%) scale(${back((t-15.8)/0.4)})`;
+ // end 17.4+
+ [['e1',17.5],['e2',17.9],['e3',18.6]].forEach(([id,s])=>{$(id).style.opacity=clamp((t-s)/0.3);$(id).style.transform=`translateY(${40*(1-eo((t-s)/0.45))}px) scale(${id=='e1'?0.7+0.3*back((t-s)/0.45):1})`});
+};
+window.render(0);
+</script>
