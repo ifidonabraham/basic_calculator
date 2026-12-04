@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;background:#0b1220;color:#f1f5f9;font-family:Inter,'DejaVu Sans',sans-serif;overflow:hidden}
+.bar{position:absolute;top:0;left:0;height:14px;background:#38bdf8}
+.tag{position:absolute;top:210px;left:90px;border:3px solid #38bdf8;color:#38bdf8;border-radius:50px;padding:14px 30px;font-weight:800;font-size:34px}
+.cap{position:absolute;top:330px;left:90px;right:90px;font-size:74px;font-weight:800;line-height:1.1}
+.term{position:absolute;top:640px;left:60px;right:60px;background:#111a2e;border-radius:28px;padding:30px 36px;border:2px solid #1e2b47}
+pre{margin:0;font:600 40px/1.5 'DejaVu Sans Mono',monospace;color:#e2e8f0;min-height:190px}.k{color:#c084fc}.s{color:#86efac}.n{color:#fbbf24}
+table{position:absolute;top:1010px;left:60px;width:960px;border-collapse:separate;border-spacing:0 12px;font-size:42px}
+th{text-align:left;color:#94a3b8;padding:8px 30px;font-size:34px}
+td{background:#111a2e;padding:24px 30px;border-top:2px solid #1e2b47;border-bottom:2px solid #1e2b47}td:first-child{border-left:2px solid #1e2b47;border-radius:20px 0 0 20px}td:last-child{border-right:2px solid #1e2b47;border-radius:0 20px 20px 0}
+tr.row{opacity:0;transform:translateY(40px);transition:all .6s}tr.row.on{opacity:1;transform:none}tr.row.hit td{background:#0c4a6e;border-color:#38bdf8}
+.cur{display:inline-block;width:20px;height:44px;background:#38bdf8;vertical-align:-8px;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.end{position:absolute;inset:0;background:#0b1220;display:flex;flex-direction:column;justify-content:center;padding:90px;opacity:0;transition:opacity .6s}
+.end h1{font-size:92px;line-height:1.1;margin:0 0 40px}.end p{font-size:44px;color:#38bdf8;font-weight:700;margin:0}
+.handle{position:absolute;left:90px;bottom:200px;font-size:36px;font-weight:700;color:#94a3b8}
+</style><div class=bar id=bar></div><div class=tag id=tag></div><div class=cap id=cap></div>
+<div class=term><pre id=code></pre></div><table id=tb></table><div class=handle>@ifidonabraham249</div>
+<div class=end id=end><h1 id=q></h1><p>@ifidonabraham249</p></div>
+<script>
+const S=window.SPEC,sleep=ms=>new Promise(r=>setTimeout(r,ms));tag.textContent=S.tag.toUpperCase();cap.textContent=S.cap;
+const t0=Date.now();setInterval(()=>{bar.style.width=Math.min(100,(Date.now()-t0)/1000/S.total*100)+'%'},50);
+const hi=s=>s.replace(/\b(SELECT|FROM|WHERE|ORDER BY|DESC|LIMIT)\b/g,'<span class=k>$1</span>').replace(/'[^']*'/g,m=>'<span class=s>'+m+'</span>').replace(/\b(\d+)\b/g,'<span class=n>$1</span>');
+(async()=>{await sleep(1500);let cur='';for(const ch of S.sql){cur+=ch;code.innerHTML=hi(cur)+'<span class=cur></span>';await sleep(45)}
+ await sleep(900);tb.innerHTML='<tr>'+S.cols.map(c=>'<th>'+c+'</th>').join('')+'</tr>';
+ for(const r of S.rows){const tr=document.createElement('tr');tr.className='row'+(r.hit?' hit':'');tr.innerHTML=r.v.map(x=>'<td>'+x+'</td>').join('');tb.appendChild(tr);await sleep(120);tr.classList.add('on');await sleep(900)}
+ await sleep(2500);q.textContent=S.question;end.style.opacity=1;await sleep(3000);window.DONE=true})();
+</script>

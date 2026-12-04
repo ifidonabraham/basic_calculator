@@ -5,7 +5,7 @@ sys.path.insert(0,os.path.dirname(__file__))
 from make_video import make_music
 from playwright.sync_api import sync_playwright
 spec=json.load(open(sys.argv[1]));out=sys.argv[2]
-work=tempfile.mkdtemp();page_path=os.path.join(os.path.dirname(os.path.abspath(__file__)),"anim_page.html")
+work=tempfile.mkdtemp();page_path=os.path.join(os.path.dirname(os.path.abspath(__file__)),spec.get("page","anim_page.html"))
 with sync_playwright() as p:
     b=p.chromium.launch();ctx=b.new_context(viewport={"width":1080,"height":1920},record_video_dir=work,record_video_size={"width":1080,"height":1920})
     pg=ctx.new_page();pg.add_init_script("window.SPEC="+json.dumps(spec));pg.goto("file://"+page_path)

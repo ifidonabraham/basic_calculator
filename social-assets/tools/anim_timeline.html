@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;background:#0b1220;color:#f1f5f9;font-family:Inter,'DejaVu Sans',sans-serif;overflow:hidden}
+.bar{position:absolute;top:0;left:0;height:14px;background:#38bdf8}
+.tag{position:absolute;top:210px;left:90px;border:3px solid #38bdf8;color:#38bdf8;border-radius:50px;padding:14px 30px;font-weight:800;font-size:34px}
+.year{position:absolute;top:330px;left:90px;font-size:210px;font-weight:900;color:#38bdf8;letter-spacing:-4px;line-height:1}
+.line{position:absolute;left:150px;top:580px;width:8px;height:0;background:#38bdf8;border-radius:4px;transition:height 1.2s}
+.card{position:absolute;left:200px;right:70px;background:#111a2e;border:2px solid #1e2b47;border-radius:28px;padding:34px 40px;opacity:0;transform:translateX(120px);transition:all .7s cubic-bezier(.2,.9,.3,1)}
+.card.on{opacity:1;transform:none}.card h2{margin:0 0 10px;font-size:50px}.card p{margin:0;font-size:38px;line-height:1.3;color:#cbd5e1}
+.dot{position:absolute;left:138px;width:32px;height:32px;border-radius:50%;background:#0b1220;border:8px solid #38bdf8;opacity:0;transition:opacity .4s}.dot.on{opacity:1}
+.end{position:absolute;inset:0;background:#0b1220;display:flex;flex-direction:column;justify-content:center;padding:90px;opacity:0;transition:opacity .6s}
+.end h1{font-size:92px;line-height:1.1;margin:0 0 40px}.end p{font-size:44px;color:#38bdf8;font-weight:700;margin:0}
+.handle{position:absolute;left:90px;bottom:200px;font-size:36px;font-weight:700;color:#94a3b8}
+</style><div class=bar id=bar></div><div class=tag id=tag></div><div class=year id=year></div><div class=line id=line></div><div id=box></div><div class=handle>@ifidonabraham249</div>
+<div class=end id=end><h1 id=q></h1><p>@ifidonabraham249</p></div>
+<script>
+const S=window.SPEC,sleep=ms=>new Promise(r=>setTimeout(r,ms));tag.textContent=S.tag.toUpperCase();
+const t0=Date.now();setInterval(()=>{bar.style.width=Math.min(100,(Date.now()-t0)/1000/S.total*100)+'%'},50);
+async function tick(a,b){const n=18;for(let i=0;i<=n;i++){year.textContent=Math.round(a+(b-a)*i/n);await sleep(40)}}
+(async()=>{year.textContent=S.items[0].year;await sleep(900);let prev=+S.items[0].year;
+ for(let i=0;i<S.items.length;i++){const it=S.items[i];const y=620+i*250;
+  if(i>0){await tick(prev,+it.year);}prev=+it.year;
+  line.style.height=(y+40-580)+'px';
+  const d=document.createElement('div');d.className='dot';d.style.top=(y+34)+'px';box.appendChild(d);
+  const c=document.createElement('div');c.className='card';c.style.top=y+'px';c.innerHTML='<h2>'+it.title+'</h2><p>'+it.text+'</p>';box.appendChild(c);
+  await sleep(300);d.classList.add('on');c.classList.add('on');await sleep(it.hold||3600)}
+ q.textContent=S.question;end.style.opacity=1;await sleep(3000);window.DONE=true})();
+</script>
