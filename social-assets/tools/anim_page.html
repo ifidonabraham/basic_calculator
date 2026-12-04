@@ -1,0 +1,43 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=1080">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;background:#0b1220;color:#f1f5f9;font-family:Inter,'DejaVu Sans',sans-serif;overflow:hidden}
+.bar{position:absolute;top:0;left:0;height:14px;background:#38bdf8;width:0}
+.tag{position:absolute;top:210px;left:90px;border:3px solid #38bdf8;color:#38bdf8;border-radius:50px;padding:14px 30px;font-weight:800;font-size:34px;letter-spacing:1px}
+.cap{position:absolute;top:340px;left:90px;right:90px;font-size:76px;font-weight:800;line-height:1.1;transition:opacity .4s,transform .4s}
+.term{position:absolute;top:760px;left:60px;right:60px;background:#111a2e;border-radius:28px;padding:30px 36px 40px;box-shadow:0 30px 80px #0008;border:2px solid #1e2b47}
+.dots span{display:inline-block;width:20px;height:20px;border-radius:50%;margin-right:12px}
+pre{margin:22px 0 0;font:600 40px/1.45 'DejaVu Sans Mono',monospace;white-space:pre;color:#e2e8f0;min-height:620px}
+.k{color:#c084fc}.f{color:#38bdf8}.s{color:#86efac}.c{color:#94a3b8}.n{color:#fbbf24}
+.out{margin-top:10px;font:700 42px/1.5 'DejaVu Sans Mono',monospace;color:#86efac;min-height:130px}
+.cur{display:inline-block;width:20px;height:44px;background:#38bdf8;vertical-align:-8px;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.handle{position:absolute;left:90px;bottom:200px;font-size:36px;font-weight:700;color:#94a3b8}
+.end{position:absolute;inset:0;background:#0b1220;display:flex;flex-direction:column;justify-content:center;padding:90px;opacity:0;transition:opacity .6s}
+.end h1{font-size:92px;line-height:1.1;margin:0 0 40px}.end p{font-size:44px;color:#38bdf8;font-weight:700;margin:0}
+.hl{background:#38bdf822;border-radius:8px}
+</style>
+<div class=bar id=bar></div><div class=tag id=tag></div><div class=cap id=cap></div>
+<div class=term><div class=dots><span style=background:#f87171></span><span style=background:#fbbf24></span><span style=background:#4ade80></span></div><pre id=code></pre><div class=out id=out></div></div>
+<div class=handle>@ifidonabraham249</div>
+<div class=end id=end><h1 id=q></h1><p>@ifidonabraham249</p></div>
+<script>
+const SPEC=window.SPEC;
+document.getElementById('tag').textContent=SPEC.tag.toUpperCase();
+const cap=document.getElementById('cap'),code=document.getElementById('code'),out=document.getElementById('out');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function setCap(t){cap.style.opacity=0;cap.style.transform='translateY(14px)';setTimeout(()=>{cap.textContent=t;cap.style.opacity=1;cap.style.transform='none'},350)}
+function hi(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+ .replace(/\b(class|def|return|import|from|for|in|if|else|print|self)\b/g,m=>m=='print'?'<span class=f>print</span>':(m=='self'?'<span class=n>self</span>':'<span class=k>'+m+'</span>'))
+ .replace(/(&quot;|")([^"]*)(")/g,'<span class=s>"$2"</span>').replace(/(#.*)$/gm,'<span class=c>$1</span>')}
+let cur="";async function type(text,cps){for(const ch of text){cur+=ch;code.innerHTML=hi(cur)+"<span class=cur></span>";await sleep(1000/cps)}}
+const total=SPEC.total;const t0=Date.now();
+setInterval(()=>{document.getElementById('bar').style.width=Math.min(100,(Date.now()-t0)/1000/total*100)+'%'},50);
+(async()=>{
+ setCap(SPEC.steps[0].cap);await sleep(2200);
+ for(let i=0;i<SPEC.steps.length;i++){const s=SPEC.steps[i];
+  if(i>0){setCap(s.cap);await sleep(700)}
+  if(s.code)await type(s.code,s.cps||28);
+  if(s.out){for(const l of s.out){out.innerHTML+=l+'<br>';await sleep(700)}}
+  await sleep(s.hold||1200)}
+ const e=document.getElementById('end');document.getElementById('q').textContent=SPEC.question;e.style.opacity=1;await sleep(3200);window.DONE=true;
+})();
+</script>
