@@ -1,4 +1,4 @@
-"""Render a 1080x1920 silent text Reel (H.264 + silent AAC) from a JSON spec.
+"""Render a 1080x1920 text Reel with music (H.264 + synthesized music AAC) from a JSON spec.
 
 Usage: python3 make_video.py spec.json OUT.mp4
 
@@ -21,6 +21,33 @@ BG, PANEL, ACCENT, TEXT, MUTED = "#0b1220", "#111a2e", "#38bdf8", "#f1f5f9", "#9
 FD = "/usr/share/fonts/opentype/inter/"
 PAD = 90
 TOP_SAFE, BOTTOM_SAFE = 220, 1620  # keep text clear of Reels UI
+
+
+def make_music(path, secs, sr=44100):
+    """Original synthesized background bed: soft pad + gentle pulse + chime on each beat."""
+    import numpy as np, wave
+    t = np.arange(int(secs * sr)) / sr
+    chords = [(220.0, 277.18, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66), (164.81, 207.65, 246.94)]
+    seg = 4.0
+    pad = np.zeros_like(t)
+    for k, ch in enumerate(chords * int(secs // 16 + 2)):
+        a, b = k * seg, (k + 1) * seg
+        m = (t >= a) & (t < b)
+        if not m.any():
+            continue
+        tt = t[m]
+        env = np.minimum(1, (tt - a) / 0.8) * np.minimum(1, (b - tt) / 0.8)
+        pad[m] += env * sum(np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt) for f in ch) / 3
+    beat = 60 / 100
+    ph = (t % beat)
+    kick = np.sin(2 * np.pi * (55 + 90 * np.exp(-ph * 30)) * ph) * np.exp(-ph * 9) * ((np.floor(t / beat) % 2) == 0)
+    hat = np.random.RandomState(1).randn(len(t)) * np.exp(-((t % (beat / 2)) * 60)) * 0.15
+    mix = 0.35 * pad + 0.45 * kick + 0.2 * hat
+    mix *= np.minimum(1, t / 0.5) * np.minimum(1, (secs - t) / 1.0)
+    mix = np.tanh(mix * 0.9) * 0.55
+    pcm = (mix * 32767).astype("<i2")
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
 
 
 def font(name, size):
@@ -141,7 +168,10 @@ def build(spec, out_mp4, keep_pngs=None):
     silent = os.path.join(work, "all.mp4")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent])
     tmp = out_mp4 + ".part.mp4"
-    run(["ffmpeg", "-y", "-i", silent, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+    total = sum(i[3] for i in items)
+    wav = os.path.join(work, "music.wav")
+    make_music(wav, total + 1)
+    run(["ffmpeg", "-y", "-i", silent, "-i", wav,
          "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
          "-shortest", "-movflags", "+faststart", tmp])
     os.rename(tmp, out_mp4)
