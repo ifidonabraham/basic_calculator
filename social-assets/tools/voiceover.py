@@ -6,9 +6,11 @@ compression) and placed at its start time."""
 import json, subprocess, sys, tempfile, os, wave
 import numpy as np
 SR = 44100
-CHAR = ("highpass=f=90,equalizer=f=3000:t=q:w=1:g=4,"
-        "chorus=0.7:0.9:22:0.2:0.25:1.5,aecho=0.8:0.5:30:0.1,"
-        "acompressor=threshold=-20dB:ratio=4:attack=5:release=80,volume=2.2")
+CHAR = ("highpass=f=85,lowpass=f=7600,"
+        "equalizer=f=180:t=q:w=1:g=2.5,equalizer=f=450:t=q:w=1.2:g=-2,"
+        "equalizer=f=2800:t=q:w=1:g=3.5,equalizer=f=6000:t=q:w=1:g=-2,"
+        "aecho=0.9:0.4:18|29:0.10|0.06,"
+        "acompressor=threshold=-22dB:ratio=3.5:attack=4:release=90:makeup=2,volume=1.8")
 
 def dur(p):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p]))
@@ -23,7 +25,8 @@ def main():
                                "-af","silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",raw])
         d = dur(raw); win = max(.4, b - a - .05)
         tempo = min(1.45, max(1.0, d / win)) * 1.05   # a little brisk, like a host
-        pitch = 0.94                                   # slightly deeper character
+        # friendly host: a touch brighter, with line-to-line melody so it is not monotone
+        pitch = 1.03 + (0.03, -0.01, 0.015, -0.02)[i % 4] + (0.05 if text.strip().endswith("?") else 0)
         fx = f"{w}/f{i}.wav"
         subprocess.check_call(["ffmpeg","-y","-loglevel","error","-i",raw,"-af",
             f"aresample={SR},asetrate={SR*pitch},aresample={SR},atempo={tempo/pitch:.3f},{CHAR}","-ac","1","-ar",str(SR),fx])

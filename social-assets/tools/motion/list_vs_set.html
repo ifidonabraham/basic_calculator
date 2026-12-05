@@ -2,14 +2,20 @@
 <style>
 *{box-sizing:border-box;margin:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-family:Inter,'DejaVu Sans',sans-serif;color:#fff}
-#bg{position:absolute;inset:-100px;background:radial-gradient(700px 700px at 30% 30%,#3b1f7a88,transparent 70%),radial-gradient(800px 800px at 75% 75%,#1e3a8a77,transparent 70%),#0d0a1f}
-#gridbg{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 2px,transparent 2px),linear-gradient(90deg,#ffffff08 2px,transparent 2px);background-size:90px 90px}
-.top{position:absolute;top:50px;left:60px;right:60px;display:flex;justify-content:space-between;font-weight:800;font-size:28px;letter-spacing:3px;color:#a5b4fc99}
-.top .bin{color:#38bdf8aa;font-family:'DejaVu Sans Mono',monospace;letter-spacing:1px}
+#bg{position:absolute;inset:-200px;background:linear-gradient(160deg,#5b21b6 0%,#7c3aed 28%,#4f46e5 55%,#2563eb 78%,#0891b2 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75}
+#tint{position:absolute;inset:0;opacity:0}
+#gridbg{position:absolute;inset:0;background-image:linear-gradient(#ffffff10 2px,transparent 2px),linear-gradient(90deg,#ffffff10 2px,transparent 2px);background-size:90px 90px;mask-image:radial-gradient(900px 1300px at 50% 45%,#000 40%,transparent 100%)}
+#vig{position:absolute;inset:0;background:radial-gradient(1200px 1700px at 50% 45%,transparent 55%,#0b0420aa 100%)}
+.pt{position:absolute;font:700 34px 'DejaVu Sans Mono',monospace;color:#ffffff}
+#cap{text-shadow:0 4px 0 #1e1b4b,0 0 30px #1e1b4b}
+.top{position:absolute;top:50px;left:60px;right:60px;display:flex;justify-content:space-between;font-weight:800;font-size:28px;letter-spacing:3px;color:#e0e7ffcc}
+.top .bin{color:#a5f3fc;font-family:'DejaVu Sans Mono',monospace;letter-spacing:1px}
 #title{position:absolute;top:110px;left:0;right:0;text-align:center;font-size:44px;font-weight:800}
-#title span{color:#c084fc}
+#title span{color:#fde047}
+#title{text-shadow:0 3px 12px #1e1b4b88}
 #prog{position:absolute;top:0;left:0;height:8px;background:linear-gradient(90deg,#38bdf8,#c084fc)}
-.win{position:absolute;left:70px;right:70px;background:#0b0f1fdd;border:2px solid #ffffff1a;border-radius:24px;box-shadow:0 30px 80px #000a;overflow:hidden}
+.win{position:absolute;left:70px;right:70px;background:#0b1020f0;border:2px solid #ffffff1a;border-radius:24px;box-shadow:0 30px 80px #000a;overflow:hidden}
 .win .bar{height:64px;background:#ffffff0a;display:flex;align-items:center;padding:0 26px;gap:12px;font:600 26px 'DejaVu Sans Mono',monospace;color:#94a3b8}
 .dot{width:18px;height:18px;border-radius:50%}
 .win pre{font:600 36px/1.7 'DejaVu Sans Mono',monospace;padding:18px 30px 24px;color:#e2e8f0}
@@ -24,15 +30,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
 #cap .w{display:inline-block;margin:0 10px;padding:0 10px;border-radius:12px}
 #cap .w.on{background:#facc15;color:#111;transform:scale(1.08)}
 .box{position:absolute;width:120px;height:120px;border-radius:20px;border:4px solid #334155;background:#0f172acc;display:flex;align-items:center;justify-content:center;font:800 34px 'DejaVu Sans Mono',monospace;color:#cbd5e1}
-.lbl{position:absolute;font:700 30px 'DejaVu Sans Mono',monospace;color:#64748b}
+.lbl{position:absolute;font:700 30px 'DejaVu Sans Mono',monospace;color:#e0e7ff;text-shadow:0 2px 8px #1e1b4b}
 #handle{position:absolute;right:70px;top:182px;transform:scale(.8);transform-origin:right;display:flex;align-items:center;gap:14px;font-weight:800;font-size:28px;letter-spacing:2px;color:#e2e8f0cc}
 .ig{width:44px;height:44px;border:5px solid #fff;border-radius:13px;position:relative}.ig:after{content:'';position:absolute;inset:8px;border:5px solid #fff;border-radius:50%}
 #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 
 #bot{position:absolute;width:260px;height:312px;left:0;top:0;z-index:5}
-#bot svg{overflow:visible}
+#bot svg{overflow:visible;filter:drop-shadow(0 0 4px #fff) drop-shadow(0 14px 22px #1e1b4b99)}
 </style>
-<div id=bg></div><div id=gridbg></div>
+<div id=bg></div><div id=b1 class=blob style="width:700px;height:700px;background:#ec4899"></div><div id=b2 class=blob style="width:800px;height:800px;background:#22d3ee"></div><div id=b3 class=blob style="width:600px;height:600px;background:#a855f7"></div><div id=tint></div><div id=gridbg></div><div id=parts></div><div id=vig></div>
 <div class=top><span>BINARY UNDERSTANDING</span><span class=bin id=binc>01000010</span></div>
 <div id=title>Python: <span>Interview Question</span></div>
 
@@ -49,7 +55,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
  <div class=win id=w1 style="top:250px"><div class=bar><i class=dot style=background:#f87171></i><i class=dot style=background:#fbbf24></i><i class=dot style=background:#4ade80></i>&nbsp; main.py</div>
  <pre><span class=ln id=l1><span class=n>1</span>banned = [<span class=s>"ana"</span>, <span class=s>"bo"</span>, ...]</span><span class=ln id=l2><span class=n>2</span><span class=k>if</span> user <span class=k>in</span> banned:  <span class=c># O(n)</span></span></pre></div>
  <div id=row></div>
- <div class=hook id=cnt style="top:1180px;font-size:54px;color:#94a3b8"></div>
+ <div class=hook id=cnt style="top:1180px;font-size:58px;color:#fff;text-shadow:0 4px 16px #1e1b4b"></div>
 </div>
 
 <!-- scene 3 set -->
@@ -58,7 +64,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
  <pre><span class=ln id=m1><span class=n>1</span>banned = <span class=f>set</span>(banned_list)</span><span class=ln id=m2><span class=n>2</span><span class=k>if</span> user <span class=k>in</span> banned:  <span class=c># O(1) avg</span></span></pre></div>
  <div id=buckets></div>
  <div class=box id=key style="width:auto;padding:0 26px;height:84px;border-color:#4ade80;color:#86efac;font-size:32px">"zed"</div>
- <div class=lbl id=hashlbl style="color:#c084fc;font-size:34px">hash("zed") % 8 = 5</div>
+ <div class=lbl id=hashlbl style="color:#fde047;font-size:34px">hash("zed") % 8 = 5</div>
 </div>
 
 <!-- end -->
@@ -106,7 +112,7 @@ const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(
 const win=(t,a,b,fi=.3,fo=.3)=>clamp((t-a)/fi)*clamp((b-t)/fo);
 const T=window.TOTAL=33;
 // caption script: [start, end, text]  (words spread across the span, weighted by length)
-const LINES=[[0.2,1.3,"This one line",1.36],[1.3,2.6,"of Python code",2.57],[2.6,4.2,"could be slowing you down",4.16],[4.4,5.6,"Here's why",5.27],[5.6,6.8,"Checking a list",6.63],[6.8,8.2,"means Python looks",8.23],[8.2,9.6,"at every item",9.41],[9.6,11.4,"one by one, in order",10.94],[11.6,12.9,"Ten items? Fine",12.94],[12.9,14.4,"A million items?",14.10],[14.4,16.6,"Up to a million checks",15.96],[16.9,18.2,"The fix?",17.74],[18.2,19.4,"Make it a set",18.99],[19.4,21.0,"Python hashes the value",21.03],[21.0,22.4,"picks a bucket",22.01],[22.4,24.2,"and jumps straight to it",23.97],[24.4,25.9,"Average constant time",25.93],[25.9,27.4,"no matter the size",27.37],[27.4,29.4,"Same answer. Way faster",29.37],[29.6,31.4,"Follow Binary Understanding",31.42],[31.4,33,"for more",32.27]];
+const LINES=[[0.2,1.3,"This one line",1.34],[1.3,2.6,"of Python code",2.55],[2.6,4.2,"could be slowing you down",4.12],[4.4,5.6,"Here's why",5.24],[5.6,6.8,"Checking a list",6.59],[6.8,8.2,"means Python looks",8.20],[8.2,9.6,"at every item",9.37],[9.6,11.4,"one by one, in order",10.92],[11.6,12.9,"Ten items? Fine",12.93],[12.9,14.4,"A million items?",14.04],[14.4,16.6,"Up to a million checks",15.92],[16.9,18.2,"The fix?",17.69],[18.2,19.4,"Make it a set",18.94],[19.4,21.0,"Python hashes the value",21.00],[21.0,22.4,"picks a bucket",21.98],[22.4,24.2,"and jumps straight to it",23.97],[24.4,25.9,"Average constant time",25.89],[25.9,27.4,"no matter the size",27.34],[27.4,29.4,"Same answer. Way faster",29.34],[29.6,31.4,"Follow Binary Understanding",31.40],[31.4,33,"for more",32.23]];
 const WORDS=[];LINES.forEach(([a,b,s,se],li)=>{const ws=s.split(' ');const tot=ws.reduce((x,w)=>x+w.length+2,0);let acc=a;
  ws.forEach(w=>{const d=((se||b)-a)*(w.length+2)/tot;WORDS.push({w,a:acc,b:acc+d,li});acc+=d})});
 let lastLine=-1;
@@ -120,7 +126,6 @@ for(let i=0;i<8;i++){const l=document.createElement('div');l.className='lbl';l.t
 function setOp(el,v,dy=0,sc=1){el.style.opacity=v;el.style.transform=`translateY(${dy}px) scale(${sc})`}
 window.render=t=>{
  $('prog').style.width=clamp(t/T)*100+'%';
- $('bg').style.transform=`translate(${Math.sin(t*.4)*40}px,${Math.cos(t*.3)*40}px)`;
  $('binc').textContent=(Math.floor(t*4)%256).toString(2).padStart(8,'0');
  // captions: show current line, highlight current word
  const cur=WORDS.filter(x=>t>=LINES[x.li][0]&&t<LINES[x.li][1]);
@@ -155,6 +160,7 @@ window.render=t=>{
  ['eb','et','es','eq'].forEach((id,i)=>{const s=29.6+i*.35;$(id).style.transform=`translateY(${40*(1-eo((t-s)/.5))}px) scale(${id=='et'?0.8+0.2*back((t-s)/.5):1})`;$(id).style.opacity=clamp((t-s)/.3)});
  $('handle').style.opacity=t<29.4?1:0;
  mascot(t);
+ bgAnim(t);
 };
 
 // ---- Bit the robot host ----
@@ -183,6 +189,19 @@ function mascot(t){
  POINT.forEach(([a,b,side,ang])=>{const k=eo((t-a)/.3)*clamp((b-t)/.3);if(side=='L')aL+=(ang-aL)*k;else aR+=(-ang-aR)*k*-1});
  WAVE.forEach(([a,b])=>{const k=clamp((t-a)/.2)*clamp((b-t)/.2);aR+=(-150+Math.sin(t*14)*25-aR)*k});
  $('armLr').setAttribute('transform',`rotate(${aL})`);$('armRr').setAttribute('transform',`rotate(${aR})`);
+}
+
+const parts=[];for(let i=0;i<26;i++){const d=document.createElement('div');d.className='pt';d.textContent=i%3?(i%2?'1':'0'):(i%2?'{ }':'</>');
+ d.style.fontSize=(22+((i*37)%30))+'px';document.getElementById('parts').appendChild(d);parts.push({d,x:(i*157)%1080,y:(i*331)%1920,sp:25+(i*13)%40,ph:i})}
+function bgAnim(t){
+ $('bg').style.transform=`rotate(${Math.sin(t*.15)*6}deg) scale(1.1)`;
+ [['b1',200,500,.35],['b2',700,1300,.28],['b3',600,300,.22]].forEach(([id,x,y,f],k)=>{const e=$(id);
+  e.style.left=(x+Math.sin(t*f+k)*260-350)+'px';e.style.top=(y+Math.cos(t*f*1.3+k)*300-350)+'px'});
+ // story tint: red while the list is slow, green once the set fixes it
+ const red=win(t,6.6,16.7,1,.6),green=win(t,22.4,29.4,.8,.6);
+ const tn=$('tint');tn.style.background=red>green?'radial-gradient(1000px 1400px at 50% 50%,#ef4444aa,#7f1d1d55)':'radial-gradient(1000px 1400px at 50% 50%,#22c55e99,#14532d44)';
+ tn.style.opacity=Math.max(red*.55,green*.5);
+ parts.forEach(p=>{const y=((p.y-t*p.sp)%1920+1920)%1920;p.d.style.left=(p.x+Math.sin(t*.8+p.ph)*30)+'px';p.d.style.top=y+'px';p.d.style.opacity=.10+.08*Math.sin(t*2+p.ph)});
 }
 window.render(0);
 </script>
