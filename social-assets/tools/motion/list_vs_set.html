@@ -77,13 +77,9 @@ const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(
 const win=(t,a,b,fi=.3,fo=.3)=>clamp((t-a)/fi)*clamp((b-t)/fo);
 const T=window.TOTAL=33;
 // caption script: [start, end, text]  (words spread across the span, weighted by length)
-const LINES=[[0.2,2.2,"This one line"],[2.2,4.2,"slows your code down"],
-[4.4,6.6,"Checking a list"],[6.6,9.0,"looks at every item"],[9.0,11.4,"one by one"],
-[11.6,14.4,"A million items means"],[14.4,16.6,"up to a million checks"],
-[16.9,19.0,"Make it a set"],[19.0,21.6,"Python hashes the value"],[21.6,24.2,"and jumps straight to it"],
-[24.4,27.4,"Average constant time"],[27.4,29.4,"Same answer, way faster"],[29.6,33,"Follow for more"]];
-const WORDS=[];LINES.forEach(([a,b,s],li)=>{const ws=s.split(' ');const tot=ws.reduce((x,w)=>x+w.length+2,0);let acc=a;
- ws.forEach(w=>{const d=(b-a)*(w.length+2)/tot;WORDS.push({w,a:acc,b:acc+d,li});acc+=d})});
+const LINES=[[0.2,2.2,"This one line",1.51],[2.2,4.2,"slows your code down",3.76],[4.4,6.6,"Checking a list",5.49],[6.6,9.0,"looks at every item",8.10],[9.0,11.4,"one by one",10.00],[11.6,14.4,"A million items means",13.18],[14.4,16.6,"up to a million checks",16.02],[16.9,19.0,"Make it a set",17.75],[19.0,21.6,"Python hashes the value",20.80],[21.6,24.2,"and jumps straight to it",23.23],[24.4,27.4,"Average constant time",25.99],[27.4,29.4,"Same answer, way faster",29.32],[29.6,33,"Follow for more",31.11]];
+const WORDS=[];LINES.forEach(([a,b,s,se],li)=>{const ws=s.split(' ');const tot=ws.reduce((x,w)=>x+w.length+2,0);let acc=a;
+ ws.forEach(w=>{const d=((se||b)-a)*(w.length+2)/tot;WORDS.push({w,a:acc,b:acc+d,li});acc+=d})});
 let lastLine=-1;
 // list row
 const row=$('row');const names=['ana','bo','cy','dee','eli','fay','gus','hal'];const rbox=[];

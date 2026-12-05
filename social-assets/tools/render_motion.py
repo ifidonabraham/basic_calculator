@@ -1,5 +1,5 @@
 """Frame-accurate motion-graphics renderer.
-Usage: render_motion.py page.html seconds OUT.mp4 [sfx.json]
+Usage: render_motion.py page.html seconds OUT.mp4 [sfx.json] [voice.wav]
 The page must define window.render(t). Every frame is rendered at exact time t and
 captured, then encoded with a synthesized music bed plus optional sound effects
 (sfx.json: [[time, "hit"|"pop"|"whoosh"|"ding"], ...])."""
@@ -29,6 +29,7 @@ def sfx(kind):
 def main():
     page, secs, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]
     events = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else []
+    voice = sys.argv[5] if len(sys.argv) > 5 else None
     work = tempfile.mkdtemp()
     silent = os.path.join(work, "v.mp4")
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS),
@@ -47,8 +48,14 @@ def main():
     music = os.path.join(work, "m.wav"); make_music(music, secs + .5)
     with wave.open(music) as w:
         a = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float) / 32767 * .6
+    if voice:
+        a *= .45  # duck music under the voice
     for tm, kind in events:
-        s = sfx(kind); i = int(tm * SR); a[i:i+len(s)] += s[:len(a)-i] * .7
+        s = sfx(kind); i = int(tm * SR); a[i:i+len(s)] += s[:len(a)-i] * (.4 if voice else .7)
+    if voice:
+        with wave.open(voice) as w:
+            v = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float) / 32767
+        v = v[:len(a)]; a[:len(v)] += v * 1.1
     a = np.tanh(a) * .9
     mix = os.path.join(work, "a.wav")
     with wave.open(mix, "wb") as w:
