@@ -1,0 +1,19 @@
+[
+{"say":"Interview question. Is checking x in a list fast?","cue":"hook"},
+{"say":"Most people say yes. At scale, that answer loses you points.","cue":"stamp"},
+{"say":"Here's the full answer.","cue":"full"},
+{"say":"A list keeps items in order.","cue":"list"},
+{"say":"To find x, Python compares it with each item, one by one.","cue":"scan"},
+{"say":"That's a linear scan. O of n.","cue":"on"},
+{"say":"Double the list, and you double the work.","cue":"graph"},
+{"say":"Now turn it into a set.","cue":"set"},
+{"say":"A set is a hash table.","cue":"buckets"},
+{"say":"Python hashes x, turns that number into a bucket index,","cue":"hash"},
+{"say":"and checks only that bucket. No searching.","cue":"jump"},
+{"say":"So the average case is O of one, no matter how many items.","cue":"o1"},
+{"say":"Two catches.","cue":"catch"},
+{"say":"Building the set costs O of n once, so it pays off when you check many times.","cue":"build"},
+{"say":"And items must be hashable. A list can't go inside a set.","cue":"hashable"},
+{"say":"So, list: O of n. Set: O of one on average.","cue":"summary"},
+{"say":"Could you have said that?","cue":"ask","gap":0.5}
+]

@@ -1,0 +1,202 @@
+<!doctype html><meta charset=utf-8>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0818;font-family:Inter,'DejaVu Sans',sans-serif;color:#fff}
+#bg{position:absolute;inset:-120px;background:radial-gradient(900px 900px at 50% 38%,#2a1b5c 0%,#140e33 45%,#0a0818 80%)}
+.glow{position:absolute;border-radius:50%;filter:blur(120px);opacity:.35}
+#grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff07 2px,transparent 2px),linear-gradient(90deg,#ffffff07 2px,transparent 2px);background-size:80px 80px;mask-image:radial-gradient(800px 1100px at 50% 40%,#000 30%,transparent 100%)}
+#vig{position:absolute;inset:0;background:radial-gradient(1100px 1600px at 50% 42%,transparent 50%,#000c 100%)}
+.top{position:absolute;top:56px;left:64px;right:64px;display:flex;justify-content:space-between;font-weight:800;font-size:27px;letter-spacing:4px;color:#c7d2fe99}
+.top .bin{font-family:'DejaVu Sans Mono',monospace;letter-spacing:1px;color:#38bdf8bb}
+#title{position:absolute;top:112px;left:0;right:0;text-align:center;font-size:46px;font-weight:800}
+#title span{color:#c084fc}
+#prog{position:absolute;top:0;left:0;height:7px;background:linear-gradient(90deg,#38bdf8,#c084fc)}
+#handle{position:absolute;right:64px;top:300px;display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-weight:800;font-size:22px;letter-spacing:2px;color:#e2e8f0aa}
+.ig{width:46px;height:46px;border:5px solid #fff;border-radius:14px;position:relative}.ig:after{content:'';position:absolute;inset:8px;border:5px solid #fff;border-radius:50%}.ig:before{content:'';position:absolute;right:4px;top:4px;width:6px;height:6px;background:#fff;border-radius:50%}
+.el{position:absolute;opacity:0}
+.c{left:0;right:0;text-align:center}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.big{font-weight:900;letter-spacing:-2px}
+.yel{color:#facc15;text-shadow:0 0 40px #facc1566}.red{color:#f87171;text-shadow:0 0 40px #f8717155}.grn{color:#4ade80;text-shadow:0 0 50px #4ade8066}
+.pill{display:inline-block;font-weight:900;font-size:34px;padding:12px 32px;border-radius:50px}
+.stamp{font-weight:900;font-size:72px;color:#f87171;border:7px solid #f87171;border-radius:18px;padding:6px 32px;background:#7f1d1d44}
+.win{left:80px;right:80px;background:#0c1022ee;border:2px solid #ffffff14;border-radius:22px;box-shadow:0 30px 80px #000c;overflow:hidden}
+.bar{height:58px;background:#ffffff08;display:flex;align-items:center;padding:0 24px;gap:11px;font:600 24px 'DejaVu Sans Mono',monospace;color:#94a3b8}
+.dot{width:16px;height:16px;border-radius:50%}
+.win pre{font:600 33px/1.75 'DejaVu Sans Mono',monospace;padding:14px 26px 20px;color:#e2e8f0}
+.ln{display:block;padding-left:16px;border-left:6px solid transparent}
+.ln.on{background:#22c55e18;border-left-color:#4ade80}
+.ln.err{background:#ef444420;border-left-color:#f87171;color:#fca5a5}
+.n{color:#475569;margin-right:22px}.k{color:#c084fc}.s{color:#86efac}.cm{color:#64748b;font-style:italic}.f{color:#38bdf8}
+.box{position:absolute;width:104px;height:104px;border-radius:18px;border:4px solid #334155;background:#0f172acc;display:flex;align-items:center;justify-content:center;font:800 28px 'DejaVu Sans Mono',monospace;color:#cbd5e1}
+.slot{position:absolute;left:0;width:190px;height:64px;border-radius:12px;border:3px solid #334155;background:#0f172acc;display:flex;align-items:center;justify-content:center;font:700 26px 'DejaVu Sans Mono',monospace;color:#94a3b8}
+.lbl{position:absolute;font:700 28px 'DejaVu Sans Mono',monospace;color:#64748b}
+.card{left:110px;right:110px;background:#0c1022ee;border:2px solid #ffffff14;border-radius:24px;padding:34px 44px;box-shadow:0 30px 80px #000c}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:52px;font-weight:800;padding:14px 0}
+#cap{position:absolute;top:1410px;left:50px;right:50px;text-align:center;font-weight:900;font-size:72px;letter-spacing:2px;line-height:1.3;text-transform:uppercase;text-shadow:0 4px 18px #000}
+#cap .w{display:inline-block;margin:0 9px;padding:0 12px;border-radius:12px}
+#cap .w.on{background:#facc15;color:#111;text-shadow:none}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;background:#0a0818}
+#flash{position:absolute;inset:0;background:#c084fc;opacity:0}
+#bot{position:absolute;width:190px;height:228px;z-index:5}
+#bot svg{overflow:visible;filter:drop-shadow(0 12px 18px #000a)}
+</style>
+<div id=bg></div><div class=glow id=g1 style="width:600px;height:600px;background:#7c3aed"></div><div class=glow id=g2 style="width:700px;height:700px;background:#2563eb"></div>
+<div id=grid></div><div id=vig></div>
+<div class=top><span>BINARY UNDERSTANDING</span><span class=bin id=binc>01000010</span></div>
+<div id=title>Python: <span>Interview Question</span></div>
+<div id=handle><div class=ig></div>@IFIDONABRAHAM249</div>
+<div id=stage style="position:absolute;inset:0;transform-origin:50% 40%">
+ <!-- hook -->
+ <div class="el c big mono" id=hk1 style="top:420px;font-size:112px">x in list</div>
+ <div class="el c big" id=hk2 style="top:560px;font-size:104px">= <span class=yel>fast?</span></div>
+ <div class="el c" id=hk3 style="top:720px"><span class=pill style="background:#38bdf8;color:#0b1120">INTERVIEW PREP #2</span></div>
+ <div class="el c" id=hk4 style="top:880px"><span class=stamp>NOT AT SCALE</span></div>
+ <!-- full answer -->
+ <div class="el c" id=fa style="top:560px"><div style="font-size:74px;font-weight:900">The <span class=grn>full</span> answer</div>
+  <div style="margin-top:34px"><span class=pill style="background:#f87171;color:#2a0a0a;margin-right:18px">list</span><span class=pill style="background:#4ade80;color:#052e16">set</span></div></div>
+ <!-- list scene -->
+ <div class="el win" id=w1 style="top:300px"><div class=bar><i class=dot style=background:#f87171></i><i class=dot style=background:#fbbf24></i><i class=dot style=background:#4ade80></i>&nbsp; main.py</div>
+  <pre><span class=ln id=w1a><span class=n>1</span>items = [<span class=s>"ana"</span>, <span class=s>"bo"</span>, ...]</span><span class=ln id=w1b><span class=n>2</span><span class=k>if</span> x <span class=k>in</span> items:   <span class=cm># scans</span></span></pre></div>
+ <div class=el id=row style="left:0;top:640px;width:1080px;height:200px"></div>
+ <div class="el c" id=ptr style="top:770px;width:104px;font-size:56px;color:#facc15;text-align:center">▲</div>
+ <div class="el c" id=cmp style="top:880px;font-size:46px;font-weight:800;color:#cbd5e1"></div>
+ <div class="el c big red" id=on style="top:960px;font-size:150px">O(n)</div>
+ <div class="el" id=graph style="left:170px;top:640px;width:740px;height:520px">
+  <svg width=740 height=520><line x1=60 y1=460 x2=720 y2=460 stroke="#475569" stroke-width=4 /><line x1=60 y1=460 x2=60 y2=20 stroke="#475569" stroke-width=4 />
+  <text x=720 y=505 text-anchor=end fill="#94a3b8" font-size=28 font-family="DejaVu Sans Mono">items (n)</text>
+  <text x=40 y=30 text-anchor=end fill="#94a3b8" font-size=28 font-family="DejaVu Sans Mono" transform="rotate(-90 40 30)" >work</text>
+  <line id=gl x1=60 y1=460 x2=60 y2=460 stroke="#f87171" stroke-width=10 stroke-linecap=round />
+  <line id=gf x1=60 y1=430 x2=60 y2=430 stroke="#4ade80" stroke-width=10 stroke-linecap=round />
+  <text id=glt x=440 y=110 fill="#f87171" font-size=40 font-weight=900 font-family="DejaVu Sans Mono" opacity=0>list O(n)</text>
+  <text id=gft x=560 y=410 fill="#4ade80" font-size=40 font-weight=900 font-family="DejaVu Sans Mono" opacity=0>set O(1)</text></svg></div>
+ <!-- set scene -->
+ <div class="el win" id=w2 style="top:300px"><div class=bar><i class=dot style=background:#f87171></i><i class=dot style=background:#fbbf24></i><i class=dot style=background:#4ade80></i>&nbsp; main.py</div>
+  <pre><span class=ln id=w2a><span class=n>1</span>items = <span class=f>set</span>(items)</span><span class=ln id=w2b><span class=n>2</span><span class=k>if</span> x <span class=k>in</span> items:   <span class=cm># one jump</span></span></pre></div>
+ <div class=el id=bk style="left:200px;top:600px;width:300px;height:560px"></div>
+ <div class="el mono" id=hx1 style="left:560px;top:690px;font-size:40px;font-weight:800">hash(<span class=yel>x</span>)</div>
+ <div class="el mono" id=hx2 style="left:560px;top:760px;font-size:40px;font-weight:800;color:#c084fc">→ 9137</div>
+ <div class="el mono" id=hx3 style="left:560px;top:830px;font-size:40px;font-weight:800">9137 % 8 = <span class=grn>1</span></div>
+ <div class="el" id=nos style="left:560px;top:930px"><span class=pill style="background:#4ade80;color:#052e16">NO SEARCHING</span></div>
+ <div class="el c" id=o1 style="top:560px"><div style="font-size:42px;font-weight:800;color:#cbd5e1">average case</div><div class="big grn" style="font-size:170px;margin-top:10px">O(1)</div><div class=mono style="font-size:30px;color:#94a3b8;margin-top:14px">no matter how many items</div></div>
+ <!-- catches -->
+ <div class="el c" id=ct style="top:400px"><span class=pill style="background:#fb923c;color:#2a1205;font-size:40px">2 CATCHES</span></div>
+ <div class="el card" id=bd style="top:560px"><div class=row><span>build the set</span><span class=red>O(n)</span></div>
+  <div style="height:22px;border-radius:12px;background:#1e293b;overflow:hidden;margin:6px 0 18px"><div id=bdbar style="height:100%;width:0;background:#f87171"></div></div>
+  <div class=row><span>each check after</span><span class=grn>O(1)</span></div></div>
+ <div class="el win" id=w3 style="top:600px"><div class=bar><i class=dot style=background:#f87171></i><i class=dot style=background:#fbbf24></i><i class=dot style=background:#4ade80></i>&nbsp; python</div>
+  <pre><span class=ln><span class=n>&gt;&gt;&gt;</span><span class=f>set</span>([[1, 2]])</span><span class="ln err" id=w3e>TypeError: unhashable type: 'list'</span></pre></div>
+ <!-- summary -->
+ <div class="el card" id=sm style="top:520px"><div class=row><span class=mono>x in list</span><span class=red>O(n)</span></div>
+  <div style="height:2px;background:#ffffff14;margin:8px 0"></div><div class=row><span class=mono>x in set</span><span class=grn>O(1) <span style="font-size:30px;color:#94a3b8">avg</span></span></div></div>
+ <div class="el c" id=ask style="top:900px;font-size:60px;font-weight:900">Could <span class=yel>you</span> have said that?</div>
+</div>
+<div id=bot><svg viewBox="0 0 200 240" width=190 height=228>
+ <defs><radialGradient id=gh cx=.35 cy=.3 r=.9><stop offset=0 stop-color="#a78bfa"/><stop offset=1 stop-color="#5b21b6"/></radialGradient>
+ <radialGradient id=gb cx=.4 cy=.3 r=.9><stop offset=0 stop-color="#818cf8"/><stop offset=1 stop-color="#3730a3"/></radialGradient>
+ <filter id=gw><feGaussianBlur stdDeviation=2.5 result=b /><feMerge><feMergeNode in=b /><feMergeNode in=SourceGraphic /></feMerge></filter></defs>
+ <ellipse id=shadow cx=100 cy=236 rx=55 ry=8 fill="#000" opacity=.5 />
+ <g id=bodyg>
+  <g transform="translate(52,150)"><g id=armLr><rect x=-12 y=-6 width=14 height=50 rx=7 fill="#4338ca"/><circle cx=-5 cy=48 r=11 fill="#a5b4fc"/></g></g>
+  <g transform="translate(148,150)"><g id=armRr><rect x=-2 y=-6 width=14 height=50 rx=7 fill="#4338ca"/><circle cx=5 cy=48 r=11 fill="#a5b4fc"/></g></g>
+  <rect x=55 y=132 width=90 height=78 rx=24 fill="url(#gb)"/>
+  <text x=100 y=184 text-anchor=middle font-family="DejaVu Sans Mono" font-weight=700 font-size=24 fill="#38bdf8" filter="url(#gw)" id=chest>01</text>
+  <g id=headg>
+   <line x1=100 y1=22 x2=100 y2=44 stroke="#a5b4fc" stroke-width=5 /><circle id=bulb cx=100 cy=18 r=9 fill="#facc15" filter="url(#gw)"/>
+   <rect x=28 y=40 width=144 height=100 rx=34 fill="url(#gh)"/>
+   <rect x=18 y=74 width=14 height=30 rx=6 fill="#7c3aed"/><rect x=168 y=74 width=14 height=30 rx=6 fill="#7c3aed"/>
+   <rect x=42 y=54 width=116 height=72 rx=24 fill="#0b1020"/>
+   <g filter="url(#gw)"><rect id=eL x=62 y=70 width=22 height=26 rx=10 fill="#38bdf8"/><rect id=eR x=116 y=70 width=22 height=26 rx=10 fill="#38bdf8"/>
+    <path id=hL d="M62 88 Q73 70 84 88" stroke="#38bdf8" stroke-width=7 fill=none stroke-linecap=round opacity=0 /><path id=hR d="M116 88 Q127 70 138 88" stroke="#38bdf8" stroke-width=7 fill=none stroke-linecap=round opacity=0 /></g>
+   <rect id=mouth x=86 y=104 width=28 height=5 rx=3 fill="#4ade80" filter="url(#gw)"/>
+  </g></g></svg></div>
+<div id=cap></div>
+<div id=end><div class=mono style="font-size:50px;color:#38bdf8;text-shadow:0 0 30px #38bdf8" id=e1>01000010 01010101</div>
+ <div style="font-size:124px;font-weight:900;line-height:1.05;margin-top:26px;text-shadow:0 0 50px #c084fc99" id=e2>Binary<br>Understanding</div>
+ <div style="font-size:40px;color:#cbd5e1;margin-top:30px" id=e3>Follow for CS, explained twice</div>
+ <div style="margin-top:70px;display:flex;flex-direction:column;align-items:center;gap:16px;font-weight:800;font-size:32px;letter-spacing:2px" id=e4><div class=ig style="width:110px;height:110px;border-width:10px;border-radius:32px"></div>@IFIDONABRAHAM249</div></div>
+<div id=flash></div>
+<div id=prog></div>
+<script src="timeline_lvs.js"></script>
+<script src="mouth_lvs2.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUES=["hook","stamp","full","list","scan","on","graph","set","buckets","hash","jump","o1","catch","build","hashable","summary","ask"];
+const LINES=window.LINES,TOTAL=window.TOTAL,END=TOTAL-3.0;
+const C=n=>LINES[CUES.indexOf(n)][0];            // cue start
+const CE=n=>LINES[CUES.indexOf(n)][3];           // cue spoken end
+// show element el between a and b with pop-in and fade-out
+function show(id,t,a,b,dy=40){const e=$(id);const k=(t-a)/.4;const v=clamp(k)*clamp((b-t)/.3);e.style.opacity=v;
+ const base=e.dataset.tx||'';e.style.transform=`${base} translateY(${(1-eo(k))*dy}px) scale(${0.92+0.08*back(k)})`}
+// captions: chunk each line into <=3 words, karaoke highlight
+const CH=[];LINES.forEach(([a,b,s,se])=>{const ws=s.replace(/O of n/g,'O(n)').replace(/O of one/g,'O(1)').replace(/[,]/g,'').replace(/\.(\s|$)/g,'$1').trim().split(' ');const tot=ws.reduce((x,w)=>x+w.length+1.5,0);let acc=a;const items=ws.map(w=>{const d=(se-a)*(w.length+1.5)/tot;const r={w,a:acc,b:acc+d};acc+=d;return r});
+ for(let i=0;i<items.length;i+=3){let g=items.slice(i,i+3);if(items.length-i==4){g=items.slice(i,i+2)}CH.push({ws:g,a:g[0].a,b:(i+g.length<items.length)?items[i+g.length].a:b});if(items.length-i==4)i-=1}});
+const row=$('row');const rb=[];['ana','bo','cy','dee','eli','fay','gus','x'].forEach((n,i)=>{const d=document.createElement('div');d.className='box';d.textContent=n;d.style.left=(76+i*118)+'px';d.style.top='0px';row.appendChild(d);rb.push(d)});
+const bk=$('bk');const sl=[];for(let i=0;i<8;i++){const l=document.createElement('div');l.className='lbl';l.textContent='['+i+']';l.style.left='-90px';l.style.top=(i*68+14)+'px';bk.appendChild(l);
+ const d=document.createElement('div');d.className='slot';d.style.top=(i*68)+'px';d.textContent=['"ana"','"x"','','"cy"','','"bo"','',''][i];bk.appendChild(d);sl.push(d)}
+window.render=t=>{
+ $('prog').style.width=clamp(t/TOTAL)*100+'%';
+ $('binc').textContent=(Math.floor(t*3)%256).toString(2).padStart(8,'0');
+ $('g1').style.left=(150+Math.sin(t*.3)*200)+'px';$('g1').style.top=(300+Math.cos(t*.25)*200)+'px';
+ $('g2').style.left=(450+Math.cos(t*.2)*200)+'px';$('g2').style.top=(900+Math.sin(t*.3)*200)+'px';
+ // captions
+ const ch=CH.find(c=>t>=c.a&&t<c.b&&t<END);
+ if(ch){$('cap').innerHTML=ch.ws.map(x=>`<span class="w${t>=x.a&&t<x.b?' on':''}">${x.w}</span>`).join('');const k=(t-ch.a)/.18;$('cap').style.opacity=1;$('cap').style.transform=`scale(${0.9+0.1*back(k)})`}else $('cap').style.opacity=0;
+ // camera: gentle push per cue + punch on key moments
+ let last=0;CUES.forEach(n=>{if(t>=C(n))last=C(n)});let sc=1+0.025*clamp((t-last)/4);
+ ['stamp','on','jump','o1','hashable'].forEach(n=>{const k=t-C(n)-.15;if(k>=0&&k<.4)sc+=0.05*Math.exp(-k*9)});
+ $('stage').style.transform=`scale(${sc})`;
+ let f=0;['full','set','catch','summary'].forEach(n=>{const k=t-C(n);if(k>=0&&k<.35)f=Math.max(f,.28*(1-k/.35))});$('flash').style.opacity=f;
+ // hook
+ show('hk1',t,0.1,C('full'));show('hk2',t,0.6,C('full'));show('hk3',t,1.5,C('full'));
+ const s=$('hk4');const sk=(t-C('stamp')-1.6);s.style.opacity=clamp(sk/.05)*clamp((C('full')-t)/.3);s.style.transform=`rotate(-6deg) scale(${1+1.5*(1-eo(sk/.25))})`;
+ show('fa',t,C('full'),C('list'));
+ // list scene
+ show('w1',t,C('list'),C('set'),60);$('w1b').className='ln'+(t>C('scan')?' on':'');
+ show('row',t,C('list')+.3,C('graph'),30);
+ const sa=C('scan')+.8,se=CE('scan');const idx=Math.floor(clamp((t-sa)/(se-sa))*7.999);
+ rb.forEach((d,i)=>{const pop=back((t-C('list')-.3-i*.06)/.35);d.style.transform=`scale(${clamp(pop,0,1.2)*(i==idx&&t>sa&&t<C('graph')?1.12:1)})`;
+  const found=i==7&&t>se;const act=t>sa&&i==idx&&t<C('graph');const done=t>sa&&i<idx;
+  d.style.borderColor=found?'#4ade80':act?'#facc15':done?'#f87171':'#334155';d.style.background=found?'#14532d99':act?'#facc1530':done?'#7f1d1d55':'#0f172acc'});
+ const p=$('ptr');p.style.opacity=(t>sa&&t<C('on'))?1:0;p.style.left=(76+idx*118)+'px';p.style.right='auto';
+ $('cmp').style.opacity=(t>sa&&t<C('graph'))?1:0;$('cmp').innerHTML=`comparisons: <span class=yel>${idx+1}</span>`;
+ show('on',t,C('on'),C('graph'));
+ show('graph',t,C('graph'),C('set'),30);
+ const gk=eo((t-C('graph')-.3)/1.4);$('gl').setAttribute('x2',60+600*gk);$('gl').setAttribute('y2',460-400*gk);$('glt').setAttribute('opacity',clamp((t-C('graph')-1.4)/.3));
+ $('gf').setAttribute('x2',60);$('gft').setAttribute('opacity',0);
+ // set scene
+ show('w2',t,C('set'),C('o1'),60);$('w2a').className='ln'+(t>C('set')+.4&&t<C('hash')?' on':'');$('w2b').className='ln'+(t>C('hash')?' on':'');
+ show('bk',t,C('buckets'),C('o1'),30);
+ show('hx1',t,C('hash')+.3,C('o1'));show('hx2',t,C('hash')+1.1,C('o1'));show('hx3',t,C('hash')+2.0,C('o1'));
+ sl.forEach((d,i)=>{const hit=i==1&&t>C('jump')+.2;d.style.borderColor=hit?'#4ade80':'#334155';d.style.background=hit?'#14532d':'#0f172acc';d.style.color=hit?'#bbf7d0':'#94a3b8';
+  d.style.boxShadow=hit?'0 0 40px #4ade8099':'none';d.style.transform=`scale(${hit?1+0.15*Math.exp(-(t-C('jump')-.2)*6):1})`});
+ show('nos',t,C('jump')+1.2,C('o1'));
+ show('o1',t,C('o1'),C('catch'));
+ // catches
+ show('ct',t,C('catch'),C('summary'));
+ show('bd',t,C('build'),C('hashable'));$('bdbar').style.width=(eo((t-C('build')-.6)/1.6)*100)+'%';
+ show('w3',t,C('hashable'),C('summary'),60);$('w3e').style.opacity=clamp((t-C('hashable')-1.3)/.2);
+ // summary
+ show('sm',t,C('summary'),END);show('ask',t,C('ask'),END);
+ // end card
+ $('end').style.opacity=clamp((t-END)/.4);['e1','e2','e3','e4'].forEach((id,i)=>{const s=END+.15+i*.25;$(id).style.opacity=clamp((t-s)/.3);$(id).style.transform=`translateY(${40*(1-eo((t-s)/.5))}px)`});
+ bot(t);
+};
+// Bit, small presenter bottom-right of the content area
+function bot(t){
+ const b=$('bot');const m=(window.MOUTH||[])[Math.round(t*30)]||0;const bob=Math.sin(t*3)*7;
+ b.style.left='850px';b.style.top='1160px';b.style.opacity=clamp(t/.3)*clamp((END-t)/.3);
+ $('bodyg').setAttribute('transform',`translate(0,${bob})`);$('headg').setAttribute('transform',`rotate(${Math.sin(t*1.6)*4+m*3},100,140)`);
+ $('mouth').setAttribute('height',5+m*20);$('mouth').setAttribute('y',104-m*6);
+ const blink=(t%3.7)<.12;const sur=(t>C('stamp')+1.6&&t<C('full'))||(t>C('on')&&t<C('graph'));const hap=(t>C('o1')&&t<C('catch'))||t>C('summary');
+ ['eL','eR'].forEach(id=>{const e=$(id);e.setAttribute('opacity',hap&&!sur?0:1);const h=blink?3:(sur?32:26);e.setAttribute('height',h);e.setAttribute('y',83-h/2)});
+ $('hL').setAttribute('opacity',hap&&!sur?1:0);$('hR').setAttribute('opacity',hap&&!sur?1:0);
+ $('bulb').setAttribute('fill',sur?'#f87171':hap?'#4ade80':'#facc15');
+ $('armLr').setAttribute('transform',`rotate(${25+Math.sin(t*2)*8+(t>C('scan')&&t<C('on')?40:0)})`);$('armRr').setAttribute('transform',`rotate(${-10-Math.sin(t*2)*8})`);
+ $('chest').textContent=(Math.floor(t*2)%4).toString(2).padStart(2,'0');
+}
+window.render(0);
+</script>
