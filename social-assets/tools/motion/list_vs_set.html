@@ -25,7 +25,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
 #cap .w.on{background:#facc15;color:#111;transform:scale(1.08)}
 .box{position:absolute;width:120px;height:120px;border-radius:20px;border:4px solid #334155;background:#0f172acc;display:flex;align-items:center;justify-content:center;font:800 34px 'DejaVu Sans Mono',monospace;color:#cbd5e1}
 .lbl{position:absolute;font:700 30px 'DejaVu Sans Mono',monospace;color:#64748b}
-#handle{position:absolute;right:70px;top:1340px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:28px;letter-spacing:2px;color:#e2e8f0cc}
+#handle{position:absolute;right:70px;top:182px;transform:scale(.8);transform-origin:right;display:flex;align-items:center;gap:14px;font-weight:800;font-size:28px;letter-spacing:2px;color:#e2e8f0cc}
 .ig{width:44px;height:44px;border:5px solid #fff;border-radius:13px;position:relative}.ig:after{content:'';position:absolute;inset:8px;border:5px solid #fff;border-radius:50%}
 #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 </style>
@@ -77,7 +77,7 @@ const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(
 const win=(t,a,b,fi=.3,fo=.3)=>clamp((t-a)/fi)*clamp((b-t)/fo);
 const T=window.TOTAL=33;
 // caption script: [start, end, text]  (words spread across the span, weighted by length)
-const LINES=[[0.2,2.2,"This one line",1.51],[2.2,4.2,"slows your code down",3.76],[4.4,6.6,"Checking a list",5.49],[6.6,9.0,"looks at every item",8.10],[9.0,11.4,"one by one",10.00],[11.6,14.4,"A million items means",13.18],[14.4,16.6,"up to a million checks",16.02],[16.9,19.0,"Make it a set",17.75],[19.0,21.6,"Python hashes the value",20.80],[21.6,24.2,"and jumps straight to it",23.23],[24.4,27.4,"Average constant time",25.99],[27.4,29.4,"Same answer, way faster",29.32],[29.6,33,"Follow for more",31.11]];
+const LINES=[[0.2,1.3,"This one line",1.36],[1.3,2.6,"of Python code",2.57],[2.6,4.2,"could be slowing you down",4.16],[4.4,5.6,"Here's why",5.27],[5.6,6.8,"Checking a list",6.63],[6.8,8.2,"means Python looks",8.23],[8.2,9.6,"at every item",9.41],[9.6,11.4,"one by one, in order",10.94],[11.6,12.9,"Ten items? Fine",12.94],[12.9,14.4,"A million items?",14.10],[14.4,16.6,"Up to a million checks",15.96],[16.9,18.2,"The fix?",17.74],[18.2,19.4,"Make it a set",18.99],[19.4,21.0,"Python hashes the value",21.03],[21.0,22.4,"picks a bucket",22.01],[22.4,24.2,"and jumps straight to it",23.97],[24.4,25.9,"Average constant time",25.93],[25.9,27.4,"no matter the size",27.37],[27.4,29.4,"Same answer. Way faster",29.37],[29.6,31.4,"Follow Binary Understanding",31.42],[31.4,33,"for more",32.27]];
 const WORDS=[];LINES.forEach(([a,b,s,se],li)=>{const ws=s.split(' ');const tot=ws.reduce((x,w)=>x+w.length+2,0);let acc=a;
  ws.forEach(w=>{const d=((se||b)-a)*(w.length+2)/tot;WORDS.push({w,a:acc,b:acc+d,li});acc+=d})});
 let lastLine=-1;
@@ -120,7 +120,7 @@ window.render=t=>{
  const k=$('key');const kv=clamp((t-19.2)/.3);const fly=eo((t-21.8)/.6);
  k.style.opacity=kv*(t<24.4?1:0.0+1);k.style.left=(700-0*fly)+'px';k.style.top=(860+(1115-860)*fly)+'px';
  k.style.transform=`scale(${0.6+0.4*back((t-19.2)/.4)})`;
- const hl=$('hashlbl');hl.style.left='600px';hl.style.top='1250px';hl.style.opacity=clamp((t-20.3)/.3)*(t<29.4?1:0);
+ const hl=$('hashlbl');hl.style.left='620px';hl.style.top='1225px';hl.style.opacity=clamp((t-20.3)/.3)*(t<29.4?1:0);
  // end 29.4+
  $('end').style.opacity=clamp((t-29.5)/.4);
  ['eb','et','es','eq'].forEach((id,i)=>{const s=29.6+i*.35;$(id).style.transform=`translateY(${40*(1-eo((t-s)/.5))}px) scale(${id=='et'?0.8+0.2*back((t-s)/.5):1})`;$(id).style.opacity=clamp((t-s)/.3)});

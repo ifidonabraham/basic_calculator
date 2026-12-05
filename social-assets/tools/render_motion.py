@@ -22,7 +22,7 @@ def sfx(kind):
         return np.sin(2*np.pi*(900-500*t/n)*t)*np.exp(-t*35)*.5
     if kind == "whoosh":
         x = np.random.randn(len(t)); x = np.convolve(x, np.ones(30)/30, "same")
-        return x*np.sin(np.pi*t/n)**2*2.2
+        return x*np.sin(np.pi*t/n)**2*1.1
     return sum(np.sin(2*np.pi*f*t) for f in (880, 1320, 1760))/3*np.exp(-t*5)*.5
 
 

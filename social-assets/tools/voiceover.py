@@ -7,7 +7,7 @@ import json, subprocess, sys, tempfile, os, wave
 import numpy as np
 SR = 44100
 CHAR = ("highpass=f=90,equalizer=f=3000:t=q:w=1:g=4,"
-        "chorus=0.6:0.85:28:0.35:0.25:2,aecho=0.8:0.6:35:0.18,"
+        "chorus=0.7:0.9:22:0.2:0.25:1.5,aecho=0.8:0.5:30:0.1,"
         "acompressor=threshold=-20dB:ratio=4:attack=5:release=80,volume=2.2")
 
 def dur(p):
