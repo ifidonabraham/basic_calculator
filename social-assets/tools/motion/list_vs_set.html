@@ -28,6 +28,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
 #handle{position:absolute;right:70px;top:182px;transform:scale(.8);transform-origin:right;display:flex;align-items:center;gap:14px;font-weight:800;font-size:28px;letter-spacing:2px;color:#e2e8f0cc}
 .ig{width:44px;height:44px;border:5px solid #fff;border-radius:13px;position:relative}.ig:after{content:'';position:absolute;inset:8px;border:5px solid #fff;border-radius:50%}
 #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+
+#bot{position:absolute;width:260px;height:312px;left:0;top:0;z-index:5}
+#bot svg{overflow:visible}
 </style>
 <div id=bg></div><div id=gridbg></div>
 <div class=top><span>BINARY UNDERSTANDING</span><span class=bin id=binc>01000010</span></div>
@@ -67,8 +70,34 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a1f;font-fam
 </div>
 
 <div id=handle><div class=ig></div>@IFIDONABRAHAM249</div>
+<div id=bot><svg viewBox="0 0 200 240" width=260 height=312>
+ <defs><radialGradient id=gh cx=.35 cy=.3 r=.9><stop offset=0 stop-color="#a78bfa"/><stop offset=1 stop-color="#5b21b6"/></radialGradient>
+ <radialGradient id=gb cx=.4 cy=.3 r=.9><stop offset=0 stop-color="#818cf8"/><stop offset=1 stop-color="#3730a3"/></radialGradient>
+ <filter id=gl><feGaussianBlur stdDeviation=2.5 result=b /><feMerge><feMergeNode in=b /><feMergeNode in=SourceGraphic /></feMerge></filter></defs>
+ <ellipse id=shadow cx=100 cy=236 rx=55 ry=8 fill="#000" opacity=.45 />
+ <g id=bodyg>
+  <g id=armL transform="translate(52,150)"><g id=armLr><rect x=-12 y=-6 width=14 height=50 rx=7 fill="#4338ca"/><circle cx=-5 cy=48 r=11 fill="#a5b4fc"/></g></g>
+  <g id=armR transform="translate(148,150)"><g id=armRr><rect x=-2 y=-6 width=14 height=50 rx=7 fill="#4338ca"/><circle cx=5 cy=48 r=11 fill="#a5b4fc"/></g></g>
+  <rect x=55 y=132 width=90 height=78 rx=24 fill="url(#gb)"/>
+  <text x=100 y=184 text-anchor=middle font-family="DejaVu Sans Mono" font-weight=700 font-size=24 fill="#38bdf8" filter="url(#gl)" id=chest>01</text>
+  <g id=headg>
+   <line x1=100 y1=22 x2=100 y2=44 stroke="#a5b4fc" stroke-width=5 />
+   <circle id=bulb cx=100 cy=18 r=9 fill="#facc15" filter="url(#gl)"/>
+   <rect x=28 y=40 width=144 height=100 rx=34 fill="url(#gh)"/>
+   <rect x=18 y=74 width=14 height=30 rx=6 fill="#7c3aed"/><rect x=168 y=74 width=14 height=30 rx=6 fill="#7c3aed"/>
+   <rect x=42 y=54 width=116 height=72 rx=24 fill="#0b1020"/>
+   <g id=eyes filter="url(#gl)">
+    <rect id=eL x=62 y=70 width=22 height=26 rx=10 fill="#38bdf8"/><rect id=eR x=116 y=70 width=22 height=26 rx=10 fill="#38bdf8"/>
+    <path id=hL d="M62 88 Q73 70 84 88" stroke="#38bdf8" stroke-width=7 fill=none stroke-linecap=round opacity=0 />
+    <path id=hR d="M116 88 Q127 70 138 88" stroke="#38bdf8" stroke-width=7 fill=none stroke-linecap=round opacity=0 />
+   </g>
+   <rect id=mouth x=86 y=104 width=28 height=5 rx=3 fill="#4ade80" filter="url(#gl)"/>
+   <ellipse cx=52 cy=110 rx=8 ry=5 fill="#f472b6" opacity=.5 /><ellipse cx=148 cy=110 rx=8 ry=5 fill="#f472b6" opacity=.5 />
+  </g>
+ </g></svg></div>
 <div id=cap></div>
 <div id=prog></div>
+<script src="mouth_list_vs_set.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -125,6 +154,35 @@ window.render=t=>{
  $('end').style.opacity=clamp((t-29.5)/.4);
  ['eb','et','es','eq'].forEach((id,i)=>{const s=29.6+i*.35;$(id).style.transform=`translateY(${40*(1-eo((t-s)/.5))}px) scale(${id=='et'?0.8+0.2*back((t-s)/.5):1})`;$(id).style.opacity=clamp((t-s)/.3)});
  $('handle').style.opacity=t<29.4?1:0;
+ mascot(t);
 };
+
+// ---- Bit the robot host ----
+const POS=[[0,410,1110],[4.3,790,478],[16.7,30,880],[29.4,410,215]];
+const POINT=[[5.6,11.4,'L',-50],[11.6,16.4,'L',-35],[19.4,24.2,'R',-120],[24.4,29.2,'R',-150]];
+const WAVE=[[0.25,1.4],[29.7,31.6]];
+const SURPRISE=[[12.9,16.6],[2.3,3.4]];const HAPPY=[[16.9,19.4],[24.4,33]];
+const inR=(t,R)=>R.some(([a,b])=>t>=a&&t<b);
+function mascot(t){
+ let x=POS[0][1],y=POS[0][2];
+ for(let i=1;i<POS.length;i++){const [s,px,py]=POS[i];const k=eo((t-s)/.6);if(t>=s){x=POS[i-1][1]+(px-POS[i-1][1])*k;y=POS[i-1][2]+(py-POS[i-1][2])*k}}
+ const ent=back(t/.5);const bob=Math.sin(t*3.2)*10;
+ const bot=$('bot');bot.style.left=x+'px';bot.style.top=y+'px';bot.style.opacity=clamp(t/.15);
+ const m=(window.MOUTH||[])[Math.round(t*30)]||0;
+ $('bodyg').setAttribute('transform',`translate(0,${bob}) translate(100,240) scale(${ent*(1+m*.03)},${ent*(1-m*.02)}) translate(-100,-240)`);
+ $('shadow').setAttribute('rx',55-bob*1.5);
+ $('headg').setAttribute('transform',`rotate(${Math.sin(t*1.7)*4+m*3},100,140)`);
+ $('mouth').setAttribute('height',5+m*20);$('mouth').setAttribute('y',104-m*6);$('mouth').setAttribute('width',28+m*6);$('mouth').setAttribute('x',86-m*3);
+ const blink=(t%3.4)<.12;const sur=inR(t,SURPRISE),hap=inR(t,HAPPY)&&!sur;
+ ['eL','eR'].forEach(id=>{const e=$(id);e.setAttribute('opacity',hap?0:1);const h=blink?3:(sur?32:26);const w=sur?28:22;
+  e.setAttribute('height',h);e.setAttribute('y',83-h/2);e.setAttribute('width',w);e.setAttribute('x',(id=='eL'?73:127)-w/2)});
+ $('hL').setAttribute('opacity',hap?1:0);$('hR').setAttribute('opacity',hap?1:0);
+ $('bulb').setAttribute('fill',sur?'#f87171':(hap?'#4ade80':'#facc15'));$('bulb').setAttribute('r',8+2*Math.sin(t*8));
+ $('chest').textContent=(Math.floor(t*2)%4).toString(2).padStart(2,'0');
+ let aL=10+Math.sin(t*2)*6,aR=-10-Math.sin(t*2)*6;
+ POINT.forEach(([a,b,side,ang])=>{const k=eo((t-a)/.3)*clamp((b-t)/.3);if(side=='L')aL+=(ang-aL)*k;else aR+=(-ang-aR)*k*-1});
+ WAVE.forEach(([a,b])=>{const k=clamp((t-a)/.2)*clamp((b-t)/.2);aR+=(-150+Math.sin(t*14)*25-aR)*k});
+ $('armLr').setAttribute('transform',`rotate(${aL})`);$('armRr').setAttribute('transform',`rotate(${aR})`);
+}
 window.render(0);
 </script>
