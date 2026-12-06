@@ -13,7 +13,7 @@ from voiceover import _load, LIB
 
 SR = 44100
 P = ctypes.c_void_p
-PROSODY = {"slt": (196, 72, 1.0), "awb": (122, 40, 1.0), "rms": (110, 30, 1.0)}
+PROSODY = {"slt": (196, 72, 1.0), "awb": (128, 58, 0.98), "rms": (110, 30, 1.0)}
 CHAIN = ("highpass=f=80,lowpass=f=7800,"
          "equalizer=f=200:t=q:w=1:g=2,equalizer=f=450:t=q:w=1.4:g=-2,equalizer=f=3000:t=q:w=1:g=2.5,"
          "deesser=i=0.3,"
@@ -46,26 +46,24 @@ def main():
     fl.flite_feat_set_float(feats, b"int_f0_target_mean", mean)
     fl.flite_feat_set_float(feats, b"int_f0_target_stddev", std)
     fl.flite_feat_set_float(feats, b"duration_stretch", st)
-    text = " ".join(l["say"].strip() for l in script)
+    SPEAK = {"jQuery": "jay-query", "JavaScript": "java-script", "DOM": "dom", "Vue": "view", "UI": "you-eye"}
+    def spoken(tok):
+        core = re.sub(r"^[^\w]+|[^\w']+$", "", tok); return tok.replace(core, SPEAK.get(core, core)) if core else tok
+    toks = [x for l in script for x in l["say"].split()]
+    text = " ".join(spoken(x) for x in toks)
     utt = fl.flite_synth_text(text.encode(), v)
     w = tempfile.mkdtemp(); raw = f"{w}/raw.wav"; fl.cst_wave_save_riff(fl.utt_wave(utt), raw.encode())
-    words = []; it = fl.relation_head(fl.utt_relation(utt, b"Word"))
+    # one timing per input token (Token relation; a token can expand to several words, e.g. 2006)
+    words = []; it = fl.relation_head(fl.utt_relation(utt, b"Token"))
     while it:
-        words.append([fl.item_feat_string(it, b"name").decode(),
-                      fl.ffeature_float(it, b"R:SylStructure.daughter1.daughter1.R:Segment.p.end"),
-                      fl.ffeature_float(it, b"R:SylStructure.daughtern.daughtern.R:Segment.end")])
+        s0 = fl.ffeature_float(it, b"daughter1.R:SylStructure.daughter1.daughter1.R:Segment.p.end")
+        e0 = fl.ffeature_float(it, b"daughtern.R:SylStructure.daughtern.daughtern.R:Segment.end")
+        words.append([fl.item_feat_string(it, b"name").decode(), s0, e0])
         it = fl.item_next(it)
-    merged = []
-    for wd in words:   # Flite splits clitics: here 's -> here's
-        if merged and wd[0].startswith("'"): merged[-1][0] += wd[0]; merged[-1][2] = wd[2]
-        else: merged.append(wd)
-    words = merged
-    # map Flite words onto script lines (Flite may split tokens, e.g. numbers)
-    line_words = [[x for x in l["say"].split() if norm(x)] for l in script]
+    line_words = [l["say"].split() for l in script]
     flat = [(li, x) for li, ws in enumerate(line_words) for x in ws]
     if len(words) != len(flat):
-        sys.exit(f"word count mismatch: flite {len(words)} vs script {len(flat)}:\n"
-                 + " ".join(w[0] for w in words) + "\n" + " ".join(x for _, x in flat))
+        sys.exit(f"token count mismatch: flite {len(words)} vs script {len(flat)}:\n" + " | ".join(w[0] for w in words))
     assign = flat
     # build output: cut raw audio at each line end and insert breathing pauses
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-ar", str(SR), "-ac", "1", f"{w}/r44.wav"])

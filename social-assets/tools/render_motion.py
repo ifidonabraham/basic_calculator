@@ -47,6 +47,7 @@ def main():
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.goto("file://" + os.path.abspath(page))
         pg.wait_for_timeout(400)
+        events = events + (pg.evaluate("window.SFX||[]") or [])
         for i in range(int(secs * FPS)):
             pg.evaluate(f"window.render({i/FPS})")
             enc.stdin.write(pg.screenshot(type="jpeg", quality=92))

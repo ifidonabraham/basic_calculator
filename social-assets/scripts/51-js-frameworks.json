@@ -1,0 +1,18 @@
+[
+{"say":"How did we get from jQuery to React?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"In 2006, most websites were simple pages."},
+{"say":"jQuery made it easy to add clicks, popups and animations."},
+{"say":"Then sites turned into apps, and updating the page by hand got messy."},
+{"say":"In 2013, Facebook released React. You build pages from reusable pieces called components."},
+{"say":"Now, the technical version."},
+{"say":"jQuery talks to the DOM directly. You find an element and change it yourself."},
+{"say":"That's imperative code. You write every step."},
+{"say":"React is declarative. You describe what the screen should look like for the current state,"},
+{"say":"and React works out the smallest set of changes to make."},
+{"say":"So why does it matter?"},
+{"say":"Many front end job posts ask for a framework like React, Vue or Angular."},
+{"say":"But learn plain JavaScript and the DOM first. Every framework is built on them."},
+{"say":"Which one did you learn first?"}
+]
