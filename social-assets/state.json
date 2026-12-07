@@ -1,5 +1,5 @@
 {
-  "next": 52,
+  "next": 53,
   "posted": [
     {
       "idx": 98,
@@ -369,6 +369,13 @@
       "title": "What Is JavaScript framework history (jQuery to React) \u2014 Explained Twice (Beginner + Technical)",
       "media_id": "18140727344497327",
       "posted_at": "2026-12-06T21:13:44Z",
+      "type": "reel"
+    },
+    {
+      "idx": 52,
+      "title": "What Is DNS \u2014 Explained Twice (Beginner + Technical)",
+      "media_id": "18648406177009167",
+      "posted_at": "2026-12-07T06:18:38Z",
       "type": "reel"
     }
   ],
