@@ -1,5 +1,5 @@
 {
-  "next": 90,
+  "next": 91,
   "posted": [
     {
       "idx": 98,
@@ -390,6 +390,13 @@
       "title": "What Is Deep learning and neural networks \u2014 Explained Twice (Beginner + Technical)",
       "media_id": "17960162259326408",
       "posted_at": "2026-12-07T13:19:49Z",
+      "type": "reel"
+    },
+    {
+      "idx": 90,
+      "title": "Reading technical papers: 2005 vs Today",
+      "media_id": "18100867811445325",
+      "posted_at": "2026-12-07T17:19:47Z",
       "type": "reel"
     }
   ],
