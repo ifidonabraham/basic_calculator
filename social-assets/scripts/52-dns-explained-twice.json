@@ -1,0 +1,18 @@
+[
+{"say":"How does your browser find a website?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Computers find each other using numbers called IP addresses."},
+{"say":"But people remember names, not long strings of numbers."},
+{"say":"DNS is the phone book of the internet."},
+{"say":"It turns a name into the number your browser needs."},
+{"say":"Now, the technical version."},
+{"say":"Your computer asks a resolver, usually run by your internet provider."},
+{"say":"If it doesn't know, it asks the root servers, then the top level domain servers,"},
+{"say":"and finally the authoritative server for that domain."},
+{"say":"The answer is cached for a time set by the TTL."},
+{"say":"So why does it matter?"},
+{"say":"Many outages and slow sites come down to DNS, so IT teams check it first."},
+{"say":"Learn the record types, like A, CNAME and MX."},
+{"say":"Have you ever fixed a DNS problem?"}
+]
