@@ -1,0 +1,95 @@
+<!doctype html><meta charset=utf-8>
+<link rel=stylesheet href="kinetic.css">
+<body>
+<script src="timeline_54.js"></script>
+<script>
+window.VIDEO={project:'NEURAL_NETWORKS.EXPLAINED',handle:'@IFIDONABRAHAM249',
+end:`<div class=label style="font-size:34px">FOLLOW FOR MORE</div>
+ <div class=head style="font-size:170px"><span class=wd>BINARY</span><span class="wd r">UNDERSTANDING</span></div>
+ <div class=under style="width:640px"></div>
+ <div class=box>CS, EXPLAINED TWICE</div>
+ <div style="display:flex;align-items:center;gap:26px;margin-top:40px"><div style="width:110px;height:110px;border:10px solid #fff;border-radius:32px;position:relative"><div style="position:absolute;inset:18px;border:10px solid #fff;border-radius:50%"></div></div><div style="font-family:Anton;font-size:52px">@IFIDONABRAHAM249</div></div>`,
+scenes:[
+ {step:'INTRO',ghost:'NEURAL',ig:'tr',els:[
+   {t:'label',text:'WHAT IS A',w:0},
+   {t:'head',size:230,words:[['NEURAL','w',3]]},
+   {t:'head',size:250,words:[['NETWORK?','r',4]]},
+   {t:'under',w:4}]},
+ {step:'INTRO',ghost:'TWICE',ig:'tr',els:[
+   {t:'label',text:'LET ME',w:0},
+   {t:'head',size:220,words:[['EXPLAIN','w',2]]},
+   {t:'head',size:220,words:[['IT','w',3],['TWICE','r',4]]},
+   {t:'box',text:'BEGINNER + TECHNICAL',w:4}]},
+ {step:'STEP 01 / BEGINNER',ghost:'SIMPLE',ig:'tr',wipe:1,els:[
+   {t:'row',css:'margin-top:120px;gap:30px',els:[{t:'outline',text:'01',w:0,css:'font-size:400px'},
+     {t:'col',els:[{t:'label',text:'FIRST,',w:0,css:'text-align:left'},{t:'head',size:170,words:[['SIMPLE','r',2]]},{t:'head',size:170,words:[['VERSION','w',3]]}]}]}]},
+ {step:'STEP 01 / BEGINNER',ghost:'LEARNS',ig:'tr',els:[
+   {t:'label',text:'A PROGRAM THAT',w:5},
+   {t:'head',size:230,words:[['LEARNS','r',7]]},
+   {t:'under',w:7,width:560},
+   {t:'box',text:'FROM EXAMPLES',w:8},
+   {t:'chips',items:[['DATA',8],['PATTERNS',9]],w:9,css:'margin-top:30px'}]},
+ {step:'STEP 01 / BEGINNER',ghost:'CAT',ig:'tr',els:[
+   {t:'label',text:'THOUSANDS OF PHOTOS',w:2},
+   {t:'head',size:250,words:[['CAT','w',6],['OR','w',7],['DOG','r',8]]},
+   {t:'comp',w:4,items:['PHOTO','PHOTO','PHOTO','CAT','DOG','PHOTO']},
+   {t:'box',text:'LABELED EXAMPLES',w:5}]},
+ {step:'STEP 01 / BEGINNER',ghost:'LOOP',ig:'tr',glow:1,els:[
+   {t:'label',text:'THE LOOP',w:0},
+   {t:'flow',items:[['GUESS',0,1],['CHECK',0,2],['ADJUST',1,6]],css:'margin-top:30px'},
+   {t:'head',size:210,words:[['AGAIN','w',8],['AND','w',9],['AGAIN','r',10]]},
+   {t:'squares',n:14,w:8,to:10,fill:14}]},
+ {step:'STEP 01 / BEGINNER',ghost:'DEEP',ig:'tr',els:[
+   {t:'label',text:'DEEP LEARNING =',w:0},
+   {t:'head',size:230,words:[['MANY','w',7]]},
+   {t:'head',size:230,words:[['LAYERS','r',8]]},
+   {t:'comp',w:9,items:['LAYER 1','LAYER 2','LAYER 3','LAYER 4','LAYER 5','LAYER 6']}]},
+ {step:'STEP 02 / TECHNICAL',ghost:'WEIGHTS',ig:'tr',wipe:1,els:[
+   {t:'row',css:'margin-top:120px;gap:30px',els:[{t:'outline',text:'02',w:0,css:'font-size:400px'},
+     {t:'col',els:[{t:'label',text:'NOW,',w:0},{t:'head',size:150,words:[['TECHNICAL','r',2]]},{t:'head',size:150,words:[['VERSION','w',3]]}]}]}]},
+ {step:'STEP 02 / TECHNICAL',ghost:'NEURON',ig:'tr',els:[
+   {t:'label',text:'EACH LAYER HAS',w:1,hide:6},
+   {t:'head',size:220,words:[['NEURONS','r',5]],hide:6},
+   {t:'head',size:170,words:[['INPUTS','w',10],['x','w',11],['WEIGHTS','r',12]]},
+   {t:'code',file:'neuron.py',w:8,cps:30,lines:['out = <span class=kw>sum</span>(x[i] * w[i])','out = out + b']},
+   {t:'box',text:'ADD THEM UP',w:14}]},
+ {step:'STEP 02 / TECHNICAL',ghost:'FIRE',ig:'tr',els:[
+   {t:'label',text:'THEN AN',w:0},
+   {t:'head',size:150,words:[['ACTIVATION','r',2]]},
+   {t:'head',size:150,words:[['FUNCTION','w',3]]},
+   {t:'code',file:'act.py',w:4,lines:['y = <span class=fn>relu</span>(out)','<span class=cm># decides how strongly it fires</span>']},
+   {t:'box',text:'HOW STRONGLY IT FIRES',w:6}]},
+ {step:'STEP 02 / TECHNICAL',ghost:'LOSS',ig:'tr',els:[
+   {t:'label',text:'TRAINING MEASURES THE ERROR WITH A',w:0},
+   {t:'head',size:230,words:[['LOSS','r',10]]},
+   {t:'head',size:200,words:[['FUNCTION','w',11]]},
+   {t:'flow',items:[['OUTPUT',0,3],['ANSWER',0,7],['LOSS',1,10]],css:'margin-top:30px'}]},
+ {step:'STEP 02 / TECHNICAL',ghost:'BACKPROP',ig:'tr',glow:1,els:[
+   {t:'head',size:120,words:[['BACKPROPAGATION','r',1]]},
+   {t:'label',text:'NUDGES EVERY',w:2},
+   {t:'head',size:220,words:[['WEIGHT','w',4]]},
+   {t:'box',text:'SHRINK THE ERROR',w:6},
+   {t:'squares',n:14,w:6,to:8,fill:14}]},
+ {step:'STEP 03 / WHY IT MATTERS',ghost:'WHY',ig:'tr',wipe:1,els:[
+   {t:'row',css:'margin-top:120px;gap:30px',els:[{t:'outline',text:'03',w:0,css:'font-size:400px'},
+     {t:'col',els:[{t:'label',text:'SO',w:0},{t:'head',size:150,words:[['WHY IT','w',1]]},{t:'head',size:150,words:[['MATTERS','r',4]]}]}]}]},
+ {step:'STEP 03 / WHY IT MATTERS',ghost:'DAILY',ig:'tr',els:[
+   {t:'label',text:'DEEP LEARNING POWERS',w:0},
+   {t:'chips',items:[['SPEECH',3],['TRANSLATION',5],['IMAGES',7]],w:3,css:'margin-top:20px;transform:scale(.82)'},
+   {t:'head',size:200,words:[['EVERY','w',11],['DAY','r',12]]}]},
+ {step:'STEP 03 / WHY IT MATTERS',ghost:'DATA',ig:'tr',glow:1,els:[
+   {t:'label',text:'THE',w:0},
+   {t:'head',size:260,words:[['DATA','r',2]]},
+   {t:'head',size:170,words:[['MATTERS','w',3]]},
+   {t:'under',w:3,width:520},
+   {t:'box',text:'BAD EXAMPLES, BAD HABITS',w:10,css:'font-size:30px;letter-spacing:6px'}]},
+ {step:'OUTRO',ghost:'NEXT?',ig:'tr',els:[
+   {t:'label',text:'WHICH',w:0},
+   {t:'head',size:250,words:[['PART','r',1]]},
+   {t:'head',size:180,words:[['EXPLAIN','w',4],['NEXT?','w',5]]},
+   {t:'box',text:'COMMENT BELOW',w:5}]}
+]};
+window.endAnim=(x,end)=>{[...end.children].forEach((c,i)=>{const k=(x-.1-i*.15)/.35;c.style.opacity=Math.max(0,Math.min(1,k*2));c.style.transform=`translateY(${(1-Math.min(1,Math.max(0,k)))*50}px)`})};
+</script>
+<script src="kinetic.js"></script>
+</body>

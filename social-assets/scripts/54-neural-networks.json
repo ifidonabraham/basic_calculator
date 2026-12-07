@@ -1,0 +1,18 @@
+[
+{"say":"What is a neural network, really?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"A neural network is a program that learns from examples."},
+{"say":"Show it thousands of photos labeled cat or dog."},
+{"say":"It guesses, checks the answer, and adjusts itself, again and again."},
+{"say":"Deep learning just means the network has many layers stacked up."},
+{"say":"Now, the technical version."},
+{"say":"Each layer is made of neurons. Each neuron multiplies its inputs by weights and adds them up."},
+{"say":"Then an activation function decides how strongly it fires."},
+{"say":"Training compares the output to the right answer using a loss function,"},
+{"say":"and backpropagation nudges every weight to shrink that error."},
+{"say":"So why does it matter?"},
+{"say":"Deep learning powers speech recognition, translation and image tools you use every day."},
+{"say":"But the data matters as much as the model. Bad examples teach bad habits."},
+{"say":"Which part should I explain next?"}
+]
