@@ -1,0 +1,18 @@
+[
+{"say":"What if your data does not fit in a table?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"A classic database keeps data in strict tables, with rows and columns."},
+{"say":"NoSQL databases store data in other, more flexible shapes."},
+{"say":"Think of a folder of documents instead of a spreadsheet."},
+{"say":"Each item can look a little different."},
+{"say":"Now, the technical version."},
+{"say":"There are four common types: document, key value, wide column and graph."},
+{"say":"Examples are MongoDB, Redis, Cassandra and Neo4j."},
+{"say":"Many are built to spread data across lots of servers."},
+{"say":"The trade off is often weaker consistency, so a read can briefly be stale."},
+{"say":"So why does it matter?"},
+{"say":"Pick the model that fits your data, not the one that is trendy."},
+{"say":"Many real systems use SQL and NoSQL together."},
+{"say":"Which database do you use most?"}
+]
