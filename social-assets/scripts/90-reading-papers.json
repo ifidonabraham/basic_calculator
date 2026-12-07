@@ -1,0 +1,18 @@
+[
+{"say":"Have you ever tried to read a technical paper?"},
+{"say":"Let me show you how that changed."},
+{"say":"First, back in 2005."},
+{"say":"Papers lived in journals and conference proceedings, often behind a paywall."},
+{"say":"You found them through a university library, or by asking a professor."},
+{"say":"Next, the problem."},
+{"say":"Papers are dense. They are written for experts, with heavy math and jargon."},
+{"say":"So most people give up on page one."},
+{"say":"Now, today."},
+{"say":"Open repositories like arXiv put many papers online for free."},
+{"say":"And authors often share code you can run next to the paper."},
+{"say":"So here's the idea."},
+{"say":"Don't read it start to finish. Read the abstract, then the conclusion."},
+{"say":"Then look at the figures, and only then read the details."},
+{"say":"Pick one paper this week and try it."},
+{"say":"What paper would you read first?"}
+]
