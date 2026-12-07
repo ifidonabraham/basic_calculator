@@ -1,0 +1,17 @@
+[
+{"say":"Is ransomware only a problem for big companies?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: nobody wants my files, so I'm safe."},
+{"say":"Ransomware locks your files and demands money to open them."},
+{"say":"Now, the reality."},
+{"say":"In 2017, WannaCry spread to computers in more than 150 countries."},
+{"say":"It used a Windows flaw that Microsoft had already patched two months earlier."},
+{"say":"Attackers aim at weak spots, not famous names."},
+{"say":"Many gangs also steal a copy of your data, so they can threaten to leak it."},
+{"say":"So what should you do?"},
+{"say":"Install updates quickly."},
+{"say":"Keep a backup that is offline or stored somewhere else."},
+{"say":"And don't open attachments you didn't expect."},
+{"say":"Which one will you do first today?"}
+]
