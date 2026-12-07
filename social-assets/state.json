@@ -1,5 +1,5 @@
 {
-  "next": 53,
+  "next": 54,
   "posted": [
     {
       "idx": 98,
@@ -376,6 +376,13 @@
       "title": "What Is DNS \u2014 Explained Twice (Beginner + Technical)",
       "media_id": "18648406177009167",
       "posted_at": "2026-12-07T06:18:38Z",
+      "type": "reel"
+    },
+    {
+      "idx": 53,
+      "title": "What Is NoSQL databases \u2014 Explained Twice (Beginner + Technical)",
+      "media_id": "18142820131710965",
+      "posted_at": "2026-12-07T10:19:42Z",
       "type": "reel"
     }
   ],
