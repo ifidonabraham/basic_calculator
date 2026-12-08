@@ -1,0 +1,17 @@
+[
+{"say":"Did virtualization really start with the cloud?"},
+{"say":"Let me walk you through what the history shows."},
+{"say":"First, what we thought."},
+{"say":"For years, one server meant one job, and most of the machine sat idle."},
+{"say":"Running many systems on ordinary PC chips was seen as too hard."},
+{"say":"Next, what changed."},
+{"say":"The idea is old. IBM mainframes were already doing it in the 1960s and 70s."},
+{"say":"In 1999, VMware brought it to everyday PCs with clever software."},
+{"say":"Around 2005, Intel and AMD added hardware support for it."},
+{"say":"In 2006, Amazon launched its cloud, renting virtual machines by the hour."},
+{"say":"A hypervisor shares one physical machine between many virtual ones."},
+{"say":"Finally, what it means."},
+{"say":"One server can do the work of many, so fewer machines sit idle."},
+{"say":"Containers like Docker, from 2013, build on the same idea, with less weight."},
+{"say":"Would you spin up a VM or a container first?"}
+]
