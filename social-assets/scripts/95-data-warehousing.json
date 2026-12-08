@@ -1,0 +1,17 @@
+[
+{"say":"What is a data warehouse?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"A company keeps sales in one system, support tickets in another, and website visits in a third."},
+{"say":"A data warehouse copies it all into one place, built for answering questions."},
+{"say":"So a manager can ask how sales changed this year, without digging through five tools."},
+{"say":"Now, the technical version."},
+{"say":"Data is moved in by a pipeline called ETL. Extract, transform, load."},
+{"say":"Your app database is built for fast, small writes, like saving one order."},
+{"say":"A warehouse is built for big reads, scanning millions of rows to add them up."},
+{"say":"Many store data by column, and organize it into fact tables and dimension tables."},
+{"say":"So why does it matter?"},
+{"say":"Warehouses are common in analyst and data engineer jobs."},
+{"say":"But learn SQL first. It is how you talk to almost every warehouse."},
+{"say":"What would you ask your company's data first?"}
+]
