@@ -1,5 +1,5 @@
 {
-  "next": 114,
+  "next": 122,
   "posted": [
     {
       "idx": 98,
@@ -411,6 +411,13 @@
       "title": "Functional programming in 5 Minutes: What You Actually Need to Know",
       "media_id": "18067550738552749",
       "posted_at": "2026-12-08T06:16:48Z",
+      "type": "reel"
+    },
+    {
+      "idx": 114,
+      "title": "Where Responsive design Actually Shows Up in Real Tech Jobs",
+      "media_id": "17879494875586962",
+      "posted_at": "2026-12-08T13:20:21Z",
       "type": "reel"
     }
   ],
