@@ -1,0 +1,17 @@
+[
+{"say":"Where does responsive design actually show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"Open any website on your phone, then on a laptop. The layout adapts."},
+{"say":"That is responsive design. Ethan Marcotte named the idea in 2010."},
+{"say":"You will find it in front end roles, at agencies, and in product teams."},
+{"say":"Now, what the job involves."},
+{"say":"You write CSS media queries, so the layout changes at different screen widths."},
+{"say":"You use flexible tools like flexbox and grid, and units like percent instead of fixed pixels."},
+{"say":"And you test on real phones, tablets and desktops, because browsers differ."},
+{"say":"Last, the skill to learn."},
+{"say":"Start with one line in your page head, the viewport meta tag. Without it, phones zoom out."},
+{"say":"Then practice mobile first. Design the small screen, and add rules as the screen grows."},
+{"say":"Build one page that works at every width, and put it in your portfolio."},
+{"say":"Which device do you test your sites on first?"}
+]
