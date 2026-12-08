@@ -1,0 +1,17 @@
+[
+{"say":"Is your code full of bugs you can't explain?"},
+{"say":"Here's a five minute fix: functional programming."},
+{"say":"Step one, the problem."},
+{"say":"A function that changes things outside itself is hard to trust."},
+{"say":"Call it twice, and you can get two different answers."},
+{"say":"That's called a side effect, and it makes bugs hard to find."},
+{"say":"Step two, the fix."},
+{"say":"Write pure functions. Same input, same output, nothing else changes."},
+{"say":"Don't change your data. Make a new copy instead."},
+{"say":"Then use map and filter, instead of loops that update variables."},
+{"say":"Step three, do this today."},
+{"say":"Pick one function in your code, and make it pure."},
+{"say":"Pass in everything it needs, and return the result."},
+{"say":"Pure functions are easy to test, because nothing else needs to be set up."},
+{"say":"What's the hardest bug you've ever chased?"}
+]
