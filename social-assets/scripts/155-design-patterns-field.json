@@ -1,0 +1,17 @@
+[
+{"say":"Where do design patterns actually show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"A design pattern is a proven way to solve a problem that keeps coming back."},
+{"say":"The idea went mainstream in 1994, with the book by the Gang of Four."},
+{"say":"You will meet patterns in code reviews, in framework code, and in interviews."},
+{"say":"Now, what the job involves."},
+{"say":"You learn to spot them. Observer means one object tells the others when something changes."},
+{"say":"Every click listener in your browser works that way."},
+{"say":"Strategy lets you swap behavior, like different ways to pay, without rewriting the checkout."},
+{"say":"And you keep it simple, because a pattern used for no reason is just clutter."},
+{"say":"Last, the skill to learn."},
+{"say":"Start with three. Observer, Strategy and Factory."},
+{"say":"Find each one in code you already use, then build a tiny example."},
+{"say":"Which pattern have you used without knowing its name?"}
+]
