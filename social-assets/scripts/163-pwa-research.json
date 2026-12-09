@@ -1,0 +1,17 @@
+[
+{"say":"Can a website really act like an app?"},
+{"say":"Let me walk you through what the history shows."},
+{"say":"First, what we thought."},
+{"say":"At the iPhone launch in 2007, Apple pointed developers to web apps."},
+{"say":"Then app stores arrived in 2008, and websites looked slow and limited next to real apps."},
+{"say":"Next, what changed."},
+{"say":"In 2015, Frances Berriman and Alex Russell coined the term progressive web app."},
+{"say":"The key piece is the service worker, a script that runs in the background and caches pages."},
+{"say":"A manifest file lets a site be installed on your home screen."},
+{"say":"All of this requires HTTPS, so it stays secure."},
+{"say":"In 2017, Twitter Lite launched as a PWA, built for slow connections."},
+{"say":"Finally, what it means."},
+{"say":"One codebase can reach phones and desktops, and it can even work offline."},
+{"say":"But native apps still win on some device features, so choose by what you need."},
+{"say":"Would you build a PWA or a native app?"}
+]
