@@ -1,0 +1,18 @@
+[
+{"say":"How does a large language model actually write?"},
+{"say":"Let me take you back in time."},
+{"say":"First, 2005."},
+{"say":"Your phone could guess the next word you were typing."},
+{"say":"Spam filters counted words, and programs followed rules that people wrote by hand."},
+{"say":"Next, the problem."},
+{"say":"Human language is messy, and no rulebook could cover every sentence."},
+{"say":"Older methods only looked at a few words at a time, so they lost the thread."},
+{"say":"Now, today."},
+{"say":"In 2017, researchers at Google published a paper introducing the transformer."},
+{"say":"It lets a model weigh every word in a passage against the others."},
+{"say":"Then in 2022, chatbots built on this idea reached millions of people."},
+{"say":"Finally, the idea."},
+{"say":"A large language model learns from huge amounts of text, and its core job is to predict the next piece of text."},
+{"say":"It repeats that, one piece at a time. That can sound confident and still be wrong, so check what matters."},
+{"say":"Which would you trust it with first?"}
+]
