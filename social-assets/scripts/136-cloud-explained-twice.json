@@ -1,0 +1,18 @@
+[
+{"say":"Is the cloud really just someone else's computer?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"The cloud means renting computers over the internet, instead of owning them."},
+{"say":"In 2006, Amazon began renting out servers by the hour."},
+{"say":"You pay for what you use, and skip buying hardware."},
+{"say":"Email, shared documents and file storage all work this way today."},
+{"say":"Now, the technical version."},
+{"say":"There are three service models: IaaS, PaaS and SaaS."},
+{"say":"IaaS rents you raw servers and networks. You manage the operating system."},
+{"say":"PaaS gives you a platform. You deploy your code, and the provider runs the servers."},
+{"say":"SaaS is a finished app in your browser. You just use it."},
+{"say":"So why does it matter?"},
+{"say":"Cloud skills show up in many IT and developer jobs. The big three are Amazon, Microsoft and Google."},
+{"say":"Start with servers, networking and security. Those basics carry across every provider."},
+{"say":"Which cloud service do you use every day?"}
+]
