@@ -1,0 +1,18 @@
+[
+{"say":"How did big data go from Hadoop to Spark?"},
+{"say":"Let me compare then and now."},
+{"say":"First, 2005."},
+{"say":"Google's papers showed how to spread huge data across many cheap computers."},
+{"say":"In 2006, Hadoop brought that idea to everyone, free and open source."},
+{"say":"Next, the problem."},
+{"say":"Hadoop's MapReduce wrote results to disk between steps, so many jobs were slow."},
+{"say":"And the code was long and hard to write."},
+{"say":"Now, today."},
+{"say":"Spark came out of UC Berkeley, and keeps data in memory when it can."},
+{"say":"That makes many jobs much faster, with shorter code."},
+{"say":"Today, data often sits in cloud storage, with Spark running on top."},
+{"say":"Finally, the idea."},
+{"say":"Spread the data over many machines, and send the work to the data."},
+{"say":"Learn SQL first. Spark can run SQL too."},
+{"say":"Ever worked with data too big for one computer?"}
+]
