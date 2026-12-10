@@ -1,5 +1,5 @@
 {
-  "next": 136,
+  "next": 130,
   "posted": [
     {
       "idx": 98,
@@ -58,7 +58,7 @@
     },
     {
       "idx": 7,
-      "title": "What Is Firewalls \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is Firewalls — Explained Twice (Beginner + Technical)",
       "media_id": "17914837041580212",
       "posted_at": "2026-11-22T13:13:00Z",
       "type": "reel"
@@ -359,35 +359,35 @@
     },
     {
       "idx": 50,
-      "title": "What Is Object-oriented programming \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is Object-oriented programming — Explained Twice (Beginner + Technical)",
       "media_id": "17974440489191594",
       "posted_at": "2026-12-04T13:14:52Z",
       "type": "reel"
     },
     {
       "idx": 51,
-      "title": "What Is JavaScript framework history (jQuery to React) \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is JavaScript framework history (jQuery to React) — Explained Twice (Beginner + Technical)",
       "media_id": "18140727344497327",
       "posted_at": "2026-12-06T21:13:44Z",
       "type": "reel"
     },
     {
       "idx": 52,
-      "title": "What Is DNS \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is DNS — Explained Twice (Beginner + Technical)",
       "media_id": "18648406177009167",
       "posted_at": "2026-12-07T06:18:38Z",
       "type": "reel"
     },
     {
       "idx": 53,
-      "title": "What Is NoSQL databases \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is NoSQL databases — Explained Twice (Beginner + Technical)",
       "media_id": "18142820131710965",
       "posted_at": "2026-12-07T10:19:42Z",
       "type": "reel"
     },
     {
       "idx": 54,
-      "title": "What Is Deep learning and neural networks \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is Deep learning and neural networks — Explained Twice (Beginner + Technical)",
       "media_id": "17960162259326408",
       "posted_at": "2026-12-07T13:19:49Z",
       "type": "reel"
@@ -429,7 +429,7 @@
     },
     {
       "idx": 95,
-      "title": "What Is Data warehousing \u2014 Explained Twice (Beginner + Technical)",
+      "title": "What Is Data warehousing — Explained Twice (Beginner + Technical)",
       "media_id": "18133501913492315",
       "posted_at": "2026-12-08T19:18:28Z",
       "type": "reel"
@@ -467,6 +467,13 @@
       "title": "The Research Behind Progressive Web Apps: What's Actually Changed",
       "media_id": "18082453115758913",
       "posted_at": "2026-12-09T19:20:38Z",
+      "type": "reel"
+    },
+    {
+      "idx": 136,
+      "title": "What Is Cloud computing (IaaS/PaaS/SaaS) — Explained Twice (Beginner + Technical)",
+      "media_id": "18022236575747705",
+      "posted_at": "2026-12-10T06:18:12Z",
       "type": "reel"
     }
   ],
