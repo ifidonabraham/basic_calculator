@@ -1,0 +1,17 @@
+[
+{"say":"Where does multi-factor authentication actually show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"It means proving who you are with more than just a password."},
+{"say":"The factors are something you know, something you have, and something you are."},
+{"say":"You will meet it at help desks, on security teams, and in every login page a developer builds."},
+{"say":"Now, what the job involves."},
+{"say":"Support staff enroll people, and fix lockouts when a phone gets lost."},
+{"say":"Security analysts read sign in logs, and spot odd login attempts."},
+{"say":"Developers add one time codes, which change every thirty seconds."},
+{"say":"And they know text message codes are the weakest option, because attackers can hijack a phone number."},
+{"say":"Last, the skill to learn."},
+{"say":"Learn how authenticator app codes work, then try passkeys and security keys."},
+{"say":"Set it up on your own accounts first, then explain it to a friend."},
+{"say":"Which login method do you trust most?"}
+]
