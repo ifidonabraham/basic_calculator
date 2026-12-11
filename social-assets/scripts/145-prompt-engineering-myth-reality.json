@@ -1,0 +1,18 @@
+[
+{"say":"Is prompt engineering just typing magic words?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: one secret phrase gets a perfect answer every time."},
+{"say":"People share long lists of magic words and swear by them."},
+{"say":"Now, the reality."},
+{"say":"A language model predicts text from the words you give it."},
+{"say":"So clear context beats clever wording. Say who it's for, what you want, and the format."},
+{"say":"Examples help too. Showing two or three samples is called few-shot prompting."},
+{"say":"In 2022, researchers found that asking a model to reason step by step improved results on some math problems."},
+{"say":"But the answer can still be wrong, so always check it."},
+{"say":"So what should you do?"},
+{"say":"Write the task, the context, and the format."},
+{"say":"Then test it, change one thing at a time, and keep the versions that work."},
+{"say":"Treat a prompt like code. It gets better when you iterate."},
+{"say":"What's the best prompt you've ever written?"}
+]
