@@ -1,0 +1,17 @@
+[
+{"say":"Does your portfolio actually help you get hired?"},
+{"say":"Here is the five minute version."},
+{"say":"First, the problem."},
+{"say":"Many portfolios are a long list of tutorial projects with no explanation."},
+{"say":"Reviewers are busy, so they skim."},
+{"say":"If they can't tell what you built or why, they move on."},
+{"say":"Now, the fix."},
+{"say":"Pick three projects, not ten. Then finish them."},
+{"say":"Give each one a short README: what it does, how to run it, and what you learned."},
+{"say":"Add a live link, so people can click and try it."},
+{"say":"GitHub Pages can host a simple site for free."},
+{"say":"Finally, do this today."},
+{"say":"Open your best project and write its README."},
+{"say":"Then pin it to the top of your GitHub profile."},
+{"say":"Which project are you proudest of?"}
+]

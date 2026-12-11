@@ -46,7 +46,7 @@ def main():
     fl.flite_feat_set_float(feats, b"int_f0_target_mean", mean)
     fl.flite_feat_set_float(feats, b"int_f0_target_stddev", std)
     fl.flite_feat_set_float(feats, b"duration_stretch", st)
-    SPEAK = {"jQuery": "jay-query", "JavaScript": "java-script", "DOM": "dom", "Vue": "view", "UI": "you-eye", "CompTIA": "comp-tee-ay", "AWS": "A-W-S", "Log4Shell": "log-for-shell", "PWA": "P-W-A", "HTTPS": "H-T-T-P-S", "IaaS": "eye-ass", "PaaS": "pass", "SaaS": "sass"}
+    SPEAK = {"jQuery": "jay-query", "JavaScript": "java-script", "DOM": "dom", "Vue": "view", "UI": "you-eye", "CompTIA": "comp-tee-ay", "AWS": "A-W-S", "Log4Shell": "log-for-shell", "PWA": "P-W-A", "HTTPS": "H-T-T-P-S", "IaaS": "eye-ass", "PaaS": "pass", "SaaS": "sass", "GitHub": "git-hub", "README": "read-me"}
     def spoken(tok):
         core = re.sub(r"^[^\w]+|[^\w']+$", "", tok); return tok.replace(core, SPEAK.get(core, core)) if core else tok
     toks = [x for l in script for x in l["say"].split()]
