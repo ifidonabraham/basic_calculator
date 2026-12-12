@@ -1,0 +1,17 @@
+[
+{"say":"Does writing tests first really make better code?"},
+{"say":"Let me show you what the research says."},
+{"say":"First, what we thought."},
+{"say":"In 2002, Kent Beck wrote a book that popularized test driven development."},
+{"say":"Red, green, refactor. Write a failing test, make it pass, then clean up."},
+{"say":"Many developers believed it always meant fewer bugs and better design."},
+{"say":"Next, what changed."},
+{"say":"Studies of teams at Microsoft and IBM found fewer bugs, but slower development."},
+{"say":"Later reviews of many studies found the results were mixed."},
+{"say":"In 2014, developers publicly debated whether TDD was dead."},
+{"say":"So what does it mean?"},
+{"say":"Testing clearly helps. The strict test first order matters less."},
+{"say":"Test the code that would hurt most if it broke."},
+{"say":"Test first when the problem is clear. Test after when you are still exploring."},
+{"say":"Do you write your tests first, or after?"}
+]
