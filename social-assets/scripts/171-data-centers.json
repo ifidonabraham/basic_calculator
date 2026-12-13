@@ -1,0 +1,18 @@
+[
+{"say":"How did data centers go from server closets to the cloud?"},
+{"say":"Let me show you then and now."},
+{"say":"First, 2005."},
+{"say":"Many companies ran their own servers in a room down the hall."},
+{"say":"Each app got its own physical machine, and many sat mostly idle."},
+{"say":"Now, the problem."},
+{"say":"Need more capacity? You ordered hardware, waited weeks, and set it up by hand."},
+{"say":"And you paid for power and cooling, even when nobody was using it."},
+{"say":"Now, today."},
+{"say":"In 2006, Amazon launched EC2, and you could rent a server by the hour."},
+{"say":"Virtual machines and containers let one machine run many workloads."},
+{"say":"Giant data centers hold thousands of servers, and software handles the setup."},
+{"say":"Now, the idea."},
+{"say":"Renting computing power beats owning it, for most teams."},
+{"say":"But learn the basics, because the cloud is still someone's data center."},
+{"say":"Would you rather run your own server, or rent one?"}
+]
