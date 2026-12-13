@@ -1,0 +1,17 @@
+[
+{"say":"How do image and video generators actually work?"},
+{"say":"Here's the five minute version."},
+{"say":"First, the problem."},
+{"say":"You type one sentence and a picture appears. It feels like magic."},
+{"say":"But if you don't know how it works, you can't tell when to trust it."},
+{"say":"Now, the fix."},
+{"say":"Most image tools use a method called diffusion. They start with pure random noise."},
+{"say":"Then they remove the noise step by step, guided by your words, until a picture appears."},
+{"say":"Video works the same way, with many frames that must stay consistent."},
+{"say":"That's why hands, small text and fast motion often come out wrong."},
+{"say":"So, do this today."},
+{"say":"Write a prompt with a subject, a style and a setting. Then change one word at a time."},
+{"say":"Zoom in and check the hands, the text and the background before you share anything."},
+{"say":"And label generated images, so nobody mistakes them for photos."},
+{"say":"What would you create first?"}
+]
