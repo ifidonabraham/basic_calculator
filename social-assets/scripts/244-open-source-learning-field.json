@@ -1,0 +1,17 @@
+[
+{"say":"Where does open source actually show up as a learning tool in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"Open source means anyone can read the code, and suggest changes."},
+{"say":"Almost every team you join uses open source libraries and tools every day."},
+{"say":"So reading public code is a real skill, not a school exercise."},
+{"say":"Now, what the job involves."},
+{"say":"You read the readme, and find the contributing guide."},
+{"say":"You pick a small issue, often labeled good first issue."},
+{"say":"You open a pull request, and a maintainer reviews your code."},
+{"say":"That review is free feedback from experienced developers."},
+{"say":"Last, the skill to learn."},
+{"say":"Learn to read other people's code, and write a clear pull request."},
+{"say":"Start with a docs fix, then try a small bug. Employers can see your work."},
+{"say":"Which project would you contribute to first?"}
+]
