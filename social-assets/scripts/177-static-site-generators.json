@@ -1,0 +1,18 @@
+[
+{"say":"Why do so many websites have no server at all?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Some pages never change between visitors."},
+{"say":"So why build them again for every single visit?"},
+{"say":"A static site generator builds every page once, ahead of time."},
+{"say":"You upload plain files, and the web server just hands them out."},
+{"say":"Now, the technical version."},
+{"say":"You write content in Markdown and use templates for the layout."},
+{"say":"At build time, the generator merges them into plain HTML, CSS and JavaScript."},
+{"say":"Tools like Jekyll, Hugo and Eleventy work this way."},
+{"say":"Those files can sit on a CDN, so pages load fast from a server near the visitor."},
+{"say":"So why does it matter?"},
+{"say":"Plain files are fast, cheap to host and have little to attack."},
+{"say":"But if a page must change for every user, you will need something dynamic too."},
+{"say":"Have you ever built a site this way?"}
+]
