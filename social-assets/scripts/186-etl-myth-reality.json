@@ -1,0 +1,17 @@
+[
+{"say":"Do data pipelines really run themselves once they're built?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: build the pipeline once, and the data just keeps flowing."},
+{"say":"An ETL pipeline extracts data from a source, transforms it, and loads it into a warehouse."},
+{"say":"Now, the reality."},
+{"say":"Sources change without warning. A renamed column or a new file format can break a step."},
+{"say":"And a broken pipeline often doesn't crash. It quietly loads wrong or missing data."},
+{"say":"Many teams now load raw data first, then transform it inside the warehouse. That's called ELT."},
+{"say":"Either way, someone has to watch the pipeline."},
+{"say":"So what should you do?"},
+{"say":"Check row counts after every load."},
+{"say":"Make reruns safe, so running a job twice doesn't duplicate data."},
+{"say":"And send an alert when a job fails."},
+{"say":"Which pipeline problem have you run into?"}
+]
