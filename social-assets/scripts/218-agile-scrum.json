@@ -1,0 +1,18 @@
+[
+{"say":"Is Agile just a lot of meetings?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Software is hard to plan, because the needs keep changing."},
+{"say":"So teams skip the giant plan and build in small steps."},
+{"say":"Ship a little, get feedback, then adjust."},
+{"say":"In 2001, a group of developers wrote the Agile Manifesto."},
+{"say":"Now, the technical version."},
+{"say":"Scrum is one popular way to do Agile. Work happens in short sprints, a month or less."},
+{"say":"The team pulls tasks from a backlog, a ranked list of work."},
+{"say":"Each day, a quick stand up keeps everyone in sync."},
+{"say":"At the end, the team shows what it built, then looks back on how it worked."},
+{"say":"So why does it matter?"},
+{"say":"Many software teams use Scrum or something close, so you will hear these words."},
+{"say":"But the point is feedback, not ceremony. If a meeting stops helping, change it."},
+{"say":"Have you ever worked in a sprint?"}
+]
