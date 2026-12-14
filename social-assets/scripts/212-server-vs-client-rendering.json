@@ -1,0 +1,18 @@
+[
+{"say":"Should a web page be built on the server, or in your browser?"},
+{"say":"Let me show you then and now."},
+{"say":"First, 2005."},
+{"say":"Most websites were built on the server, with languages like PHP and ASP."},
+{"say":"Every click asked for a brand new page, and the whole page reloaded."},
+{"say":"Now, the problem."},
+{"say":"In 2005, the name Ajax appeared, and people wanted pages that updated without reloading."},
+{"say":"Full reloads felt slow, so developers moved more work into the browser."},
+{"say":"Now, today."},
+{"say":"Frameworks like React and Angular build the page in the browser, using JavaScript."},
+{"say":"That feels smooth, but the browser must download and run code before it shows much."},
+{"say":"So newer tools, like Next.js, build on the server first, then hand over to the browser."},
+{"say":"Now, the idea."},
+{"say":"Neither one wins. Pick what fits each page."},
+{"say":"Content pages gain from the server. Interactive apps gain from the browser."},
+{"say":"Which one do you reach for first?"}
+]
