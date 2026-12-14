@@ -1,0 +1,17 @@
+[
+{"say":"Is a help desk just people who reset your password?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: a help desk just fixes broken computers, one phone call at a time."},
+{"say":"So a ticketing system must be a boring inbox for complaints."},
+{"say":"Now, the reality."},
+{"say":"A ticket is a record. It tracks who asked, what broke, who owns it, and how urgent it is."},
+{"say":"Teams set priorities, so one server outage comes before a forgotten mouse."},
+{"say":"Many teams also promise response times to users. That's called a service level agreement."},
+{"say":"And the real payoff is the pattern. Fifty tickets about the same problem point to one root cause."},
+{"say":"So what should you do?"},
+{"say":"When you file a ticket, say what you expected, what happened, and what you already tried."},
+{"say":"Write down the fix in a knowledge base, so the next person doesn't start from zero."},
+{"say":"And review repeat tickets, then fix the cause."},
+{"say":"What's the strangest ticket you've ever seen?"}
+]
