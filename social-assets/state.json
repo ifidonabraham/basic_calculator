@@ -1,5 +1,5 @@
 {
-  "next": 227,
+  "next": 235,
   "posted": [
     {
       "idx": 98,
@@ -565,6 +565,13 @@
       "title": "Server-side vs client-side rendering: 2005 vs Today",
       "media_id": "18112285451629486",
       "posted_at": "2026-12-14T13:18:48Z",
+      "type": "reel"
+    },
+    {
+      "idx": 227,
+      "title": "Help desk and ticketing systems: Myth vs Reality",
+      "media_id": "18614823424068126",
+      "posted_at": "2026-12-14T17:19:25Z",
       "type": "reel"
     }
   ],
