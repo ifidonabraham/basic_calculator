@@ -1,0 +1,18 @@
+[
+{"say":"Does a VPN really make you anonymous?"},
+{"say":"Let me walk you through the research."},
+{"say":"First, what we thought."},
+{"say":"For years, people believed a VPN makes you invisible online."},
+{"say":"Hide your location, hide your identity, and you are totally safe."},
+{"say":"Then websites moved to HTTPS, and most web traffic became encrypted anyway."},
+{"say":"Now, what changed."},
+{"say":"A VPN encrypts the trip between your device and the VPN server."},
+{"say":"Websites see the server's address, not yours."},
+{"say":"But the VPN company can see your traffic instead. You move the trust. You don't remove it."},
+{"say":"And sites can still know you through logins and cookies."},
+{"say":"Newer protocols like WireGuard made VPNs faster and simpler."},
+{"say":"So what does it mean?"},
+{"say":"A VPN helps on public wifi, and hides your activity from your local network."},
+{"say":"But it is not a magic shield. Choose a provider you trust, and keep strong passwords and updates."},
+{"say":"Do you use a VPN, and why?"}
+]
