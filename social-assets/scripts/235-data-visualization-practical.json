@@ -1,0 +1,17 @@
+[
+{"say":"Why do some charts confuse everyone?"},
+{"say":"Here is data visualization in five minutes."},
+{"say":"First, the problem."},
+{"say":"A chart should help people see a pattern fast."},
+{"say":"But a pie chart with many slices is hard to compare, because our eyes judge lengths better than angles."},
+{"say":"And a bar chart that does not start at zero can make a small gap look huge."},
+{"say":"Now, the fix."},
+{"say":"Pick one question, then choose the chart that answers it."},
+{"say":"Comparing categories? Use bars. Change over time? Use a line."},
+{"say":"Then remove everything that is not the message, like extra gridlines, rainbow colors and 3D effects."},
+{"say":"Use one bright color to highlight the point, and label it directly."},
+{"say":"Finally, do this today."},
+{"say":"Open any chart you made and ask what one thing it should show."},
+{"say":"Start the bars at zero, cut the clutter, and write a title that states the finding."},
+{"say":"What is the worst chart you have ever seen?"}
+]
