@@ -1,0 +1,17 @@
+[
+{"say":"Where does computer vision actually show up at work?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"Phones use it to unlock with your face and sort your photos."},
+{"say":"Factories use cameras to spot defects on a production line."},
+{"say":"Hospitals use it to help doctors read medical scans."},
+{"say":"Cars use it to read lanes, signs and the road ahead."},
+{"say":"Now, what the job involves."},
+{"say":"You collect and label images, so a model can learn what to look for."},
+{"say":"Then you train it, and test it on pictures it has never seen."},
+{"say":"A lot of the work is cleaning data and fixing the cases where it gets things wrong."},
+{"say":"Last, the skill to learn."},
+{"say":"Start with Python, and learn how images are just grids of numbers."},
+{"say":"Then try a small project, like a model that tells cats from dogs."},
+{"say":"Where have you seen computer vision?"}
+]
