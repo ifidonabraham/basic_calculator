@@ -1,0 +1,18 @@
+[
+{"say":"How can two strangers share a secret in public?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Picture a padlock that anyone can snap shut."},
+{"say":"You hand out open padlocks, but you keep the only key."},
+{"say":"Anyone can lock a box with your padlock and send it to you."},
+{"say":"Only you can open it. That's public key encryption."},
+{"say":"Now, the technical version."},
+{"say":"You make a pair of keys, linked by math. One is public, one is private."},
+{"say":"Data locked with the public key can only be unlocked with the private key."},
+{"say":"The idea was published in 1976, and RSA followed in 1977."},
+{"say":"It rests on math that is easy to do, but very hard to reverse."},
+{"say":"So why does it matter?"},
+{"say":"It helps set up the secure connection behind HTTPS, and it powers SSH logins."},
+{"say":"Share the public key freely. Never share the private one."},
+{"say":"Where have you used SSH keys?"}
+]
