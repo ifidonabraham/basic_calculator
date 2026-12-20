@@ -1,0 +1,18 @@
+[
+{"say":"Why did software teams stop building everything from one big plan?"},
+{"say":"Let me show you then and now."},
+{"say":"First, 2005."},
+{"say":"Many teams used waterfall. Plan everything, then design, build, test and release, in that order."},
+{"say":"Customers often saw the product only at the very end."},
+{"say":"Now, the problem."},
+{"say":"In 2001, seventeen developers wrote the Agile Manifesto."},
+{"say":"Requirements change, and finding that out after months of work was costly."},
+{"say":"Now, today."},
+{"say":"Agile teams work in short cycles called sprints, usually a few weeks long."},
+{"say":"Each sprint ships something small, and feedback shapes what comes next."},
+{"say":"Methods like Scrum and Kanban are now very common."},
+{"say":"Now, the idea."},
+{"say":"Waterfall is not dead. Fixed, high-risk projects still need heavy planning."},
+{"say":"Most teams mix both. Plan the big picture, then adapt as you learn."},
+{"say":"Which one does your team use?"}
+]
