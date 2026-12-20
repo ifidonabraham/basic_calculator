@@ -1,0 +1,18 @@
+[
+{"say":"Can computers really understand language?"},
+{"say":"Let me walk you through the research."},
+{"say":"First, what we thought."},
+{"say":"In 1954, a Georgetown and IBM demo translated Russian sentences into English."},
+{"say":"Many people expected translation to be solved soon."},
+{"say":"So for decades, researchers wrote grammar rules by hand."},
+{"say":"Now, what changed."},
+{"say":"Later, programs learned patterns from huge piles of text instead."},
+{"say":"In 2013, Google researchers released Word2Vec, which turns words into numbers."},
+{"say":"Words with similar meanings ended up close together."},
+{"say":"In 2017, a Google paper introduced the Transformer."},
+{"say":"Models like BERT then learned from lots of text first, and were tuned for each task after."},
+{"say":"So what does it mean?"},
+{"say":"Search, translation and autocomplete all got far better."},
+{"say":"But spotting patterns in text is not the same as true understanding. Check important results yourself."},
+{"say":"Which language tool do you use most?"}
+]
