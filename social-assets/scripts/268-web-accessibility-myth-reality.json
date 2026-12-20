@@ -1,0 +1,17 @@
+[
+{"say":"Is web accessibility only about helping blind users?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says accessibility is a niche feature for a few people, so it can wait."},
+{"say":"WCAG, the Web Content Accessibility Guidelines, is the standard published by the W3C."},
+{"say":"Now, the reality."},
+{"say":"Accessibility covers vision, hearing, movement and thinking."},
+{"say":"It also helps with a broken arm, a bright sunny screen, or a noisy room."},
+{"say":"Captions are a good example. Many people watch with the sound off."},
+{"say":"WCAG has three levels: A, double A and triple A. Many laws and policies point to double A."},
+{"say":"So what should you do?"},
+{"say":"Try your site with only the Tab key. Can you reach everything?"},
+{"say":"Add alt text to images, and keep text contrast at four point five to one."},
+{"say":"Use real buttons and headings, so assistive tools can read the page."},
+{"say":"Which accessibility fix would you try first?"}
+]
