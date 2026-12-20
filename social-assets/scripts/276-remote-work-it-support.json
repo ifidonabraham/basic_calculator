@@ -1,0 +1,17 @@
+[
+{"say":"Working from home and something breaks. What do you do?"},
+{"say":"Here is the five minute version."},
+{"say":"First, the problem."},
+{"say":"At the office, IT can walk over to your desk."},
+{"say":"At home, they can't see your screen, your wifi or your laptop."},
+{"say":"So small issues turn into long back and forth messages."},
+{"say":"Now, the fix."},
+{"say":"Start with the basics. Restart, check your wifi, and make sure your VPN is connected."},
+{"say":"Keep your system updated, and turn on multi factor authentication."},
+{"say":"Then write a clear ticket. Say what you did, what you expected, and what happened instead."},
+{"say":"Add a screenshot and the exact error message. That saves the whole first round of questions."},
+{"say":"Now, do this today."},
+{"say":"Update your laptop and set up a password manager."},
+{"say":"Save your IT help contact somewhere you can reach even when the network is down."},
+{"say":"Which remote work problem eats up most of your time?"}
+]
