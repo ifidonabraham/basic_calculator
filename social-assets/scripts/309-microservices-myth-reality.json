@@ -1,0 +1,17 @@
+[
+{"say":"Do you need microservices to build a serious app?"},
+{"say":"Let's test a popular myth."},
+{"say":"First, the myth."},
+{"say":"The myth says modern apps must be split into many small services from day one."},
+{"say":"And that one big codebase, called a monolith, is always old and slow."},
+{"say":"Now, the reality."},
+{"say":"A microservice is a small program that owns one job, like payments or search."},
+{"say":"Teams can update and scale each one on its own. That is the real benefit."},
+{"say":"But now your parts talk over a network, and networks can be slow or fail."},
+{"say":"You also get more to deploy, more to monitor, and harder debugging."},
+{"say":"A well built monolith can serve many users, and it is often simpler to change."},
+{"say":"So, what should you do?"},
+{"say":"Start with one app, and keep its parts clearly separated inside."},
+{"say":"Split out a service only when you have a real reason, like a part that must grow on its own."},
+{"say":"Would you start with a monolith, or with microservices?"}
+]
