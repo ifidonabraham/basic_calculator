@@ -1,0 +1,17 @@
+[
+{"say":"Why do coding interviews ask you puzzles?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"An interview gives you a small problem to solve, out loud."},
+{"say":"DSA means data structures and algorithms. How you store data, and the steps you take."},
+{"say":"They want to see how you think, not only the final answer."},
+{"say":"Now, the technical version."},
+{"say":"Say you need two numbers in a list that add up to ten."},
+{"say":"The slow way checks every pair. Double the list, and the work grows about four times."},
+{"say":"The faster way remembers each number in a hash map."},
+{"say":"One pass through the list. That is O of n."},
+{"say":"So why does it matter?"},
+{"say":"The same choices decide whether real software feels fast or slow."},
+{"say":"Practise patterns, not memorised answers. Explain your thinking as you go."},
+{"say":"Which problem type gives you the most trouble?"}
+]
