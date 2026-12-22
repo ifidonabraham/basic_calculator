@@ -1,0 +1,18 @@
+[
+{"say":"Why does your website feel slow?"},
+{"say":"Here is the five minute version."},
+{"say":"First, the problem."},
+{"say":"Every extra second of waiting makes visitors more likely to leave."},
+{"say":"Most of a page's weight is usually images, scripts and fonts."},
+{"say":"And the browser has to download all of it before the page feels ready."},
+{"say":"Now, the fix."},
+{"say":"Start with images. Resize them, compress them, and use modern formats like WebP."},
+{"say":"Add lazy loading, so images below the screen load only when needed."},
+{"say":"Then send less code. Minify your files and remove scripts you do not use."},
+{"say":"Cache your files, and serve them from a CDN close to your visitors."},
+{"say":"Now, do this today."},
+{"say":"Run Lighthouse, the free test built into Chrome."},
+{"say":"Watch the Largest Contentful Paint. Google suggests keeping it under two and a half seconds."},
+{"say":"Then fix your biggest image first."},
+{"say":"What is the slowest site you have ever used?"}
+]
