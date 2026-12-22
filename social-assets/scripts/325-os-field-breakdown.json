@@ -1,0 +1,17 @@
+[
+{"say":"Where does the operating system show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"Windows runs most office computers."},
+{"say":"Linux runs a huge share of servers, and Android is built on the Linux kernel."},
+{"say":"And macOS is popular with developers and designers."},
+{"say":"Next, what the job involves."},
+{"say":"Help desk teams install updates, reset passwords and fix settings."},
+{"say":"System administrators manage users, permissions and patches across many machines."},
+{"say":"A lot of that happens in a command line, not with a mouse."},
+{"say":"Finally, the skill to learn."},
+{"say":"Start with the command line. PowerShell on Windows, Bash on Linux and macOS."},
+{"say":"Then learn file permissions and how processes work."},
+{"say":"Try Linux in a virtual machine. It costs nothing."},
+{"say":"Which operating system do you use every day?"}
+]
