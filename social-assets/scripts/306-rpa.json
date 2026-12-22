@@ -1,0 +1,18 @@
+[
+{"say":"What is RPA, and why do offices love it?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Picture someone copying numbers from an email into a spreadsheet, again and again."},
+{"say":"RPA is a software robot that does those same clicks and keystrokes for you."},
+{"say":"It doesn't change the apps. It just uses them like a person would."},
+{"say":"It works best on boring tasks that follow the same rules every time."},
+{"say":"Now, the technical version."},
+{"say":"A bot reads the screen, finds buttons and fields, then sends clicks and keystrokes."},
+{"say":"It works through the user interface, so old systems with no API can still be used."},
+{"say":"A script holds the steps, and an orchestrator schedules the bots and logs what they did."},
+{"say":"The catch is that if a button moves, the bot can break."},
+{"say":"So why does it matter?"},
+{"say":"Many companies use RPA for repetitive back office work, like invoices and data entry."},
+{"say":"But fix the process first. A bad process run faster is still a bad process."},
+{"say":"Have you ever built a bot for your boring tasks?"}
+]
