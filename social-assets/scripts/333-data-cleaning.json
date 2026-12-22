@@ -1,0 +1,17 @@
+[
+{"say":"Is cleaning data really most of the job?"},
+{"say":"Here's what the research says."},
+{"say":"First, what we thought."},
+{"say":"For years, data work meant building models and charts."},
+{"say":"Cleaning was seen as a boring chore to rush through before the real work."},
+{"say":"Then, what changed."},
+{"say":"Surveys of data scientists kept finding the same thing. Most of their time goes to preparing data."},
+{"say":"In 2014, Hadley Wickham published a paper called Tidy Data."},
+{"say":"Each variable is a column. Each observation is a row. Each value is a cell."},
+{"say":"Messy data gives wrong answers. Garbage in, garbage out."},
+{"say":"Finally, what it means."},
+{"say":"Cleaning is not a side task. It is the core skill."},
+{"say":"Check for missing values, duplicates and wrong types before any analysis."},
+{"say":"Learn SQL and pandas, so you can clean the same way every time."},
+{"say":"What is the messiest dataset you have ever seen?"}
+]
