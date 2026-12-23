@@ -1,0 +1,18 @@
+[
+{"say":"Why do data people care so much about statistics?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Statistics is how we make sense of lots of numbers."},
+{"say":"The average, or mean, gives you one number for the middle."},
+{"say":"But a few huge values can drag the average way off."},
+{"say":"The median is the middle value, so it stays steady."},
+{"say":"Now, the technical version."},
+{"say":"Standard deviation measures how spread out your data is around the mean."},
+{"say":"You usually can't measure everyone, so you take a sample and estimate."},
+{"say":"A bigger, random sample gives a more reliable estimate."},
+{"say":"And correlation does not mean causation."},
+{"say":"So why does it matter?"},
+{"say":"Every dashboard, report and experiment rests on these ideas."},
+{"say":"Learn the mean, the median and the spread before any fancy tool."},
+{"say":"Which statistic confused you the most?"}
+]
