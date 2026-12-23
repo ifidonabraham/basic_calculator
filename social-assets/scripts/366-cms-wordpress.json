@@ -1,0 +1,17 @@
+[
+{"say":"Where does WordPress still show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"WordPress launched in 2003 as a simple blogging tool."},
+{"say":"Today it runs a huge share of the websites on the internet."},
+{"say":"You find it at agencies, publishers and small businesses."},
+{"say":"Next, what the job involves."},
+{"say":"You pick a theme, then add plugins to give the site new features."},
+{"say":"You keep the core, themes and plugins updated, because old plugins are a common way sites get hacked."},
+{"say":"You also handle backups, page speed, and the editors who use the site every day."},
+{"say":"Finally, the skill to learn."},
+{"say":"Start with HTML, CSS and a little PHP, because WordPress is written in PHP."},
+{"say":"Then learn how a database stores posts."},
+{"say":"And how a headless CMS serves content through an API."},
+{"say":"Which CMS have you worked with?"}
+]
