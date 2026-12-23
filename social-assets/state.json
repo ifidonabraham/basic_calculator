@@ -1,5 +1,5 @@
 {
-  "next": 366,
+  "next": 374,
   "posted": [
     {
       "idx": 98,
@@ -705,6 +705,13 @@
       "title": "Monolithic architecture in 5 Minutes: What You Actually Need to Know",
       "media_id": "18112189196213626",
       "posted_at": "2026-12-23T10:20:02Z",
+      "type": "reel"
+    },
+    {
+      "idx": 366,
+      "title": "Where CMS evolution (WordPress era) Actually Shows Up in Real Tech Jobs",
+      "media_id": "18201887902392698",
+      "posted_at": "2026-12-23T13:18:50Z",
       "type": "reel"
     }
   ],
