@@ -1,0 +1,17 @@
+[
+{"say":"Is server administration still about logging into machines by hand?"},
+{"say":"Let me show you what changed."},
+{"say":"First, what we thought."},
+{"say":"For years, a server was a physical machine in a rack."},
+{"say":"An admin logged in, installed software and edited config files by hand."},
+{"say":"Over time every server became unique, and nobody could rebuild one from memory."},
+{"say":"Now, what changed."},
+{"say":"In 2006, Amazon launched EC2, and renting a server took a few clicks."},
+{"say":"Tools like Puppet, Chef and Ansible let you describe a server in a file."},
+{"say":"Then in 2013, Docker packaged apps so they run the same anywhere."},
+{"say":"The server became something you rebuild, not something you repair."},
+{"say":"So what does it mean?"},
+{"say":"Admins now write code, keep configs in Git, and treat servers as replaceable."},
+{"say":"But Linux, networking and troubleshooting still matter. The tools sit on top of them."},
+{"say":"Do you still fix servers by hand, or rebuild them from code?"}
+]
