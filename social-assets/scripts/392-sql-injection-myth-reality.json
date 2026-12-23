@@ -1,0 +1,17 @@
+[
+{"say":"Can one text box really break into a database?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: SQL injection is old news, and a firewall stops it."},
+{"say":"Here is how the trick works."},
+{"say":"A site builds its database query by gluing in whatever you type."},
+{"say":"Now, the reality."},
+{"say":"An attacker types SQL code instead of a name, and the database runs it."},
+{"say":"This was written about back in 1998, and injection is still on the OWASP Top 10."},
+{"say":"A normal firewall sees ordinary web traffic, so it lets it through."},
+{"say":"So what should you do?"},
+{"say":"Use parameterized queries. Input is then always treated as data, never as code."},
+{"say":"Give the database account only the permissions it needs."},
+{"say":"Check input too, but never rely on that alone."},
+{"say":"Which one will you check first?"}
+]
