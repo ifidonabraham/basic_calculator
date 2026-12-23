@@ -1,0 +1,18 @@
+[
+{"say":"Is a monolith really a bad idea?"},
+{"say":"Here is the five minute version."},
+{"say":"First, the problem."},
+{"say":"A monolith is one application, built and deployed as a single unit."},
+{"say":"At first that is simple and fast to build."},
+{"say":"But as it grows, every change touches the same code, and one small bug can affect everything."},
+{"say":"Now, the fix."},
+{"say":"Do not rush to microservices. Split the code into clear modules with strict boundaries."},
+{"say":"Keep one codebase and one deploy, but give each part its own folder and its own tests."},
+{"say":"If one part truly needs to scale on its own, pull out only that part."},
+{"say":"Many teams run a well organized monolith for years without trouble."},
+{"say":"Now, do this today."},
+{"say":"Draw your app as boxes, one for each feature."},
+{"say":"Circle any feature that reaches into the others' code."},
+{"say":"Then fix that one boundary first."},
+{"say":"Would you start with a monolith or microservices?"}
+]
