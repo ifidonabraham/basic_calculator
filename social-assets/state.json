@@ -1,5 +1,5 @@
 {
-  "next": 415,
+  "next": 388,
   "posted": [
     {
       "idx": 98,
@@ -754,6 +754,13 @@
       "title": "Where DevOps and CI/CD pipelines Actually Shows Up in Real Tech Jobs",
       "media_id": "18347510557302325",
       "posted_at": "2026-12-24T17:19:08Z",
+      "type": "reel"
+    },
+    {
+      "idx": 415,
+      "title": "The Research Behind Headless CMS: What's Actually Changed",
+      "media_id": "18448869331194930",
+      "posted_at": "2026-12-24T19:20:28Z",
       "type": "reel"
     }
   ],
