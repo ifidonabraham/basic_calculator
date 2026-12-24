@@ -1,0 +1,17 @@
+[
+{"say":"Where do DevOps and CICD pipelines show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"CICD means continuous integration and continuous delivery."},
+{"say":"Almost every software team that ships often uses a pipeline."},
+{"say":"You find it at startups, banks and cloud companies."},
+{"say":"Next, what the job involves."},
+{"say":"Every time someone pushes code, the pipeline builds it and runs the tests."},
+{"say":"If the tests pass, it deploys the change, so releases become small and routine."},
+{"say":"You also keep the pipeline fast, protect the secrets, and make sure a bad release can be rolled back."},
+{"say":"Finally, the skill to learn."},
+{"say":"Start with Git and the Linux command line."},
+{"say":"Then write a simple pipeline in a tool like GitHub Actions or Jenkins."},
+{"say":"Then learn Docker, so your app runs the same everywhere."},
+{"say":"Which pipeline tool have you used?"}
+]
