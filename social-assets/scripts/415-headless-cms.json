@@ -1,0 +1,18 @@
+[
+{"say":"What does a headless CMS actually change?"},
+{"say":"Let me walk you through it."},
+{"say":"First, what we thought."},
+{"say":"For years, a CMS like WordPress built the whole website for you."},
+{"say":"Content and design lived together in one system."},
+{"say":"One site, one theme, one place to publish."},
+{"say":"Then phones, apps and smart screens all wanted the same content."},
+{"say":"Next, what changed."},
+{"say":"A headless CMS removes the head. That's the front end."},
+{"say":"It only stores your content, and shares it through an API."},
+{"say":"Any front end can fetch it. A website, a mobile app, even a kiosk."},
+{"say":"Editors keep a friendly screen to write in, and developers pick their own tools."},
+{"say":"So what does it mean?"},
+{"say":"You gain flexibility, but you build and host the front end yourself."},
+{"say":"For a simple blog, a traditional CMS can still be the better pick."},
+{"say":"Have you used a headless CMS yet?"}
+]
