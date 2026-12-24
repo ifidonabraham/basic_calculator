@@ -1,0 +1,17 @@
+[
+{"say":"Can a computer be unfair?"},
+{"say":"Let me show you 2005 versus today."},
+{"say":"First, 2005."},
+{"say":"Most software followed rules that a person wrote by hand."},
+{"say":"If a result looked unfair, you could read the code and find the rule."},
+{"say":"Next, the problem."},
+{"say":"Machine learning systems learn patterns from past data."},
+{"say":"If that data is skewed, the system copies the skew."},
+{"say":"In 2018, the Gender Shades study found face analysis tools made far more mistakes on darker skinned women."},
+{"say":"Now, today."},
+{"say":"Teams test results across different groups, and publish model cards that explain a system's limits."},
+{"say":"Some regions now require checks on high risk systems, too."},
+{"say":"So what's the idea?"},
+{"say":"Check your data, measure every group, and keep a person in the loop."},
+{"say":"Would you trust a system that never gets audited?"}
+]
