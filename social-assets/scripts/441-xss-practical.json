@@ -1,0 +1,17 @@
+[
+{"say":"What if a comment box could run code?"},
+{"say":"Here is cross site scripting in five minutes."},
+{"say":"First, the problem."},
+{"say":"A site shows text that users type, like comments or names."},
+{"say":"If it prints that text as raw HTML, an attacker can type a script instead."},
+{"say":"Then every visitor's browser runs it, as if the site wrote it."},
+{"say":"That script can read the page, act as the user, or grab a session cookie."},
+{"say":"Now, the fix."},
+{"say":"Treat everything users type as text, never as code."},
+{"say":"Escape it on output, so angle brackets show up as plain characters."},
+{"say":"Add a Content Security Policy, and mark session cookies as HTTP only."},
+{"say":"Finally, do this today."},
+{"say":"Search your code for places that insert raw HTML, like inner HTML."},
+{"say":"Swap them for safe text methods, and let your framework escape for you."},
+{"say":"Where have you seen user input go wrong?"}
+]
