@@ -1,0 +1,18 @@
+[
+{"say":"How did businesses predict the future in 2005?"},
+{"say":"Let's compare then and now."},
+{"say":"First, 2005."},
+{"say":"Most companies looked backward, at reports of what already happened."},
+{"say":"Forecasts came from a small team of statisticians, working in spreadsheets and desktop software."},
+{"say":"Now, the problem."},
+{"say":"Models were slow to build, and ran on small samples of data."},
+{"say":"And old patterns can stop working when the world changes."},
+{"say":"Now, today."},
+{"say":"Cloud computing made it cheap to store and process huge amounts of data."},
+{"say":"Teams train models on past data to forecast demand, spot fraud, or flag customers who may leave."},
+{"say":"Free Python libraries let an analyst train a model in a few lines of code."},
+{"say":"Here's the idea."},
+{"say":"A prediction is not a promise. It is a probability."},
+{"say":"So test every model against what really happened, and keep checking."},
+{"say":"What would you most like to predict with data?"}
+]
