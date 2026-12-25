@@ -1,0 +1,18 @@
+[
+{"say":"What does a load balancer actually do?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"Picture a busy shop with one checkout."},
+{"say":"The line gets long, and everyone waits."},
+{"say":"So the shop opens more checkouts, and a greeter sends each customer to a free one."},
+{"say":"A load balancer does that for websites. It shares visitors across many servers."},
+{"say":"Now, the technical version."},
+{"say":"Requests arrive at one address. The load balancer forwards each one to a server behind it."},
+{"say":"It picks with a rule, like round robin, or least connections."},
+{"say":"Health checks spot a server that stopped responding, and stop sending it traffic."},
+{"say":"Some work at layer four, with TCP. Others work at layer seven, and read the HTTP request."},
+{"say":"So why does it matter?"},
+{"say":"If one server fails, the site stays up. If traffic grows, you add more servers."},
+{"say":"Tools like NGINX and HAProxy do this job, and cloud providers offer it as a service."},
+{"say":"Have you ever set one up?"}
+]
