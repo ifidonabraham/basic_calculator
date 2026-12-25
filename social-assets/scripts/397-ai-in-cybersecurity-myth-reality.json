@@ -1,0 +1,17 @@
+[
+{"say":"Can AI really stop every hacker?"},
+{"say":"Let me separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"The myth says: smart software makes you unhackable, and security teams are no longer needed."},
+{"say":"Here is the job it was built for."},
+{"say":"Security tools log huge numbers of events, far more than people can read."},
+{"say":"Now, the reality."},
+{"say":"Machine learning learns what normal looks like, then flags what looks unusual."},
+{"say":"Email spam filters have used this idea for years."},
+{"say":"But it makes mistakes. It can miss new attacks, and it can raise false alarms."},
+{"say":"Attackers use smart tools too, for example to write more convincing phishing emails."},
+{"say":"So what should you do?"},
+{"say":"Treat it as a helper. A person should review what it flags."},
+{"say":"Keep the basics: updates, backups and multi-factor authentication."},
+{"say":"Which basic do you trust the most?"}
+]
