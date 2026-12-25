@@ -1,0 +1,18 @@
+[
+{"say":"Where do DDoS attacks show up in real tech jobs?"},
+{"say":"Let me break it down."},
+{"say":"First, where it shows up."},
+{"say":"DDoS means distributed denial of service."},
+{"say":"Many machines flood one site with traffic, until real users can't get in."},
+{"say":"Any company with a public website can be a target, like banks, games and shops."},
+{"say":"In 2016, the Mirai botnet hit a DNS provider called Dyn, and big sites went dark for hours."},
+{"say":"Next, what the job involves."},
+{"say":"Security and operations teams watch traffic for sudden spikes that don't look like normal users."},
+{"say":"When it hits, they filter the bad traffic with rate limits or a content delivery network."},
+{"say":"Afterward, they write down what happened and update the runbook."},
+{"say":"Finally, the skill to learn."},
+{"say":"Start with networking basics, like IP, DNS and HTTP."},
+{"say":"Then learn to read logs and traffic graphs on Linux."},
+{"say":"Then practice a response plan, so you know who does what before an attack."},
+{"say":"Would you want to be on call when it happens?"}
+]
