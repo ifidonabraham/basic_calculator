@@ -1,0 +1,18 @@
+[
+{"say":"What has research found about code review?"},
+{"say":"Let me walk you through it."},
+{"say":"First, what we thought."},
+{"say":"In 1976, Michael Fagan described formal code inspections at IBM."},
+{"say":"Teams met in a room and read code line by line."},
+{"say":"The goal was simple. Catch bugs before they ship."},
+{"say":"Then pull requests made review part of daily work."},
+{"say":"Next, what changed."},
+{"say":"Researchers at Microsoft studied how reviews really work."},
+{"say":"Finding bugs was what people expected."},
+{"say":"But reviewers also shared knowledge, and improved the design."},
+{"say":"A published study at Google points the same way. Review also helps teams keep code readable."},
+{"say":"So what does it mean?"},
+{"say":"Review the code, not the person. Keep changes small, so they are easy to read."},
+{"say":"Treat review as teaching time, not just a bug hunt."},
+{"say":"Does your team review code?"}
+]
