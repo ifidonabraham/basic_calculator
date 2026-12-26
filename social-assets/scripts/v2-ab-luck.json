@@ -1,0 +1,44 @@
+[
+ {
+  "say": "These two buttons are exactly the same."
+ },
+ {
+  "say": "Watch one of them win anyway.",
+  "gap": 0.25
+ },
+ {
+  "say": "Every visitor has the same ten percent chance to click.",
+  "show": "Every visitor has the same 10% _ chance to click.",
+  "gap": 0.2
+ },
+ {
+  "say": "Eighty visitors in, B has more than double the clicks.",
+  "show": "80 visitors in, B has more than double the clicks.",
+  "gap": 0.25
+ },
+ {
+  "say": "So people stop the test, and ship B.",
+  "gap": 0.3
+ },
+ {
+  "say": "But keep it running.",
+  "gap": 1.5
+ },
+ {
+  "say": "At one thousand, it's a dead tie.",
+  "show": "At 1,000 _ it's a dead tie.",
+  "gap": 0.25
+ },
+ {
+  "say": "B was never better. B was lucky.",
+  "gap": 0.25
+ },
+ {
+  "say": "So pick your visitor count before you start.",
+  "gap": 0.15
+ },
+ {
+  "say": "Because luck can look exactly like winning, even when",
+  "gap": 0.02
+ }
+]
