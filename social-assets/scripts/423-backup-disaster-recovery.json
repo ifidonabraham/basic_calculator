@@ -1,0 +1,18 @@
+[
+{"say":"What happens to your data when a server dies?"},
+{"say":"Let's compare then and now."},
+{"say":"First, 2005."},
+{"say":"Many companies copied their files to magnetic tape every night."},
+{"say":"Someone carried the tapes to another building, and hoped they would work."},
+{"say":"Now, the problem."},
+{"say":"Tapes were slow, and nobody tested them until disaster struck."},
+{"say":"Then a restore could take days, and sometimes it simply failed."},
+{"say":"Now, today."},
+{"say":"Backups go to the cloud, and run on a schedule without anyone touching them."},
+{"say":"Snapshots capture a whole system, so a server can come back in minutes."},
+{"say":"Teams also set two goals: how much data they can lose, and how fast they must recover."},
+{"say":"Here's the idea."},
+{"say":"Follow the three two one rule. Three copies, two kinds of storage, and one copy offsite."},
+{"say":"And test your restore, because a backup you never tested is only a hope."},
+{"say":"Have you ever restored a backup for real?"}
+]
