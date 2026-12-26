@@ -1,0 +1,18 @@
+[
+{"say":"How did websites go from shared hosting to serverless?"},
+{"say":"Let me explain it twice."},
+{"say":"First, the simple version."},
+{"say":"In the early 2000s, most small sites lived on shared hosting."},
+{"say":"Many websites shared one computer, for a small monthly fee."},
+{"say":"Then sites grew, and sharing one machine got slow and limiting."},
+{"say":"In 2014, Amazon announced Lambda. You upload code, and it runs only when needed."},
+{"say":"Now, the technical version."},
+{"say":"Shared hosting gives you a folder on a server someone else runs."},
+{"say":"A virtual private server gives you your own slice, and you manage the operating system."},
+{"say":"Serverless is different. You deploy functions, and the platform runs them on demand."},
+{"say":"Servers still exist. You just don't manage them, and you pay for what runs."},
+{"say":"So why does it matter?"},
+{"say":"Your hosting choice changes your cost, your speed, and how much you maintain."},
+{"say":"Start simple. Learn how a request reaches your code before picking a platform."},
+{"say":"Which hosting did you start on?"}
+]
