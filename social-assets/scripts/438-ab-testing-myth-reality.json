@@ -1,0 +1,17 @@
+[
+{"say":"Does an A B test really prove which version wins?"},
+{"say":"Let's separate myth from reality."},
+{"say":"First, the myth."},
+{"say":"Version B has a higher number, so B wins."},
+{"say":"Stop the test the moment one version pulls ahead."},
+{"say":"Now, the reality."},
+{"say":"Visitors are split at random into two groups, and each group sees one version."},
+{"say":"Luck makes the numbers wobble, especially with few visitors."},
+{"say":"Keep checking and stop at the first lead, and you can crown a fake winner."},
+{"say":"People call that peeking."},
+{"say":"So what should you do?"},
+{"say":"Pick one metric before you start, like sign ups."},
+{"say":"Decide how many visitors you need, and how long to run, in advance."},
+{"say":"Then wait for the full run, and only then read the result."},
+{"say":"Have you ever stopped a test too early?"}
+]
