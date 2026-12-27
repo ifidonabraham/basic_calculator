@@ -1,0 +1,14 @@
+[
+{"say":"Your message didn't go to space.","gap":0.12},
+{"say":"It went to the bottom of the ocean.","gap":0.15},
+{"say":"Through a cable about as thick as a garden hose.","gap":0.15},
+{"say":"Inside, strands of glass as thin as a hair carry your calls as flashes of light.","gap":0.22},
+{"say":"Sharks have bitten these cables.","gap":0.15},
+{"say":"But sharks aren't the problem. Ships are.","gap":0.15},
+{"say":"Anchors and fishing boats cause two out of three breaks.","show":"Anchors and fishing boats cause 2 out of 3 breaks.","gap":0.3},
+{"say":"Then, in March twenty twenty four,","show":"Then, in March 2024 _ _","gap":0.1},
+{"say":"four cables went dark on the same day.","show":"4 cables went dark on the same day.","gap":0.2},
+{"say":"The suspect? An underwater rock slide.","gap":0.3},
+{"say":"Thirteen countries were hit. Including Nigeria.","show":"13 countries were hit. Including Nigeria.","gap":0.3},
+{"say":"That's how thin the internet really is.","gap":0.45}
+]

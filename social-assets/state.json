@@ -827,5 +827,14 @@
       "type": "reel"
     }
   ],
-  "failures": []
+  "failures": [],
+  "ready": [
+    {
+      "slug": "v3-ocean-cable",
+      "title": "Your message didn't go to space",
+      "file": "videos/v3-ocean-cable.mp4",
+      "thumb_offset": 15000,
+      "caption": "Your WhatsApp to someone abroad probably never leaves the planet.\n\nIt runs along the seabed, through glass strands as thin as hair. On 14 March 2024, four of those cables failed near Ivory Coast and 13 African countries felt it. The last one took about two months to be fully fixed.\n\nDid your internet go off that day? Where were you?\n\n#submarinecables #howtheinternetworks #nigeriatech"
+    }
+  ]
 }

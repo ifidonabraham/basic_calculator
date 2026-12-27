@@ -5,6 +5,7 @@ import json, os, subprocess, sys, tempfile, wave
 from multiprocessing import Process
 import numpy as np
 SR, FPS = 44100, 30
+GL = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]   # lets three.js pages render without a GPU
 rng = np.random.RandomState(3)
 T = lambda n: np.arange(int(n * SR)) / SR
 SCALE = [0, 2, 4, 7, 9]
@@ -27,6 +28,9 @@ def sfx(k, a):
     if k == "slide": t = T(.55); return np.sin(2*np.pi*(520*t - 330*t*t)) * np.exp(-t*3) * np.minimum(1, t/.02) * .28
     if k == "whoosh": t = T(.7); return lp(rng.randn(len(t)), 1400) * np.sin(np.pi*t/.7)**2 * .55
     if k == "riser": t = T(a); return (lp(rng.randn(len(t)), 3000) * .35 + np.sin(2*np.pi*(110*t + 110*t*t/a)) * .18) * (t/a)**2 * .5
+    if k == "splash": t = T(1.4); return (lp(rng.randn(len(t)), 900) * np.exp(-t*3.2) * 1.5 + lp(rng.randn(len(t)), 5000) * np.exp(-t*14) * .5) * np.minimum(1, t/.01) * .8
+    if k == "rumble": t = T(a); return np.tanh(lp(rng.randn(len(t)), 90) * 9) * np.sin(np.pi * np.minimum(1, t/a))**.7 * .6
+    if k == "crack": t = T(.5); return (np.diff(rng.randn(len(t)), prepend=0) * np.exp(-t*40) * .5 + sum(np.sin(2*np.pi*f*t) * np.exp(-t*d) for f, d in ((190, 9), (431, 14), (977, 22))) * .3)
     raise ValueError(k)
 
 
@@ -47,10 +51,28 @@ def music(n, total):
     m[:SR*2] += m[n:n+SR*2]; return m[:n]
 
 
+def music_dark(n, total):
+    """deep, tense documentary bed: slow drone, heartbeat pulse, sparse high notes"""
+    t = np.arange(n) / SR; m = np.zeros(n); hz = lambda k: 440 * 2 ** ((k - 69) / 12); bar = total / max(1, round(total / 4.8))
+    for i, c in enumerate([(33, 45, 52, 60), (29, 41, 48, 57), (31, 43, 50, 59), (28, 40, 47, 56)] * 8):
+        a, b = i * bar - .8, (i + 1) * bar + .8
+        if a > total: break
+        e = np.clip((t - a) / 1.6, 0, 1) * np.clip((b - t) / 1.6, 0, 1)
+        for k in c: m += e * (np.sin(2*np.pi*hz(k)*t) + .6*np.sin(2*np.pi*hz(k)*1.004*t) + .3*np.sin(2*np.pi*hz(k)*2*t)) * .055
+    def add(x, s):
+        i = int(s * SR)
+        if i < n: x = x[:n - i]; m[i:i+len(x)] += x
+    for i in range(int(total / (bar / 4)) + 1):
+        for o, v in ((0, .5), (.22, .3)): q = T(.3); add(np.sin(2*np.pi*(44*q + 3*(1-np.exp(-q*25)))) * np.exp(-q*13) * v, i * bar / 4 + o)
+        q = T(.04); add(lp(np.diff(rng.randn(len(q)), prepend=0), 9000) * np.exp(-q*90) * .12, i * bar / 4 + bar / 8)
+        if i % 4 == 2: add(np.pad(mallet(hz([76, 72, 74, 71][(i // 4) % 4]), 1.6), (0, 10)) * .14, i * bar / 4)
+    return m
+
+
 def shoot(page, frames, d):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        g = p.chromium.launch().new_page(viewport={"width": 1080, "height": 1920}); g.goto("file://" + os.path.abspath(page)); g.wait_for_timeout(500)
+        g = p.chromium.launch(args=GL).new_page(viewport={"width": 1080, "height": 1920}); g.goto("file://" + os.path.abspath(page)); g.wait_for_timeout(500)
         for i in frames: g.evaluate(f"render({i/FPS})"); g.screenshot(path=f"{d}/{i:05d}.jpg", type="jpeg", quality=93)
 
 
@@ -58,13 +80,13 @@ def main():
     from playwright.sync_api import sync_playwright
     page, voice, out = sys.argv[1:4]
     with sync_playwright() as p:
-        g = p.chromium.launch().new_page(); g.goto("file://" + os.path.abspath(page)); g.wait_for_timeout(300)
-        total, ev = g.evaluate("[TOTAL, window.SFX||[]]")
+        g = p.chromium.launch(args=GL).new_page(); g.goto("file://" + os.path.abspath(page)); g.wait_for_timeout(300)
+        total, ev, mood = g.evaluate("[TOTAL, window.SFX||[], window.MUSIC||'']")
     nf = int(total * FPS); total = nf / FPS; d = tempfile.mkdtemp(); W = os.cpu_count() or 2
     ps = [Process(target=shoot, args=(page, range(k, nf, W), d)) for k in range(W)]
     [p.start() for p in ps]; [p.join() for p in ps]
     assert len(os.listdir(d)) == nf, "frames missing"
-    n = int(total * SR); mus = music(n, total); fx = np.zeros((n, 2))
+    n = int(total * SR); mus = (music_dark if mood == "dark" else music)(n, total); fx = np.zeros((n, 2))
     for t, k, a, pan, vol in ev:
         s = sfx(k, a) * vol; i = int(t * SR)
         if i >= n: continue
@@ -76,7 +98,7 @@ def main():
     mix = v[:, None] + mus[:, None] * duck[:, None] * .42 + fx * .8; mix = np.tanh(mix) * .95
     a = d + ".wav"
     with wave.open(a, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype("<i2").tobytes())
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{d}/%05d.jpg", "-i", a, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{d}/%05d.jpg", "-i", a, "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p",
         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", out])
     def rms(x): return round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1)
     print("ok", out, round(total, 2), "s | rms dB voice", rms(v), "music", rms(mus * duck * .42), "sfx", rms(fx * .8))

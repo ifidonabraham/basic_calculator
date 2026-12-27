@@ -1,0 +1,39 @@
+# Binary Understanding: playbook
+The posting run reads this before every video. The daily review edits it when the evidence says so. Newest learning wins.
+Abraham's verdict on the old videos (words on a black screen, robot voice): "terrible", "irritating". Never return to that look.
+
+## The bar
+Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`, `scripts/v3-ocean-cable.json`). Every video must look at least this good. If it does not, do not post it: a skipped slot is better than a weak video.
+
+## The formula (from studying Zack D. Films, neuronvisuals and other top faceless channels, Dec 2026)
+1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
+2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
+3. **25-40 s, 70-100 words, 10-12 lines.** New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
+4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
+5. **A "But..." turn** about halfway, then rising stakes with real numbers, a date or a place. Nigeria or Africa when it is truly part of the story.
+6. **End on a punchline fact.** No "follow for more", no question card. Last picture should connect to the first so it loops.
+7. **Captions**: 2-5 words at a time, big, y about 1395. Keep key visuals between y=200 and y=1300.
+8. **Sound**: every impact, cut and movement has a sound (`window.SFX`). `window.MUSIC='dark'` for tense stories, unset for playful ones.
+9. **Truth**: open the source pages and check every number, name and date. Never invent. If a fact is only "suspected", say so.
+
+## Variety
+Never re-skin the ocean video. Each story gets its own world, palette and objects. Do not use the same setting twice in 5 posts. Reuse helpers in `kit3d.js`, and add new good ones to it (person, phone, room, city, chip, robot arm, coin...).
+
+## How to build (from social-assets/)
+1. Script: `scripts/v3-<slug>.json`, list of `{"say","show"?,"gap"?}`. `show` = caption text with the same word count as `say` (`_` = silent filler, for spoken numbers).
+2. `python3 tools/v2/voice.py scripts/v3-<slug>.json /tmp/<slug>.wav tools/v3/tl_<slug>.js am_michael 1.08`
+3. `tools/v3/<slug>.js` (scenes: `shot(startTime, ()=>{build scene once; return t=>{animate; draw(scene,cam)}})`) and `tools/v3/<slug>.html`, modelled on ocean. Then `sh tools/v3/build.sh <slug>`.
+4. Stills: `python3 tools/v3/sheet.py tools/v3/<slug>.html 0,1.2,2.5,... /tmp/a.png`, every ~1.2 s across the whole video, and Read them. Expect two or three rounds of fixes. Check: glare, objects cut off, camera inside an object, captions covering the subject, empty frames, things that look wrong or cheap.
+5. `python3 tools/v2/render.py tools/v3/<slug>.html /tmp/<slug>.wav videos/v3-<slug>.mp4` (about 7-10 min; run in background and poll). Then Read a contact sheet from the mp4 itself.
+
+## Known traps
+- Bloom: normal surfaces stay under 1.0; use `glow(color, 1.5+)` only for things that emit light. Keep lamp power modest or sand and metal blow out.
+- Clone vectors shared by two curves. Rocks need `mergeVertices` (already in `rock()`). Sprites near the globe need `depthTest=false`.
+- Put the camera so the key action is centred: the frame is narrow (9:16).
+
+## Captions and posting
+Caption: first line is the hook in new words, then 2-3 short human sentences with one extra fact not in the video, one real question, 3 specific hashtags. Write like a curious Nigerian techie talking to friends: plain, warm, no hype, no corporate tone. Do not claim personal experiences that did not happen.
+Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
+
+## Learnings (daily review adds dated lines here, with the numbers behind them)
+- 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. No analytics access yet.

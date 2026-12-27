@@ -1,0 +1,21 @@
+# Story ideas (top = next). Mark `[x] slug date` when posted. Angles are unverified until a run checks sources.
+- [x] ready: v3-ocean-cable (made 2026-12-27)
+- [ ] You deleted that photo. It is still on your phone. (what "delete" really does; storage as a warehouse, label removed, box stays; note how modern encrypted phones differ)
+- [ ] When you tap to pay, a race starts. (card, terminal, bank, network and back in about a second or two)
+- [ ] The most expensive bug in history? Ariane 5, 1996: a number too big for its box.
+- [ ] A moth stopped a computer. (Harvard Mark II, 1947; the word "bug" was older)
+- [ ] Your phone finds you with clocks, not maps. (GPS satellites, atomic clocks, Einstein's correction)
+- [ ] One man noticed a half-second delay and stopped a huge hack. (XZ Utils, March 2024)
+- [ ] The padlock in your browser is made of prime numbers.
+- [ ] A company guards the internet with lava lamps. (Cloudflare)
+- [ ] The whole internet has a phone book, and it is easy to lie to. (DNS)
+- [ ] One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024)
+- [ ] Your password isn't stored. A fingerprint of it is. (hashing)
+- [ ] The first computer programmer never saw a computer. (Ada Lovelace)
+- [ ] Why a bigger number is wrong at midnight. (Y2K, and 2038 next)
+- [ ] Inside a chip, the wires are smaller than a virus.
+- [ ] Why your phone gets hot: billions of switches.
+- [ ] How a text beat the network in Kenya. (M-Pesa, SMS and USSD)
+- [ ] The cloud is a building that drinks water. (data centres, cooling)
+- [ ] A worm took down a tenth of the internet by mistake. (Morris worm, 1988; "about 10%" is an estimate)
+- [ ] QR codes still work with a piece torn off. (error correction)
