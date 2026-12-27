@@ -837,6 +837,18 @@
    "posted_at": "2026-12-27T13:14:42Z",
    "type": "reel",
    "format": "v3"
+  },
+  {
+   "idx": null,
+   "slug": "v3-deleted-photo",
+   "title": "You deleted that photo. It's still there.",
+   "hook": "You deleted that photo. It's still there.",
+   "topic": "what delete really does to a file",
+   "seconds": 37.9,
+   "media_id": "18178321816462574",
+   "posted_at": "2026-12-27T17:38:16Z",
+   "type": "reel",
+   "format": "v3"
   }
  ],
  "failures": [],
