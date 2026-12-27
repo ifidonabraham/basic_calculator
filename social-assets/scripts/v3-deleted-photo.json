@@ -1,0 +1,13 @@
+[
+{"say":"You deleted that photo. It's still there.","gap":0.12},
+{"say":"For thirty days, your iPhone keeps it in Recently Deleted.","show":"For 30 days, your iPhone keeps it in Recently Deleted.","gap":0.15},
+{"say":"After that, it's gone. Right?","gap":0.3},
+{"say":"Not on a hard drive. Delete erases nothing.","gap":0.15},
+{"say":"It only tears out the index card that says where the photo lives.","gap":0.2},
+{"say":"The photo stays on the disk until something new is saved on top.","gap":0.25},
+{"say":"That's how recovery tools bring back pictures people thought were gone.","gap":0.3},
+{"say":"Modern phones usually wipe freed space quickly.","gap":0.2},
+{"say":"So your photo's fate depends on where it lives.","gap":0.3},
+{"say":"Delete never means erase.","gap":0.25},
+{"say":"It means: you can have this space back.","gap":0.45}
+]

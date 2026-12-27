@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_deleted-photo.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="deleted.bundle.js"></script><script>
+window.MUSIC='dark';
+const S=SHOTS,W=(l,i)=>WORDS.filter(w=>w[3]==l)[i][1];
+window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.5]),[.78,'stamp',0,0,.9],[W(0,4)+.12,'riser',.2,0,.5],[W(0,5)+.05,'ding',1,0,.7],
+ ...[0,1,2,3,4,5].map(i=>[W(1,2)+.2+i*.42,'tick',i,0,.5]),[W(2,3)-.1,'crack',0,0,.8],[W(2,3)-.1,'boom',0,0,.7],[W(2,4)+.05,'ding',0,0,.5],
+ [W(3,5),'stamp',0,0,1],[W(3,5),'boom',0,0,.7],[LINES[4][0]+.1,'slide',0,0,.7],[W(4,2)+.1,'crack',0,0,1],
+ [W(5,10)-.3,'riser',.9,0,.7],...[0,1,2,3,4,5,6].map(i=>[W(5,10)+.35+i*.12,'stamp',0,(i-3)/4,.55]),[W(5,10)+.4,'boom',0,0,.8],
+ [LINES[6][0]+1.0,'riser',1.6,0,.6],...[3,4,5,6].map(i=>[W(6,i)+.1,'ding',i,0,.45]),
+ [W(7,3)-.1,'whoosh',0,0,.8],[W(7,3),'riser',1.2,0,.5],[W(7,6),'boom',0,0,.7],
+ [W(8,6),'rumble',1.6,0,.7],[W(9,0)+.05,'stamp',0,0,1],[W(9,3)+.05,'crack',0,0,.8],[W(10,2),'riser',.5,0,.5],[W(10,6)+.25,'ding',3,0,.8],[W(10,6)+.25,'pop',3,0,.5]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.6)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of S.slice(1)){const d=t-a;if(d>=0&&d<.1){c.fillStyle=`rgba(220,235,255,${.3*(1-d/.1)})`;c.fillRect(0,0,1080,1920)}}
+ if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>
