@@ -7,7 +7,7 @@
 - [ ] Your phone finds you with clocks, not maps. (GPS satellites, atomic clocks, Einstein's correction)
 - [ ] One man noticed a half-second delay and stopped a huge hack. (XZ Utils, March 2024)
 - [ ] The padlock in your browser is made of prime numbers.
-- [ ] A company guards the internet with lava lamps. (Cloudflare)
+- [x] v3-lava-lamps (posted 2026-12-27, media 17999866845114945) A company guards the internet with lava lamps. (Cloudflare)
 - [ ] The whole internet has a phone book, and it is easy to lie to. (DNS)
 - [ ] One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024)
 - [ ] Your password isn't stored. A fingerprint of it is. (hashing)
