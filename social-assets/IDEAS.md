@@ -1,5 +1,5 @@
 # Story ideas (top = next). Mark `[x] slug date` when posted. Angles are unverified until a run checks sources.
-- [x] ready: v3-ocean-cable (made 2026-12-27)
+- [x] v3-ocean-cable (posted 2026-12-27, media 18471821125184579)
 - [ ] You deleted that photo. It is still on your phone. (what "delete" really does; storage as a warehouse, label removed, box stays; note how modern encrypted phones differ)
 - [ ] When you tap to pay, a race starts. (card, terminal, bank, network and back in about a second or two)
 - [ ] The most expensive bug in history? Ariane 5, 1996: a number too big for its box.
