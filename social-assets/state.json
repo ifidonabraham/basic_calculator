@@ -861,6 +861,19 @@
    "posted_at": "2026-12-27T19:31:28Z",
    "type": "reel",
    "format": "v3"
+  },
+  {
+   "idx": null,
+   "slug": "v3-tap-to-pay",
+   "title": "When you tap to pay, a race starts",
+   "hook": "When you tap to pay, a race starts.",
+   "topic": "contactless payments: one-time codes, 4 cm NFC, Visa network",
+   "seconds": 37.7,
+   "media_id": "18110263277535939",
+   "posted_at": "2026-12-28T06:36:48Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "warm"
   }
  ],
  "failures": [],
