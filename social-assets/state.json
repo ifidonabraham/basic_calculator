@@ -900,6 +900,19 @@
    "type": "reel",
    "format": "v3",
    "world": "mint"
+  },
+  {
+   "idx": null,
+   "slug": "v3-password-hash",
+   "title": "Websites don't store your password",
+   "hook": "Websites don't store your password.",
+   "topic": "password hashing, salt, LinkedIn 2012 unsalted SHA-1 breach (6.5M first reported, 117M later)",
+   "seconds": 38.5,
+   "media_id": "18448833640196772",
+   "posted_at": "2026-12-28T17:31:21Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "violet"
   }
  ],
  "failures": [],
