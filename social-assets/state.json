@@ -913,6 +913,19 @@
    "type": "reel",
    "format": "v3",
    "world": "violet"
+  },
+  {
+   "idx": null,
+   "slug": "v3-moth-bug",
+   "title": "The first computer bug had wings",
+   "hook": "The first computer bug had wings.",
+   "topic": "Harvard Mark II moth, 9 Sept 1947, logbook note, Edison 1878 use of 'bug', Hopper popularised it",
+   "seconds": 36.4,
+   "media_id": "18100981622679794",
+   "posted_at": "2026-12-28T19:36:11Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "dusk"
   }
  ],
  "failures": [],
