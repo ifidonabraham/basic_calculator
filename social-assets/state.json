@@ -874,6 +874,19 @@
    "type": "reel",
    "format": "v3",
    "world": "warm"
+  },
+  {
+   "idx": null,
+   "slug": "v3-gps-clocks",
+   "title": "Your phone finds you with clocks, not maps",
+   "hook": "Your phone finds you with clocks, not maps.",
+   "topic": "GPS satellite clocks and relativity (38 microseconds a day)",
+   "seconds": 39.8,
+   "media_id": "17962552107282171",
+   "posted_at": "2026-12-28T10:46:10Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "day"
   }
  ],
  "failures": [],
