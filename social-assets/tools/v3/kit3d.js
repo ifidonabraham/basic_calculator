@@ -122,3 +122,28 @@ export function sdcard(){const g=new T.Group();const s=new T.Shape();s.moveTo(-.
  const gold=mat('#d5a642',{metalness:.95,roughness:.28});for(let i=0;i<8;i++)g.add(mesh(new T.BoxGeometry(.1,.4,.02),gold,[-.56+i*.16,-.82,.065]));return g}
 export function keycap(txt='DELETE'){const g=new T.Group();g.add(mesh(new T.BoxGeometry(3.9,.25,3.9),mat('#10131a',{roughness:.5,metalness:.4}),[0,-.13,0]));const cap=new T.Group();const geo=new T.ExtrudeGeometry(rrShape(2.7,2.7,.35),{depth:.8,bevelEnabled:true,bevelSize:.1,bevelThickness:.1,bevelSegments:4,curveSegments:10});geo.rotateX(-Math.PI/2);cap.add(mesh(geo,mat('#2a303b',{roughness:.38,metalness:.35})));
  const lg=label(txt,2.1,{k:.4,color:'#e9eef7'});lg.rotation.x=-Math.PI/2;lg.position.y=.93;cap.add(lg);cap.position.y=.45;g.add(cap);g.userData.cap=cap;return g}
+
+// ===== v3 additions (QR story): real QR matrix (qrcode-generator), 3D per-cell QR, flat QR drawing, toolbox, retro CRT =====
+import qrcodeGen from 'qrcode-generator';
+const _qm={};
+export const qrMatrix=(text='binary understanding')=>_qm[text]??=(()=>{const q=qrcodeGen(0,'H');q.addData(text);q.make();return{N:q.getModuleCount(),d:(r,c)=>q.isDark(r,c)}})();
+export function qrDraw(c,x,y,s,o={}){const{N,d}=qrMatrix(o.text),q=o.quiet??2,m=s/(N+2*q);c.fillStyle=o.bg||'#f6f7f9';c.fillRect(x,y,s,s);c.fillStyle=o.fg||'#10131c';for(let r=0;r<N;r++)for(let k=0;k<N;k++)if(d(r,k))c.fillRect(x+(k+q)*m,y+(r+q)*m,m+.6,m+.6)}
+// every module is its own box: g.userData.set(cell=>({p:[x,y,z],r:[rx,ry,rz],s:scale,col:Color,wcol:Color})) restyles all cells for the frame. Faces +z, unit cells, M=N+4 cells wide
+export function qrCode(o={}){const{N,d}=qrMatrix(o.text),M=N+4,g=new T.Group(),cells=[];let bi=0;
+ for(let r=0;r<M;r++)for(let c=0;c<M;c++){const rr=r-2,cc=c-2,dark=rr>=0&&cc>=0&&rr<N&&cc<N&&d(rr,cc);cells.push({r,c,dark,x:c-(M-1)/2,y:-(r-(M-1)/2),k:cells.length,rn:rnd(r*91+c+7),rn2:rnd(r*37+c*5+3),bi:dark?bi++:-1,u:r/M,v:c/M})}
+ const W=new T.InstancedMesh(new T.BoxGeometry(1,1,.3),mat('#ffffff',{roughness:.55}),cells.length),B=new T.InstancedMesh(new T.BoxGeometry(.93,.93,.45),mat('#ffffff',{roughness:.4}),bi);
+ W.castShadow=W.receiveShadow=B.castShadow=B.receiveShadow=true;W.frustumCulled=B.frustumCulled=false;
+ const base=new T.Color('#10131c'),wb=new T.Color('#f6f7f9'),lb=new T.Matrix4().makeTranslation(0,0,.37),oo=new T.Object3D(),mm=new T.Matrix4();g.add(W,B);
+ g.userData={M,N,cells,set(f){for(const c of cells){const s=f(c)||{},p=s.p||[0,0,0],r=s.r||[0,0,0];oo.position.set(c.x+p[0],c.y+p[1],p[2]);oo.rotation.set(r[0],r[1],r[2]);oo.scale.setScalar(Math.max(1e-4,s.s??1));oo.updateMatrix();W.setMatrixAt(c.k,oo.matrix);W.setColorAt(c.k,s.wcol||wb);if(c.dark){B.setMatrixAt(c.bi,mm.multiplyMatrices(oo.matrix,lb));B.setColorAt(c.bi,s.col||base)}}
+  W.instanceMatrix.needsUpdate=B.instanceMatrix.needsUpdate=true;W.instanceColor.needsUpdate=B.instanceColor.needsUpdate=true}};g.userData.set(()=>null);return g}
+export function toolbox(){const g=new T.Group();const red=mat('#d8362b',{metalness:.35,roughness:.4}),dk=mat('#23272f',{roughness:.7,metalness:.3}),steel=mat('#cfd6de',{metalness:.9,roughness:.25}),gold=mat('#d5a642',{metalness:.95,roughness:.28}),yel=mat('#ffc928',{roughness:.45});
+ g.add(mesh(new T.BoxGeometry(3.4,1.1,1.7),red,[0,.55,0]));g.add(mesh(new T.BoxGeometry(3.1,.04,1.4),dk,[0,1.11,0]));for(const x of[-1.45,1.45])g.add(mesh(new T.BoxGeometry(.28,.5,.06),gold,[x,.55,.86]));
+ const tools=new T.Group();const wr=new T.Group();wr.add(mesh(new T.CylinderGeometry(.08,.08,1.7,12),steel,[0,.85,0]));wr.add(mesh(new T.TorusGeometry(.26,.1,10,20),steel,[0,1.78,0]));wr.position.set(-1.0,1.05,.1);wr.rotation.z=.22;
+ const ha=new T.Group();ha.add(mesh(new T.CylinderGeometry(.09,.09,1.6,12),mat('#8a5a2b',{roughness:.7}),[0,.8,0]));ha.add(mesh(new T.BoxGeometry(.8,.34,.34),dk,[0,1.65,0]));ha.position.set(0,1.05,-.25);ha.rotation.z=-.12;
+ const sd=new T.Group();sd.add(mesh(new T.CylinderGeometry(.14,.14,.7,14),yel,[0,.35,0]));sd.add(mesh(new T.CylinderGeometry(.04,.04,1.0,8),steel,[0,1.05,0]));sd.position.set(.95,1.05,.2);sd.rotation.z=.3;
+ tools.add(wr,ha,sd);g.add(tools);const lid=new T.Group();lid.position.set(0,1.1,-.85);lid.add(mesh(new T.BoxGeometry(3.4,.12,1.7),red,[0,.06,.85]));const hd=mesh(new T.TorusGeometry(.5,.07,8,20,Math.PI),steel,[0,.2,.85]);hd.rotation.set(0,0,0);lid.add(hd);g.add(lid);
+ g.userData={lid,tools,open:a=>{lid.rotation.x=-a*1.95}};return g}
+export function crt(){const g=new T.Group();const beige=mat('#d9d0b8',{roughness:.6}),dk=mat('#1a1d22',{roughness:.5});g.add(mesh(new T.BoxGeometry(3.3,2.9,2.0),beige,[0,0,0]));g.add(mesh(new T.BoxGeometry(2.4,2.2,1.6),beige,[0,-.1,-1.7]));g.add(mesh(new T.BoxGeometry(2.7,2.2,.12),dk,[0,.1,1.02]));g.add(mesh(new T.BoxGeometry(1.2,.12,1.2),beige,[0,-1.5,0]));
+ g.add(mesh(new T.BoxGeometry(.9,.1,.06),dk,[.6,-1.2,1.02]));const cv=document.createElement('canvas');cv.width=512;cv.height=420;const cx=cv.getContext('2d');const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;
+ const sc=new T.Mesh(new T.PlaneGeometry(2.4,1.97),new T.MeshBasicMaterial({map:tx,toneMapped:false}));sc.position.set(0,.1,1.09);g.add(sc);const led=sprite('#7dff9a',.5,.9);led.position.set(-.9,-1.2,1.1);g.add(led);
+ g.userData.screen=f=>{f(cx,512,420);tx.needsUpdate=true};return g}

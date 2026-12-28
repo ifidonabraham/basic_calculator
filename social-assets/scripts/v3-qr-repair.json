@@ -1,0 +1,12 @@
+[
+{"say":"Tear a corner off this QR code, and it still scans.","gap":0.15},
+{"say":"That's because the square isn't just your link.","gap":0.2},
+{"say":"It carries a backup of it, spread across the whole code.","gap":0.2},
+{"say":"The method is called Reed-Solomon code.","gap":0.2},
+{"say":"There are four levels of backup: seven, fifteen, twenty five, or thirty percent.","show":"There are four levels of backup: 7% 15% 25% _ or 30% _","gap":0.25},
+{"say":"At the top level, nearly a third of the code can be gone.","gap":0.25},
+{"say":"But lose more than that, and it's dead.","gap":0.25},
+{"say":"Denso Wave built it in 1994.","show":"Denso Wave built it in 1994.","gap":0.2},
+{"say":"By the year two thousand, it was an international standard.","show":"By the year 2000 _ it was an international standard.","gap":0.25},
+{"say":"So a QR code isn't just your link. It's your link, plus its own repair kit.","gap":0.45}
+]
