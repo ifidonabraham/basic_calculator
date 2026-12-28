@@ -27,6 +27,7 @@ Never re-skin the ocean video. Each story gets its own world, palette and object
 5. `python3 tools/v2/render.py tools/v3/<slug>.html /tmp/<slug>.wav videos/v3-<slug>.mp4` (about 7-10 min; run in background and poll). Then Read a contact sheet from the mp4 itself.
 
 ## Known traps
+- Black voids: all three first videos opened on 43-67% near-black picture. Use `studio({world:'dusk'|'day'|'teal'|'violet'|'warm'|'mint', floorY})` for a lit sky, horizon and coloured floor; a different world for each story. `sheet.py` prints DARK for mostly black stills: fix any before 3 s. A phone needs its screen on. Keep the world default light: extra key or ambient light blows out white objects.
 - Bloom: normal surfaces stay under 1.0; use `glow(color, 1.5+)` only for things that emit light. Keep lamp power modest or sand and metal blow out.
 - Clone vectors shared by two curves. Rocks need `mergeVertices` (already in `rock()`). Sprites near the globe need `depthTest=false`.
 - Put the camera so the key action is centred: the frame is narrow (9:16).
@@ -37,3 +38,5 @@ Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic
 
 ## Learnings (daily review adds dated lines here, with the numbers behind them)
 - 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. Measured over 94 old-style posts: 89% skipped within 3 s, 2.2 s average watch, median 8.5 views. The first 3 seconds are the whole fight: spend the most care on shot 1, its first line, its first sound and its motion.
+- 2026-12-28: first three 3D stories, 10-16 h old: 34% skipped (old style 86%), 11.8 s average watch (old 2.1 s), views 168, 133 and 18 (old median 5). Keep the 3D story format and the belief-breaking first line. Early numbers: no topic is a winner yet.
+- 2026-12-28: today's experiment: bright, full opening shot in a lit world (see JOURNAL). Record `"world"` in the state.json entry.
