@@ -1,0 +1,12 @@
+[
+{"say":"Your phone finds you with clocks, not maps.","gap":0.15},
+{"say":"Twenty thousand kilometres up, satellites broadcast the time.","show":"20,000 _ kilometres up, satellites broadcast the time.","gap":0.15},
+{"say":"Your phone times each signal's trip.","gap":0.2},
+{"say":"Light moves thirty centimetres in a billionth of a second.","show":"Light moves 30 centimetres in a billionth of a second.","gap":0.2},
+{"say":"So a clock off by a millionth of a second puts you three hundred metres out.","show":"So a clock off by a millionth of a second puts you 300 _ metres out.","gap":0.25},
+{"say":"But those clocks don't tick like yours.","gap":0.2},
+{"say":"Einstein: speed slows a clock, weaker gravity speeds it up.","gap":0.2},
+{"say":"Net result: thirty eight millionths of a second gained a day.","show":"Net result: 38 _ millionths of a second gained a day.","gap":0.25},
+{"say":"Ignore it, and you drift over ten kilometres a day.","gap":0.25},
+{"say":"So they set the clocks slow before launch. Your maps run on Einstein.","gap":0.45}
+]
