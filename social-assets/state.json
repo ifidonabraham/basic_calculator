@@ -887,6 +887,19 @@
    "type": "reel",
    "format": "v3",
    "world": "day"
+  },
+  {
+   "idx": null,
+   "slug": "v3-qr-repair",
+   "title": "A QR code carries its own repair kit",
+   "hook": "Tear a corner off this QR code, and it still scans.",
+   "topic": "QR error correction (Reed-Solomon, 7/15/25/30%, Denso Wave 1994, ISO/IEC 2000)",
+   "seconds": 38.2,
+   "media_id": "18069865058549580",
+   "posted_at": "2026-12-28T13:38:17Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "mint"
   }
  ],
  "failures": [],

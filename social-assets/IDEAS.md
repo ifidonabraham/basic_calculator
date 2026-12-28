@@ -2,7 +2,7 @@
 Order set 2026-12-28: things people touch every day, with one clear physical action to open on, come first (a judgement, not yet proven by numbers).
 - [x] v3-tap-to-pay 2026-12-28 (media 18110263277535939) When you tap to pay, a race starts. (card, terminal, bank, network and back in about a second or two) Open in a bright shop, mid-tap. World: warm.
 - [x] v3-gps-clocks 2026-12-28 (media 17962552107282171) Your phone finds you with clocks, not maps. (GPS satellites, atomic clocks, Einstein's correction) Open on satellites over a daylit Earth. World: day.
-- [ ] QR codes still work with a piece torn off. (error correction) Open with a corner being ripped off a giant code, and it still scans. World: mint.
+- [x] v3-qr-repair 2026-12-28 (media 18069865058549580) QR codes still work with a piece torn off. (error correction) Open with a corner being ripped off a giant code, and it still scans. World: mint.
 - [ ] Your password isn't stored. A fingerprint of it is. (hashing) Open with a password going into a shredder. World: violet.
 - [ ] A moth stopped a computer. (Harvard Mark II, 1947; the word "bug" was older) Open with the moth flying into a giant relay. World: dusk.
 - [ ] One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024)
