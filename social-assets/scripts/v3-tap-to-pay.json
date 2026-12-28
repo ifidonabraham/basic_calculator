@@ -1,0 +1,12 @@
+[
+{"say":"When you tap to pay, a race starts.","gap":0.15},
+{"say":"Your phone doesn't send your real card number.","gap":0.15},
+{"say":"It sends a code that works once.","gap":0.15},
+{"say":"And only from about four centimetres away.","show":"And only from about 4 cm away.","gap":0.2},
+{"say":"The shop's terminal passes it to the card network.","gap":0.2},
+{"say":"Visa's network handles up to eighty three thousand messages a second.","show":"Visa's network handles up to 83,000 _ _ messages a second.","gap":0.25},
+{"say":"But a thief who copies that code gets nothing. It can't be used twice.","gap":0.2},
+{"say":"The bank answers yes or no in milliseconds.","gap":0.2},
+{"say":"Visa handles over three hundred twenty two billion transactions a year.","show":"Visa handles over 322 _ _ _ billion transactions a year.","gap":0.3},
+{"say":"Every tap is a race. And the code dies at the finish line.","gap":0.45}
+]
