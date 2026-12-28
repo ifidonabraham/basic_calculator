@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_moth.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="moth.bundle.js"></script><script>
+window.MUSIC='dark';
+const S=SHOTS,LN=LINES;window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.5]),
+[.05,'riser',1.4,0,.5],[wt(0,5),'boom',0,0,.7],...[0,1,2,3,4,5].map(i=>[.25+i*.22,'tick',i,0,.3]),
+[LN[1][0]+.1,'tick',0,0,.4],...[0,1,2,3,4].map(i=>[LN[1][0]+i*.22,'tick',i,0,.5]),[wt(1,2),'stamp',0,0,.9],[wt(1,9)-.2,'riser',.5,0,.6],[wt(1,9),'crack',0,0,.9],[wt(1,9),'boom',0,0,.8],
+...[...Array(14)].map((_,i)=>[LN[2][0]+i*.14,'tick',i,(i%2?.5:-.5),.45]),[wt(2,2),'stamp',0,0,1],[wt(2,2),'boom',0,0,.8],
+[LN[3][0]+.2,'riser',1,0,.5],[wt(3,3),'pop',1,0,.7],[wt(3,5),'crack',0,0,.8],[wt(3,5),'boom',0,0,.7],
+[wt(4,1),'whoosh',0,0,.5],[wt(4,3),'stamp',0,0,.7],[wt(4,4)+.05,'pop',0,0,.6],
+...[...Array(14)].map((_,i)=>[wt(5,1)+.1+i*.16,'tick',i,0,.3]),[wt(5,8)+.2,'stamp',0,0,1],[wt(5,8)+.2,'ding',3,0,.8],
+[LN[6][0]-.05,'riser',1.8,0,.7],...[...Array(10)].map((_,i)=>[LN[6][0]+i*.2,'tick',i,0,.3]),[wt(6,6),'boom',0,0,.9],
+[wt(7,4),'stamp',0,0,1],[wt(7,4),'ding',2,0,.8],[wt(7,0)+.15,'tick',0,0,.4],
+[wt(8,2),'tick',1,0,.5],[wt(8,6)-.05,'pop',3,0,.8],[wt(8,6),'ding',1,0,.8],
+[wt(9,0),'pop',0,0,.5],[wt(9,0)+.4,'tick',0,0,.4],
+[wt(10,8)-.05,'stamp',0,0,.9],[wt(10,8),'ding',4,0,.8],
+[LN[11][0]-.1,'riser',1.2,0,.5],[wt(11,3),'stamp',0,0,.9],[wt(11,3),'boom',0,0,.8],[wt(11,8),'ding',4,0,.9]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.5)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of S.slice(1)){const d=t-a;if(d>=0&&d<.1){c.fillStyle=`rgba(255,240,215,${.3*(1-d/.1)})`;c.fillRect(0,0,1080,1920)}}
+ if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>

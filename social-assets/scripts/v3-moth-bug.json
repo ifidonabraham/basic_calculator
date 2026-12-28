@@ -1,0 +1,14 @@
+[
+{"say":"The first computer bug had wings.","gap":0.1},
+{"say":"September ninth, nineteen forty seven. Harvard's Mark Two gives wrong answers.","show":"September 9th, 1947 _ _ Harvard's Mark Two gives wrong answers.","gap":0.12},
+{"say":"Twenty five tons of clicking relays.","show":"25 _ tons of clicking relays.","gap":0.12},
+{"say":"Inside one, a moth is trapped.","gap":0.15},
+{"say":"They tape it into the logbook.","gap":0.12},
+{"say":"And write: First actual case of bug being found.","gap":0.18},
+{"say":"But the word bug was already old.","gap":0.12},
+{"say":"Edison used it in eighteen seventy eight.","show":"Edison used it in 1878 _ _","gap":0.12},
+{"say":"So the note was probably a joke.","gap":0.12},
+{"say":"Grace Hopper made the story famous.","gap":0.12},
+{"say":"That page, moth and all, is at the Smithsonian.","gap":0.12},
+{"say":"The bug was real. The word was already old.","gap":0.1}
+]
