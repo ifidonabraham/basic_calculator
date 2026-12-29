@@ -928,6 +928,12 @@
    "world": "dusk"
   }
  ],
- "failures": [],
+ "failures": [
+  {
+   "time": "2026-12-29T06:18:01Z",
+   "step": "5 fact check (contactless card idea)",
+   "error": "WebFetch/web-fetch agent refused every page (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned titles only. No facts confirmed, so no video made."
+  }
+ ],
  "ready": []
 }
