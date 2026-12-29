@@ -1,0 +1,13 @@
+[
+{"say":"A security update grounded planes around the world.","gap":0.15},
+{"say":"On July nineteenth twenty twenty four, computers began turning blue.","show":"On July 19th 2024 _ _ computers began turning blue.","gap":0.15},
+{"say":"Stuck in a loop, restarting again and again.","gap":0.2},
+{"say":"The culprit was one CrowdStrike file, channel file two ninety one.","show":"The culprit was one CrowdStrike file, channel file 291 _ _","gap":0.2},
+{"say":"Eight point five million Windows computers crashed.","show":"8.5 _ _ million Windows computers crashed.","gap":0.25},
+{"say":"CrowdStrike had a fix out in seventy nine minutes.","show":"CrowdStrike had a fix out in 79 _ minutes.","gap":0.2},
+{"say":"But a fix can't reach a computer that won't start.","gap":0.3},
+{"say":"So technicians fixed them by hand.","gap":0.2},
+{"say":"Insurers estimate big American firms lost five point four billion dollars.","show":"Insurers estimate big American firms lost $5.4 _ _ billion dollars.","gap":0.25},
+{"say":"Delta alone counted about five hundred million dollars lost.","show":"Delta alone counted about 500 _ million dollars lost.","gap":0.3},
+{"say":"All from one file.","gap":0.45}
+]
