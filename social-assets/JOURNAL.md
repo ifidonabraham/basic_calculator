@@ -13,7 +13,7 @@ Read about 04:40 UTC (Windsor cached copy, age not given). Followers 34 (+1). Al
 | v3-deleted-photo (37.9 s) | 35 h | 134 | 112 | 11.8 s | 34% | 0 | 0 | 7.9 |
 | v3-gps-clocks (39.8 s) | 18 h | 20 | 17 | 10.2 s | 62% | 0 | 0 | 5.0 |
 
-Account views on 28 Dec: 1,527 (1,523 from non-followers). 27 Dec: 842. The six days before: 22 to 58, median 32. The eight 3D posts together: 2,397 views, 0 comments, 0 shares, 1 save. No comments to read.
+Account views on 28 Dec: 1,527 (1,523 from non-followers). 27 Dec: 842. The six days before: 14 to 58, median 32. The eight 3D posts together: 2,397 views, 0 comments, 0 shares, 1 save. No comments to read.
 - **Best: tap-to-pay.** More views than any other post in our saved data (from 29 Nov; next is 188). First 3 s: a phone swoops across a bright shop counter with a full shelf behind, slams on the terminal at about 1 s, green tick and rings burst out. Everyday act, real place, result inside a second. It also has the longest watch, 46% of its length. Sure that it did best; not sure how much is topic, how much opening, how much luck: it is one post.
 - **Weakest hooks: QR (51% skipped) and GPS (62%, but only 20 views, so weak evidence).** QR: the corner is already torn off on frame 1, then the code and a phone just hang in a green gradient; the "tear" is never seen, and the tick arrives at 3 s half out of frame. GPS: a clock and a map float in empty blue; the map moves only at about 2 s. Its script then stacks up eight measurements.
 - **Last experiment (bright, lit opening): not the answer by itself.** Skips on the five bright posts: 22%, 62%, 51%, 29%, 22%, against about 34% on the three dark ones. They are 9-22 h old, so provisional. Keep lit worlds (no harm seen), but light alone does not stop the thumb.
