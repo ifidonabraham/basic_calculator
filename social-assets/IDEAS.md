@@ -1,7 +1,7 @@
 # Story ideas (top = next). Mark `[x] slug date` when posted. Angles are unverified until a run checks sources.
 Order set 2026-12-29: things people do with their own hands, that open on one fast physical action, come first, because tap-to-pay (1,426 views) is far ahead. One post is thin proof, so keep mixing in history and disaster stories. Do not post two payment stories in a row.
 - [ ] Your bank card has no battery. The shop's machine powers it through the air. (contactless induction) Open: a card slaps down on a reader in a market stall and its chip lights up. World: warm, but a different place from tap-to-pay.
-- [ ] One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024) Open: an airport hall, a departures board slams to blue, row after row. World: day.
+- [x] v3-crowdstrike 2026-12-29 (media 18130546337006833) One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024) Open: an airport hall, a departures board slams to blue, row after row. World: day.
 - [ ] Your touchscreen doesn't feel you press. It feels your electricity. (capacitive touch) Open: a giant fingertip crashes down on a glass floor and the grid lines bend. World: teal.
 - [ ] How a text beat the bank in Kenya. (M-Pesa, SMS and USSD) Open: a phone lands on a kiosk counter and cash jumps out in another town. World: dusk.
 - [ ] A number too big for its box destroyed a rocket. (Ariane 5, 1996) Open: the rocket tears off its pad past the camera. World: day.

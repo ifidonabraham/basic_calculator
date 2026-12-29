@@ -926,6 +926,20 @@
    "type": "reel",
    "format": "v3",
    "world": "dusk"
+  },
+  {
+   "idx": null,
+   "slug": "v3-crowdstrike",
+   "title": "One security update grounded planes around the world",
+   "hook": "A security update grounded planes around the world.",
+   "topic": "CrowdStrike outage 19 Jul 2024: channel file 291, 8.5M Windows devices, 79 min fix, manual repair, $5.4B Fortune 500 insurer estimate, Delta ~$500M",
+   "seconds": 38.8,
+   "media_id": "18130546337006833",
+   "posted_at": "2026-12-29T14:36:00Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "teal",
+   "opening_move": 8.2
   }
  ],
  "failures": [
