@@ -8,6 +8,7 @@ Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`
 ## The formula (from studying Zack D. Films, neuronvisuals and other top faceless channels, Dec 2026)
 1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
 2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
+   **Shot 1 action (on test since 2026-12-29):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
 3. **25-40 s, 70-100 words, 10-12 lines.** New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
 4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
 5. **A "But..." turn** about halfway, then rising stakes with real numbers, a date or a place. Nigeria or Africa when it is truly part of the story.
@@ -24,10 +25,12 @@ Never re-skin the ocean video. Each story gets its own world, palette and object
 2. `python3 tools/v2/voice.py scripts/v3-<slug>.json /tmp/<slug>.wav tools/v3/tl_<slug>.js am_michael 1.08`
 3. `tools/v3/<slug>.js` (scenes: `shot(startTime, ()=>{build scene once; return t=>{animate; draw(scene,cam)}})`) and `tools/v3/<slug>.html`, modelled on ocean. Then `sh tools/v3/build.sh <slug>`.
 4. Stills: `python3 tools/v3/sheet.py tools/v3/<slug>.html 0,1.2,2.5,... /tmp/a.png`, every ~1.2 s across the whole video, and Read them. Expect two or three rounds of fixes. Check: glare, objects cut off, camera inside an object, captions covering the subject, empty frames, things that look wrong or cheap.
+   Before rendering run `python3 tools/v3/opening.py tools/v3/<slug>.html`: under 7 prints WEAK, so redo shot 1. It is a floor, not a target: do not add camera shake just to raise it.
 5. `python3 tools/v2/render.py tools/v3/<slug>.html /tmp/<slug>.wav videos/v3-<slug>.mp4` (about 7-10 min; run in background and poll). Then Read a contact sheet from the mp4 itself.
 
 ## Known traps
 - Black voids: all three first videos opened on 43-67% near-black picture. Use `studio({world:'dusk'|'day'|'teal'|'violet'|'warm'|'mint', floorY})` for a lit sky, horizon and coloured floor; a different world for each story. `sheet.py` prints DARK for mostly black stills: fix any before 3 s. A phone needs its screen on. Keep the world default light: extra key or ambient light blows out white objects.
+- Labels and tags inside the 3D scene must not sit behind the captions (GPS "slower" tag was unreadable), and the phone or tick that proves the point must not slide out of frame (QR, first shot).
 - Bloom: normal surfaces stay under 1.0; use `glow(color, 1.5+)` only for things that emit light. Keep lamp power modest or sand and metal blow out.
 - Clone vectors shared by two curves. Rocks need `mergeVertices` (already in `rock()`). Sprites near the globe need `depthTest=false`.
 - Put the camera so the key action is centred: the frame is narrow (9:16).
@@ -40,3 +43,5 @@ Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic
 - 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. Measured over 94 old-style posts: 89% skipped within 3 s, 2.2 s average watch, median 8.5 views. The first 3 seconds are the whole fight: spend the most care on shot 1, its first line, its first sound and its motion.
 - 2026-12-28: first three 3D stories, 10-16 h old: 34% skipped (old style 86%), 11.8 s average watch (old 2.1 s), views 168, 133 and 18 (old median 5). Keep the 3D story format and the belief-breaking first line. Early numbers: no topic is a winner yet.
 - 2026-12-28: today's experiment: bright, full opening shot in a lit world (see JOURNAL). Record `"world"` in the state.json entry.
+- 2026-12-29: tap-to-pay reached 1,426 views at 22 h (22% skipped, 17.4 s watch, 10 likes); the other seven 3D posts are at 20-188. A bright world alone does not fix the hook: bright openings ranged from 22% to 62% skipped. The two openings with least movement (QR 4.4, GPS 5.0) were skipped most (51%, 62%); the other six (7.2 or more) 22-34%. Eight posts, GPS only 20 views: provisional.
+- 2026-12-29: numbers under 24 h old move a lot (ocean 18 views -> 188, 46% -> 34% skipped). Do not judge or copy a post before then.

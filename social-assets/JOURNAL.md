@@ -1,4 +1,30 @@
 # Account journal (daily review, newest first)
+## 2026-12-29: the first Reel that travelled
+Read about 04:40 UTC (Windsor cached copy, age not given). Followers 34 (+1). All posts: `metrics/2026-12-29.csv`. "Opening move" = new `tools/v3/opening.py`.
+
+| Post | Age | Views | Reach | Avg watch | Skipped in 3 s | Likes | Saves | Opening move |
+|---|---|---|---|---|---|---|---|---|
+| v3-tap-to-pay (37.7 s) | 22 h | **1,426** | 1,105 | 17.4 s | 22% | 10 | 0 | 8.6 |
+| v3-ocean-cable (37.7 s) | 39 h | 188 | 147 | 12.8 s | 34% | 0 | 0 | 7.2 |
+| v3-lava-lamps (36.9 s) | 33 h | 170 | 137 | 12.0 s | 33% | 0 | 1 | 11.5 |
+| v3-moth-bug (36.4 s) | 9 h | 167 | 132 | 16.3 s | 22% | 1 | 0 | 10.5 |
+| v3-password-hash (38.5 s) | 11 h | 154 | 119 | 12.3 s | 29% | 3 | 0 | 8.5 |
+| v3-qr-repair (38.2 s) | 15 h | 138 | 114 | 11.1 s | 51% | 3 | 0 | 4.4 |
+| v3-deleted-photo (37.9 s) | 35 h | 134 | 112 | 11.8 s | 34% | 0 | 0 | 7.9 |
+| v3-gps-clocks (39.8 s) | 18 h | 20 | 17 | 10.2 s | 62% | 0 | 0 | 5.0 |
+
+Account views on 28 Dec: 1,527 (1,523 from non-followers). 27 Dec: 842. The six days before: 22 to 58, median 32. The eight 3D posts together: 2,397 views, 0 comments, 0 shares, 1 save. No comments to read.
+- **Best: tap-to-pay.** More views than any other post in our saved data (from 29 Nov; next is 188). First 3 s: a phone swoops across a bright shop counter with a full shelf behind, slams on the terminal at about 1 s, green tick and rings burst out. Everyday act, real place, result inside a second. It also has the longest watch, 46% of its length. Sure that it did best; not sure how much is topic, how much opening, how much luck: it is one post.
+- **Weakest hooks: QR (51% skipped) and GPS (62%, but only 20 views, so weak evidence).** QR: the corner is already torn off on frame 1, then the code and a phone just hang in a green gradient; the "tear" is never seen, and the tick arrives at 3 s half out of frame. GPS: a clock and a map float in empty blue; the map moves only at about 2 s. Its script then stacks up eight measurements.
+- **Last experiment (bright, lit opening): not the answer by itself.** Skips on the five bright posts: 22%, 62%, 51%, 29%, 22%, against about 34% on the three dark ones. They are 9-22 h old, so provisional. Keep lit worlds (no harm seen), but light alone does not stop the thumb.
+- **What seems to matter: something big happening at once.** Measured picture change over the first 1.5 s: QR 4.4 and GPS 5.0 are the two lowest and also the two most skipped; the other six are 7.2 to 11.5. Medium-low confidence (8 posts, one tiny). Above the floor more movement does not mean fewer skips: lava has the most movement and 33%.
+- Six of the eight sit at 134-188 views, and only tap went beyond. That looks like a first test audience, with tap passed on to more people; this is a reading, not something Instagram tells us. Moth has tap's skip rate and nearly its watch time, so it is the one to look at tomorrow.
+- Yesterday's early figures moved: ocean went from 18 views and 46% skipped to 188 and 34%. Never judge a post under 24 h old, and give GPS another day.
+- Recommendation: nearly all views are from strangers, so no sign of an eligibility block.
+- **Experiment today: the opening action.** In shot 1 of every post, one big object moves fast through a real, furnished place (shop, room, street, machine hall, not a plain gradient), hits something by about 1 s, and the result is visible at once, whole and in frame. The change must happen on screen, never be finished before frame 1. `opening.py` must read 7 or more before the render. Keep length, voice, captions and lit worlds as they are. Judge at 24 h on skip rate: aim for 25% or less on most posts. Log `"opening_move"` in state.json.
+- Still open: 0 shares from 2,397 views. Next to try, not today: a last line worth sending to a friend.
+- No outside reading today (done 28 Dec; next around 31 Dec).
+
 ## 2026-12-28: the first three 3D stories
 Read about 05:40 UTC (Windsor cache up to 2 h old). Followers 33, no change. All posts: `metrics/2026-12-28.csv`.
 
