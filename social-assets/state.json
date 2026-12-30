@@ -954,6 +954,20 @@
       "format": "v3",
       "world": "warm",
       "opening_move": 9.5
+    },
+    {
+      "idx": null,
+      "slug": "v3-touchscreen",
+      "title": "Your touchscreen doesn't feel you press",
+      "hook": "Your touchscreen doesn't feel you press.",
+      "topic": "capacitive touchscreen: electrode grid, finger changes signal, body conducts, cloth gloves fail, water drop can trigger (MIT; FACTS.md)",
+      "seconds": 38.2,
+      "media_id": "18508074373107756",
+      "posted_at": "2026-12-30T10:49:12Z",
+      "type": "reel",
+      "format": "v3",
+      "world": "day",
+      "opening_move": 8.0
     }
   ],
   "failures": [
