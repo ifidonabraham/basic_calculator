@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_mpesa.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="mpesa.bundle.js"></script><script>
+window.MUSIC='dark';
+const S=SHOTS;window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.5]),
+[.9,'stamp',0,0,1],[.9,'boom',0,0,.6],[.9,'ding',1,0,.6],[.45,'riser',.45,0,.5],
+[wt(1,2),'tick',0,0,.5],...[0,1,2,3,4,5,6,7].map(i=>[wt(1,2)+i*.13+.35,'tick',i,0,.4]),[wt(1,4),'pop',1,0,.7],
+[wt(2,4),'ding',2,0,.8],[wt(2,4),'pop',2,0,.6],[wt(2,7),'pop',3,0,.5],
+[wt(3,3),'riser',.6,0,.5],[wt(3,7)-.1,'riser',.4,0,.5],[wt(3,8),'pop',0,0,.8],
+[wt(4,1),'riser',2.4,0,.6],[wt(4,9)+.1,'ding',3,0,.8],[wt(4,9)+.1,'boom',0,0,.6],[wt(4,6),'pop',0,0,.6],
+[wt(5,1),'riser',.8,0,.5],[wt(5,4)-.05,'ding',4,0,.8],
+[wt(6,2)+.12,'stamp',0,0,1],[wt(6,2)+.12,'boom',0,0,1],[wt(6,2)+.12,'crack',0,0,.7],...[0,1,2,3,4,5,6,7,8].map(i=>[wt(6,3)+i*.1+.3,'stamp',i,0,.4]),
+[wt(7,1)+.1,'stamp',0,0,.9],[wt(7,2)+.1,'crack',0,0,.7],[wt(7,3),'riser',.4,0,.5],[wt(7,6),'pop',1,0,.8],[wt(7,7)+.05,'pop',2,0,.7],
+[LINES[8][0]+.2,'boom',0,0,.7],[wt(8,5)-.08,'crack',0,0,.9],[wt(8,5)-.05,'ding',2,0,.8],[wt(8,3),'pop',1,0,.6],
+[wt(9,5),'riser',wt(9,9)-wt(9,5)+.2,0,.7],...[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>[wt(9,5)+i*.2,'tick',i,0,.5]),[wt(9,9),'boom',0,0,.8],[wt(9,10)+.3,'riser',1.5,0,.5],
+[wt(10,4),'stamp',0,0,1],[wt(10,4),'boom',0,0,.9],[wt(10,4)+.05,'ding',1,0,.8],[wt(10,4)+.3,'ding',3,0,.5]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.5)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of S.slice(1)){const d=t-a;if(d>=0&&d<.1){c.fillStyle=`rgba(255,246,225,${.32*(1-d/.1)})`;c.fillRect(0,0,1080,1920)}}
+ if(window.HUD){txt(HUD.n,540,330,230,'#fff',{stroke:'#0a3a1c',lw:30});txt(HUD.sub,540,500,58,'#FFD23F',{stroke:'#1b1140'})}
+ if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>

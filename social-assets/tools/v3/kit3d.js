@@ -222,3 +222,28 @@ export function headphones(o={}){const g=new T.Group(),body=mat(o.color||'#f4f2f
 export function waveBeads(n=140,color='#ff8a3c',size=.08,len=8,i0=1.8){const g=new T.Group(),im=new T.InstancedMesh(new T.SphereGeometry(1,10,8),glow('#ffffff',i0),n),o=new T.Object3D(),cc=new T.Color();im.frustumCulled=false;g.add(im);
  for(let i=0;i<n;i++)im.setColorAt(i,cc.set(color));
  g.set=(f,cf)=>{for(let i=0;i<n;i++){const u=i/(n-1),x=(u-.5)*len,r=f(x,u),y=Array.isArray(r)?r[0]:r,z=Array.isArray(r)?(r[1]||0):0,sc=Array.isArray(r)&&r[2]!==undefined?r[2]:1;o.position.set(x,y,z);o.scale.setScalar(Math.max(.0001,sc*size));o.updateMatrix();im.setMatrixAt(i,o.matrix);if(cf)im.setColorAt(i,cf(x,u))}im.instanceMatrix.needsUpdate=true;if(cf)im.instanceColor.needsUpdate=true};return g}
+
+// ---- added 2026-12-30 (M-Pesa story) ----
+// simple standing person (capsule body, sphere head). g.userData.arm = right arm group (pivot at shoulder; rotation.z raises it)
+export function person(col='#e8573a',skin='#8a5a3c'){const g=new T.Group();g.add(mesh(new T.CapsuleGeometry(.38,.9,6,16),mat(col,{roughness:.7}),[0,.95,0]),mesh(new T.SphereGeometry(.32,20,16),mat(skin,{roughness:.6}),[0,1.95,0]));
+ for(const s of[-1,1])g.add(mesh(new T.CapsuleGeometry(.14,.5,4,10),mat('#2a2f4a',{roughness:.7}),[s*.2,.3,0]));
+ const arm=new T.Group();arm.position.set(.42,1.5,0);arm.add(mesh(new T.CapsuleGeometry(.12,.6,4,10),mat(col,{roughness:.7}),[0,-.34,0]));g.add(arm);g.userData.arm=arm;return g}
+// generic banknote (no real currency design)
+export function note(col='#3aa56b'){const tx=canvasTex(256,128,(c,w,h)=>{c.fillStyle=col;c.fillRect(0,0,w,h);c.strokeStyle='rgba(255,255,255,.75)';c.lineWidth=6;c.strokeRect(9,9,w-18,h-18);c.fillStyle='rgba(255,255,255,.85)';c.beginPath();c.arc(w/2,h/2,34,0,7);c.fill();c.strokeStyle=col;c.lineWidth=6;c.beginPath();c.arc(w/2,h/2,22,0,7);c.stroke()});
+ return mesh(new T.BoxGeometry(1.1,.025,.55),mat('#fff',{map:tx,roughness:.5}))}
+// feature (button) phone with a small screen: g.userData.screen(f) draws on 256x200
+export function featurePhone(){const g=new T.Group();const geo=new T.ExtrudeGeometry(rrShape(1.3,2.7,.22),{depth:.28,bevelEnabled:true,bevelSize:.04,bevelThickness:.04,bevelSegments:3,curveSegments:10});geo.translate(0,0,-.14);g.add(mesh(geo,mat('#2a2e38',{roughness:.5,metalness:.4})));
+ const cv=document.createElement('canvas');cv.width=256;cv.height=200;const cx=cv.getContext('2d');const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;
+ const scr=new T.Mesh(new T.PlaneGeometry(1.0,.78),new T.MeshBasicMaterial({map:tx,toneMapped:false}));scr.position.set(0,.8,.2);g.add(scr);
+ const kb=mat('#aab3c0',{roughness:.4,metalness:.3});for(let i=0;i<3;i++)for(let j=0;j<4;j++)g.add(mesh(new T.BoxGeometry(.32,.2,.08),kb,[(i-1)*.38,-.05-j*.28,.2]));
+ g.userData.screen=f=>{f(cx,256,200);tx.needsUpdate=true};return g}
+// desk calendar: g.userData.set(month,year) redraws the page; g.userData.flap.rotation.x=-PI*k flips a blank sheet up to reveal it
+export function calendar(){const g=new T.Group();g.add(mesh(new T.BoxGeometry(3,3.6,.3),mat('#e9e6df',{roughness:.6})));
+ const cv=document.createElement('canvas');cv.width=512;cv.height=600;const cx=cv.getContext('2d');const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;
+ const pg=new T.Mesh(new T.PlaneGeometry(2.8,3.4),new T.MeshBasicMaterial({map:tx,toneMapped:false}));pg.position.z=.16;g.add(pg);
+ g.userData.set=(m,y)=>{cx.fillStyle='#fff';cx.fillRect(0,0,512,600);cx.fillStyle='#d8362b';cx.fillRect(0,0,512,150);cx.fillStyle='#fff';cx.font='900 84px Montserrat, sans-serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(m,256,78);cx.fillStyle='#1b1b24';cx.font='900 170px Montserrat, sans-serif';cx.fillText(y,256,320);cx.fillStyle='#cfd2d8';for(let i=0;i<7;i++)for(let j=0;j<3;j++)cx.fillRect(40+i*64,450+j*40,44,22);tx.needsUpdate=true};
+ const fl=new T.Group();fl.position.set(0,1.7,.2);const fp=new T.Mesh(new T.PlaneGeometry(2.8,3.4),new T.MeshStandardMaterial({color:'#f6f4ee',side:2,roughness:.8}));fp.position.y=-1.7;fl.add(fp);g.add(fl);g.userData.flap=fl;g.userData.set('MARCH','2007');return g}
+// low hills: returns {mesh,h(x,z)}; colours run from dark green to dry gold
+export function hills(size=120,seg=90,amp=2.4){const h=(x,z)=>amp*(.6*nz(x*.07,z*.07,2)+.4*nz(x*.17,z*.17,6))+amp*.35;const g=new T.PlaneGeometry(size,size,seg,seg);g.rotateX(-Math.PI/2);const p=g.attributes.position,col=new Float32Array(p.count*3),c1=new T.Color('#2f6b3e'),c2=new T.Color('#b8a85a'),cc=new T.Color();
+ for(let i=0;i<p.count;i++){const y=h(p.getX(i),p.getZ(i));p.setY(i,y);cc.copy(c1).lerp(c2,cl((y/amp+.2)*.9+.25*nz(p.getX(i)*.4,p.getZ(i)*.4,9)));col.set([cc.r,cc.g,cc.b],i*3)}
+ g.setAttribute('color',new T.BufferAttribute(col,3));g.computeVertexNormals();const m=new T.Mesh(g,new T.MeshStandardMaterial({vertexColors:true,roughness:.95}));m.receiveShadow=true;return{mesh:m,h}}
