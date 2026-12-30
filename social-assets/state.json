@@ -968,6 +968,20 @@
       "format": "v3",
       "world": "day",
       "opening_move": 8.0
+    },
+    {
+      "idx": null,
+      "slug": "v3-ariane-overflow",
+      "title": "A number too big for its box destroyed a rocket",
+      "hook": "A number too big for its box destroyed a rocket.",
+      "topic": "Ariane 5 flight 501, 4 Jun 1996: 64-bit value into 16-bit box (limit 32,767), code reused from Ariane 4, both guidance units halted, alignment function not needed after liftoff (FACTS.md; Arnold page, Wikipedia)",
+      "seconds": 39.6,
+      "media_id": "17972745753249182",
+      "posted_at": "2026-12-30T14:50:00Z",
+      "type": "reel",
+      "format": "v3",
+      "world": "sunrise",
+      "opening_move": 11.1
     }
   ],
   "failures": [
