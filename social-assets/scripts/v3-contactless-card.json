@@ -1,0 +1,12 @@
+[
+{"say":"Your bank card has no battery.","gap":0.15},
+{"say":"So what wakes it up when you tap?","gap":0.15},
+{"say":"The reader fills the air with an invisible field.","gap":0.2},
+{"say":"Hidden in your card's plastic is a coil of wire.","gap":0.2},
+{"say":"The field pushes electricity through it. Just enough to wake the chip.","gap":0.2},
+{"say":"That field swings thirteen point five six million times a second.","show":"That field swings 13.56 _ _ _ million times a second.","gap":0.25},
+{"say":"But only about ten centimetres. Pull away, and it goes dark.","show":"But only about 10 centimetres. Pull away, and it goes dark.","gap":0.2},
+{"say":"This month, two companies showed bank cards with tiny lights inside.","gap":0.2},
+{"say":"Lit only by the terminal's field. No battery.","gap":0.25},
+{"say":"Your card never carries power. It borrows it, every tap.","gap":0.4}
+]

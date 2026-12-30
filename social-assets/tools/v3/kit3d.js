@@ -147,3 +147,67 @@ export function crt(){const g=new T.Group();const beige=mat('#d9d0b8',{roughness
  g.add(mesh(new T.BoxGeometry(.9,.1,.06),dk,[.6,-1.2,1.02]));const cv=document.createElement('canvas');cv.width=512;cv.height=420;const cx=cv.getContext('2d');const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;
  const sc=new T.Mesh(new T.PlaneGeometry(2.4,1.97),new T.MeshBasicMaterial({map:tx,toneMapped:false}));sc.position.set(0,.1,1.09);g.add(sc);const led=sprite('#7dff9a',.5,.9);led.position.set(-.9,-1.2,1.1);g.add(led);
  g.userData.screen=f=>{f(cx,512,420);tx.needsUpdate=true};return g}
+
+// ===== v3 additions (contactless-card story): rings, pay reader, bank card (coil, chip, optional LEDs), battery, market stall =====
+export function rings(col='#22e07a',n=3,r=.05){const g=new T.Group();for(let i=0;i<n;i++){const m=new T.Mesh(new T.TorusGeometry(1,r,10,72),glow(col,1.6,{transparent:true,opacity:0,depthWrite:false}));m.rotation.x=-Math.PI/2;g.add(m)}
+ g.run=(t,t0,per=1.1,maxR=3)=>g.children.forEach((m,i)=>{let u=(t-t0)/per-i/n;if(u<0||t0>1e8){m.visible=false;return}u=u%1;m.visible=true;m.scale.setScalar(.15+maxR*u);m.material.opacity=.95*(1-u)});return g}
+// countertop card reader. Local frame: sits on y=0, pad top at y=.56 (g.userData.padY), screen set with g.userData.set(text,bg,fg). Scale it 1.5 next to a bank card.
+export function payReader(){const g=new T.Group();
+ const geo=new T.ExtrudeGeometry(rrShape(2.6,3.6,.35),{depth:.46,bevelEnabled:true,bevelSize:.05,bevelThickness:.05,bevelSegments:3,curveSegments:10});geo.rotateX(-Math.PI/2);g.add(mesh(geo,mat('#c3cad6',{metalness:.35,roughness:.4})));
+ g.add(mesh(new T.BoxGeometry(2.3,.62,1.0),mat('#cfd5de',{metalness:.4,roughness:.4}),[0,.62,-1.25]));
+ const sc=document.createElement('canvas');sc.width=512;sc.height=300;const sx=sc.getContext('2d');const stx=new T.CanvasTexture(sc);stx.colorSpace=T.SRGBColorSpace;
+ const scr=new T.Mesh(new T.PlaneGeometry(1.95,.85),new T.MeshBasicMaterial({map:stx,toneMapped:false}));scr.rotation.x=-1.0;scr.position.set(0,.95,-1.12);g.add(scr);
+ g.userData.set=(txt,bgc,fg='#fff')=>{sx.fillStyle=bgc;sx.fillRect(0,0,512,300);sx.fillStyle=fg;sx.textAlign='center';sx.textBaseline='middle';sx.font='900 110px Montserrat, sans-serif';sx.fillText(txt,256,150);stx.needsUpdate=true};g.userData.set('READY','#10213f','#7fe8ff');
+ const ptx=canvasTex(256,256,(c,w,h)=>{c.fillStyle='#0d1626';c.beginPath();c.roundRect(8,8,w-16,h-16,36);c.fill();c.strokeStyle='#fff';c.lineWidth=14;c.lineCap='round';for(let i=0;i<4;i++){c.beginPath();c.arc(70,128,40+i*30,-.7,.7);c.stroke()}});
+ const pad=new T.Mesh(new T.PlaneGeometry(1.7,1.7),new T.MeshBasicMaterial({map:ptx,color:'#9fd8ff',toneMapped:false}));pad.rotation.x=-Math.PI/2;pad.position.set(0,.56,.55);g.add(pad);g.userData.pad=pad;g.userData.padY=.56;g.userData.padZ=.55;return g}
+// bank card, faces +z, 3.4 x 2.15. userData: power(k) lights the chip, xray(k) makes the plastic see-through to the coil, coilPower(k), pulses (sprites along the coil, call .run(t,speed)), leds(a) (if o.leds), chip, coilCurve
+export function bankCard(o={}){const g=new T.Group(),W=3.4,H=2.15;
+ const geo=new T.ExtrudeGeometry(rrShape(W,H,.2),{depth:.06,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:2,curveSegments:10});geo.translate(0,0,-.03);
+ const bm=mat(o.color||'#1c2f78',{metalness:.3,roughness:.35,transparent:true});g.add(mesh(geo,bm));
+ const sw=W-.03,sh=H-.03,face=(f)=>{const sg=new T.ShapeGeometry(rrShape(sw,sh,.19),10);const p=sg.attributes.position,uv=sg.attributes.uv;for(let i=0;i<p.count;i++)uv.setXY(i,p.getX(i)/sw+.5,p.getY(i)/sh+.5);return sg};
+ const ftx=canvasTex(1024,648,(c,w,h)=>{const q=c.createLinearGradient(0,0,w,h);q.addColorStop(0,o.c1||'#2747b8');q.addColorStop(.55,o.c2||'#5a2fc8');q.addColorStop(1,o.c3||'#e0457b');c.fillStyle=q;c.fillRect(0,0,w,h);
+  c.fillStyle='rgba(255,255,255,.08)';c.beginPath();c.arc(w*.9,h*1.05,h*.9,0,7);c.fill();c.beginPath();c.arc(w*1.0,h*.2,h*.55,0,7);c.fill();
+  c.strokeStyle='rgba(255,255,255,.92)';c.lineWidth=15;c.lineCap='round';for(let i=0;i<4;i++){c.beginPath();c.arc(w*.82,h*.2,26+i*22,-.75,.75);c.stroke()}
+  c.fillStyle='#fff';c.font='800 74px Montserrat, sans-serif';c.textAlign='left';c.textBaseline='middle';c.fillText('••••  ••••  ••••  3456',60,h*.78);c.font='900 54px Montserrat, sans-serif';c.fillText(o.brand||'BINARY BANK',60,h*.9)});
+ const fm=new T.MeshStandardMaterial({map:ftx,roughness:.32,metalness:.15,transparent:true});const fr=new T.Mesh(face(),fm);fr.position.z=.0445;g.add(fr);
+ const bkm=mat('#141a38',{roughness:.5,transparent:true});const bk=new T.Mesh(face(),bkm);bk.position.z=-.0445;bk.rotation.y=Math.PI;g.add(bk);
+ const ctx=canvasTex(128,128,(c,w,h)=>{c.fillStyle='#d9b24e';c.fillRect(0,0,w,h);c.strokeStyle='#7a5a14';c.lineWidth=4;c.strokeRect(6,6,w-12,h-12);c.beginPath();c.moveTo(w*.38,6);c.lineTo(w*.38,h-6);c.moveTo(w*.62,6);c.lineTo(w*.62,h-6);c.moveTo(6,h*.34);c.lineTo(w-6,h*.34);c.moveTo(6,h*.66);c.lineTo(w-6,h*.66);c.stroke()});
+ const cm=new T.MeshStandardMaterial({map:ctx,color:'#ffffff',metalness:.7,roughness:.3,emissive:'#ffb830',emissiveIntensity:0});const chip=new T.Mesh(new T.BoxGeometry(.62,.5,.025),cm);chip.position.set(-.95,.2,.058);g.add(chip);
+ const cg=sprite('#ffc54a',2.4,0);cg.position.set(-.95,.2,.16);g.add(cg);
+ const turns=5,pts=[];for(let k=0;k<=turns*4;k++){const d=.12+.075*(k/4),c4=k%4;pts.push(V(c4==0||c4==3?-W/2+d:W/2-d,c4<2?H/2-d:-H/2+d,0))}
+ const curve=new T.CatmullRomCurve3(pts,false,'centripetal');const cu=new T.MeshStandardMaterial({color:'#e0894a',metalness:.9,roughness:.28,emissive:'#ff7a1a',emissiveIntensity:.15});const coil=new T.Mesh(new T.TubeGeometry(curve,420,.022,6),cu);g.add(coil);
+ const pu=pulses(curve,14,'#ffd36b',.34);g.add(pu);
+ let leds=null;if(o.leds){leds=[0,1,2].map(i=>{const m=new T.Mesh(new T.SphereGeometry(.07,16,12),new T.MeshBasicMaterial({color:new T.Color('#ffffff').multiplyScalar(.5),toneMapped:true}));m.position.set(.55+i*.42,-.62,.06);const s=sprite('#fff6e0',.9,0);s.position.copy(m.position);s.position.z=.12;g.add(m,s);return{m,s}})}
+ g.userData={chip,coil,pulses:pu,coilCurve:curve,W,H,
+  power:k=>{cm.emissiveIntensity=k*.75;cg.material.opacity=Math.min(1,k)*.4;cg.scale.setScalar(1.0+k*.9)},
+  coilPower:k=>{cu.emissiveIntensity=.15+k*1.7},
+  xray:k=>{const a=1-.86*k;bm.opacity=a;fm.opacity=1-.93*k;bkm.opacity=1-.85*k;bm.depthWrite=fm.depthWrite=bkm.depthWrite=k<.02},
+  leds:a=>{if(!leds)return;leds.forEach(({m,s},i)=>{const v=cl(a*3-i);m.material.color.set('#ffffff').multiplyScalar(.5+1.8*v);s.material.opacity=.7*v;s.scale.setScalar(.3+.45*v)})}};
+ return g}
+// battery icon-object: userData.setX(k) pops a red cross over it
+export function battery(){const g=new T.Group();const shp=rrShape(2.4,1.2,.24);const geo=new T.ExtrudeGeometry(shp,{depth:.4,bevelEnabled:true,bevelSize:.04,bevelThickness:.04,bevelSegments:3,curveSegments:10});geo.translate(0,0,-.2);
+ g.add(mesh(geo,mat('#2fcf6a',{roughness:.35,metalness:.2})));g.add(mesh(new T.BoxGeometry(.2,.52,.3),mat('#c9ced6',{metalness:.8,roughness:.3}),[1.3,0,0]));
+ const bt=canvasTex(512,256,(c,w,h)=>{c.fillStyle='#0f2a1a';c.beginPath();c.roundRect(10,10,w-20,h-20,40);c.fill();c.fillStyle='#7dffb2';for(let i=0;i<4;i++){c.beginPath();c.roundRect(34+i*116,34,100,h-68,16);c.fill()}});
+ const fc=new T.Mesh(new T.PlaneGeometry(2.1,1.0),new T.MeshBasicMaterial({map:bt,toneMapped:false}));fc.position.z=.25;g.add(fc);
+ const X=label('X',1.9,{k:1,color:'#ff2d4a',stroke:'#ffffff',size:880});X.position.set(0,0,.7);X.visible=false;g.add(X);
+ g.userData.setX=k=>{X.visible=k>0;X.scale.setScalar(Math.max(.01,eo(k)*(1+.3*Math.sin(Math.PI*cl(k)))))};return g}
+// market stall: striped awning, wood counter with cloth, fruit piles, crates, bunting, hanging bulbs, back stalls. Counter top at y=0, counter spans x -5.5..5.5, z -2.3..2.3. Returns {piles} (each pile is a Group to wobble)
+export function marketStall(s){const out={piles:[]};
+ const dirt=canvasTex(512,512,(c,w,h)=>{c.fillStyle='#6a4426';c.fillRect(0,0,w,h);for(let i=0;i<900;i++){c.fillStyle=`rgba(${90+rnd(i)*70|0},${60+rnd(i+3)*40|0},${30+rnd(i+7)*20|0},.55)`;const r=3+rnd(i+11)*10;c.beginPath();c.ellipse(rnd(i+13)*w,rnd(i+17)*h,r,r*.7,0,0,7);c.fill()}});dirt.wrapS=dirt.wrapT=T.RepeatWrapping;dirt.repeat.set(10,10);
+ const gr=new T.Mesh(new T.PlaneGeometry(90,90),new T.MeshStandardMaterial({map:dirt,roughness:1}));gr.rotation.x=-Math.PI/2;gr.position.y=-1.4;gr.receiveShadow=true;s.add(gr);
+ const wood=canvasTex(256,256,(c,w,h)=>{c.fillStyle='#b97a3c';c.fillRect(0,0,w,h);for(let i=0;i<40;i++){c.strokeStyle=`rgba(90,50,16,${.12+rnd(i)*.2})`;c.lineWidth=1+rnd(i+4)*2;c.beginPath();const y=rnd(i+1)*h;c.moveTo(0,y);c.bezierCurveTo(w*.3,y+rnd(i+5)*8-4,w*.6,y+rnd(i+7)*8-4,w,y+rnd(i+9)*6-3);c.stroke()}});wood.wrapS=wood.wrapT=T.RepeatWrapping;wood.repeat.set(3,1);
+ s.add(mesh(new T.BoxGeometry(11.4,1.4,4.8),mat('#fff',{map:wood,roughness:.6}),[0,-.7,0]));
+ const cloth=canvasTex(512,128,(c,w,h)=>{for(let i=0;i<16;i++){c.fillStyle=i%2?'#fff1d6':'#e8573a';c.fillRect(i*32,0,32,h)}});cloth.wrapS=cloth.wrapT=T.RepeatWrapping;const ct=new T.Mesh(new T.PlaneGeometry(11.4,4.8),new T.MeshStandardMaterial({map:cloth,roughness:.85}));ct.rotation.x=-Math.PI/2;ct.rotation.z=Math.PI/2;ct.position.y=.012;ct.receiveShadow=true;
+ // cloth stripes run front to back; plane is rotated so texture u runs along z
+ ct.geometry=new T.PlaneGeometry(4.8,11.4);ct.rotation.set(-Math.PI/2,0,Math.PI/2);s.add(ct);
+ const stripes=canvasTex(512,64,(c,w,h)=>{for(let i=0;i<16;i++){c.fillStyle=i%2?'#fff3da':'#d8402c';c.fillRect(i*32,0,32,h)}});
+ const aw=new T.Mesh(new T.PlaneGeometry(15,7),new T.MeshStandardMaterial({map:stripes,side:2,roughness:.85}));aw.position.set(0,6.4,-2.6);aw.rotation.x=-Math.PI/2+.42;aw.castShadow=true;s.add(aw);
+ for(const x of[-7,7])s.add(mesh(new T.CylinderGeometry(.14,.14,8.2,12),mat('#7a4a24'),[x,2.7,-.2]));
+ const cols=['#ff8a1f','#e63b2e','#7ac143','#ffc928'];const pile=(cx,cz,n,ci)=>{const g=new T.Group();g.position.set(cx,0,cz);let k=0;for(let r=0;r<4;r++)for(let i=0;i<4-r;i++)for(let j=0;j<4-r;j++){const f=mesh(new T.SphereGeometry(.34,16,12),mat(cols[(ci+(i+j+r)%2)%4],{roughness:.45}),[(i-(3-r)/2)*.68,.32+r*.58,(j-(3-r)/2)*.68]);g.add(f)}s.add(g);out.piles.push(g);return g};
+ pile(-4.0,.4,0,0);pile(4.2,-.2,0,2);
+ const crate=(x,y,z,c)=>{const g=new T.Group();g.position.set(x,y,z);g.add(mesh(new T.BoxGeometry(1.6,.8,1.2),mat('#a8713a',{roughness:.7})));for(let i=0;i<6;i++){const f=mesh(new T.SphereGeometry(.3,12,10),mat(c,{roughness:.45}),[(i%3-1)*.5,.46,(i/3|0)*.5-.25]);g.add(f)}s.add(g)};
+ crate(-6.6,-1.0,2.6,'#e63b2e');crate(-6.6,-.2,2.6,'#ff8a1f');crate(6.8,-1.0,2.2,'#7ac143');crate(6.6,-1.0,.6,'#ffc928');
+ for(const[x,c]of[[-9,'#3fa7a0'],[9,'#b8506e']]){const bs=new T.Mesh(new T.PlaneGeometry(7,6),new T.MeshStandardMaterial({map:stripes,side:2,color:c,roughness:.9}));bs.position.set(x,5,-7);bs.rotation.x=-Math.PI/2+.5;s.add(bs);s.add(mesh(new T.BoxGeometry(6,1.6,2),mat('#8a5a2e'),[x,-.6,-6]))}
+ for(let i=0;i<12;i++){const x=-6.6+i*1.2,y=4.6-Math.sin((i/11)*Math.PI)*.6;const b=mesh(new T.SphereGeometry(.2,12,10),glow('#fff0c0',1.5),[x,y,1.8],false);s.add(b);const sp=sprite('#ffd890',1.9,.55);sp.position.set(x,y,1.8);s.add(sp)}
+ const fl=['#ff4f6e','#ffd23f','#35c9a4','#4a8bff','#ff9a3c'];for(let i=0;i<16;i++){const x=-7+i*.93,y=5.35-Math.sin((i/15)*Math.PI)*.7;const m=mesh(new T.ConeGeometry(.28,.6,3),mat(fl[i%5],{side:2,roughness:.7}),[x,y,-.2]);m.rotation.set(Math.PI,0,0);s.add(m)}
+ return out}
