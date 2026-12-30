@@ -16,6 +16,8 @@ Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`
 7. **Captions**: 2-5 words at a time, big, y about 1395. Keep key visuals between y=200 and y=1300.
 8. **Sound**: every impact, cut and movement has a sound (`window.SFX`). `window.MUSIC='dark'` for tense stories, unset for playful ones.
 9. **Truth**: open the source pages and check every number, name and date. Never invent. If a fact is only "suspected", say so.
+   **Start with `FACTS.md`**: checked facts and working links for the next stories. For other stories, open links exactly as WebSearch printed them; an address typed from memory or altered is refused (PROVENANCE_REQUIRED), and so are some Wikipedia links. After one refusal, use another site from the search results.
+   **If a story still cannot be checked, take the next unticked idea in the same run**, starting with those in FACTS.md. Never spend a second slot on an idea that already failed its fact check today (see state.json "failures").
 
 ## Variety
 Never re-skin the ocean video. Each story gets its own world, palette and objects. Do not use the same setting twice in 5 posts. Reuse helpers in `kit3d.js`, and add new good ones to it (person, phone, room, city, chip, robot arm, coin...).
@@ -45,3 +47,5 @@ Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic
 - 2026-12-28: today's experiment: bright, full opening shot in a lit world (see JOURNAL). Record `"world"` in the state.json entry.
 - 2026-12-29: tap-to-pay reached 1,426 views at 22 h (22% skipped, 17.4 s watch, 10 likes); the other seven 3D posts are at 20-188. A bright world alone does not fix the hook: bright openings ranged from 22% to 62% skipped. The two openings with least movement (QR 4.4, GPS 5.0) were skipped most (51%, 62%); the other six (7.2 or more) 22-34%. Eight posts, GPS only 20 views: provisional.
 - 2026-12-29: numbers under 24 h old move a lot (ocean 18 views -> 188, 46% -> 34% skipped). Do not judge or copy a post before then.
+- 2026-12-30: four of five slots on 29 Dec were lost at the fact check, all on one idea (contactless card). Account views fell from 1,530 to 153. Hence FACTS.md and the "next idea" rule above.
+- 2026-12-30: eight 3D posts are now over 24 h old: median 162 views, tap 1,426. QR and GPS stayed the most skipped (51%, 59%) and still have the least opening movement. Movement is not enough, though: CrowdStrike scored 8.2 and is at 38% skipped (15 h old, provisional). Moth has 23% skipped and 16.1 s watch but only 169 views, so a good hold does not guarantee reach.

@@ -1,4 +1,35 @@
 # Account journal (daily review, newest first)
+## 2026-12-30: a quiet day, because four posts never got made
+Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2026-12-30.csv`.
+
+| Post | Age | Views | Reach | Avg watch | Skipped in 3 s | Likes | Saves | Opening move |
+|---|---|---|---|---|---|---|---|---|
+| v3-tap-to-pay | 46 h | **1,426** | 1,105 | 17.4 s | 22% | 10 | 0 | 8.6 |
+| v3-ocean-cable | 63 h | 188 | 148 | 13.0 s | 34% | 0 | 0 | 7.2 |
+| v3-lava-lamps | 57 h | 170 | 137 | 12.0 s | 33% | 0 | 1 | 11.5 |
+| v3-moth-bug | 33 h | 169 | 134 | 16.1 s | 23% | 1 | 0 | 10.5 |
+| v3-password-hash | 35 h | 155 | 120 | 12.2 s | 30% | 3 | 0 | 8.5 |
+| v3-qr-repair | 39 h | 144 | 117 | 11.2 s | 51% | 3 | 0 | 4.4 |
+| v3-deleted-photo | 59 h | 134 | 112 | 11.8 s | 34% | 0 | 0 | 7.9 |
+| v3-gps-clocks | 42 h | 22 | 18 | 11.2 s | 59% | 0 | 0 | 5.0 |
+| v3-crowdstrike (38.8 s) | **15 h** | 148 | 119 | 14.5 s | 38% | 2 | 0 | 8.2 |
+
+Account views on 29 Dec: 153 (150 from non-followers), against 1,530 on 28 Dec and 844 on 27 Dec; the seven days before were 14 to 58. Median of the eight posts over 24 h old: 162. The nine 3D posts together: 2,556 views, 0 comments, 0 shares, 1 save. No comments to read.
+- **Why yesterday fell: one new video instead of five.** Older posts added almost nothing in the last day (tap 0, moth 2, QR 6), so a post seems to do its travelling in about its first day and each day needs new ones. High confidence that the empty slots hurt; what they would have earned is unknown.
+- **Why the slots were empty.** All four runs took the same first idea (contactless card), could not open the pages they tried, and stopped. Today the same tools opened 23 of 25 pages: links taken as printed in search results mostly work; the two that did not were oddly spelled Wikipedia links. So it is mostly a method problem, not an outage.
+- **Fix:** new `FACTS.md` with checked facts and working links for the next six stories, and a playbook rule: if a story cannot be checked, take the next idea in the same run.
+- **Best: tap-to-pay, unchanged.** First 3 s: a phone swoops over a bright shop counter, lands on the terminal at about 1 s, green tick and rings.
+- **Weakest: GPS** (22 views, thin evidence): a wall clock with a map hanging over it in empty blue; the map only flies off at about 2 s, and nothing has a cause. QR (144 views, 51%) is the better-supported warning.
+- **CrowdStrike, first 3 s:** a blue error screen flies in and hits a departures board at about 0.8 s, and the rows turn blue. Then the board just sits there for two seconds behind rings, with a mostly empty floor below. The hit is clear, but "a board turns blue" means little to someone who does not know the story. Later, two money counters come back to back.
+- **Moth is a caution:** nearly tap's skip rate and watch time, about an eighth of the views. Hold alone does not explain tap. A familiar act may matter (tapping a phone, against a 1947 relay room); low confidence, one post.
+- **Last experiment (opening action): no answer yet.** Only one post used it: 38% skipped at 15 h, short of the 25% goal.
+- Recommendation: nearly all views are from strangers, so no sign of an eligibility block.
+- **Experiment today: the same one, the opening action, so it gets a fair test.** Shot 1: one big familiar object moves fast through a real, furnished place, hits something by about 1 s, result whole and in frame. After the hit, keep something changing until the cut; do not hold a finished picture behind rings. `opening.py` 7 or more. Everything else stays the same. Judge at 24 h on skip rate, goal 25% or less on most posts. Log `"opening_move"` and `"world"`.
+- **Priority today: fill the slots, without lowering the bar.** Work down IDEAS.md from the top; the first six are in FACTS.md.
+- Next to try, not today: a last line worth sending to a friend (still 0 shares).
+- Outside reading (no rule changed): Hootsuite (updated Oct 2026) relays Mosseri that watch time, likes and shares matter for both followers and strangers (blog.hootsuite.com/instagram-algorithm). SocialPilot (updated 18 Dec 2026) says that since 2 Dec, realistic AI content without a label is not recommended until labelled; not checked at Instagram itself, but it is a reason to keep `is_ai_generated: true` on every post (socialpilot.co/blog/instagram-reels-algorithm).
+- Data note: corrected CrowdStrike's `posted_at` in state.json to Instagram's own time, 13:30 UTC.
+
 ## 2026-12-29: the first Reel that travelled
 Read about 04:40 UTC (Windsor cached copy, age not given). Followers 34 (+1). All posts: `metrics/2026-12-29.csv`. "Opening move" = new `tools/v3/opening.py`.
 
