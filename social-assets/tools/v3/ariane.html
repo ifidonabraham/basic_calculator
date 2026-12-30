@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_ariane.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="ariane.bundle.js"></script><script>
+window.MUSIC='dark';
+const S=SHOTS;window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.45]),
+[.62,'stamp',0,0,1],[.62,'crack',0,0,.8],[1.25,'riser',1.2,0,.6],[1.5,'rumble',3,0,.7],
+[5.12,'riser',.4,0,.6],[5.24,'rumble',3.2,0,1],[5.24,'boom',0,0,.8],
+[9.18,'crack',0,0,1],[9.18,'boom',0,0,1],[9.3,'boom',0,0,.7],
+[wt(3,1),'rumble',2,0,.6],[12.1,'riser',1.5,0,.5],...[0,1,2,3,4,5].map(i=>[12.3+i*.3,'tick',i,0,.6]),
+[wt(4,9)-.1,'pop',0,0,.9],[wt(4,9)-.1,'ding',1,0,.7],
+...[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14].map(i=>[18.1+i*.1,'tick',i,0,.5]),
+[20.55,'stamp',0,0,1],[20.55,'boom',0,0,.8],[wt(5,7)-.05,'crack',0,0,1],[wt(5,7)-.05,'boom',0,0,.9],
+[wt(6,3)+.25,'whoosh',0,0,.6],[wt(6,5)+.1,'ding',2,0,.7],[wt(6,11)-.3,'riser',.5,0,.7],[wt(6,11)-.3,'crack',0,0,1],[wt(6,11)-.3,'boom',0,0,.8],
+[wt(7,2)+.1,'crack',0,0,.9],[wt(7,6),'boom',0,0,.8],[wt(7,7),'boom',0,0,.9],[wt(7,7),'crack',0,0,.8],
+[wt(8,5)-.1,'pop',0,0,.7],[wt(9,11),'riser',1,0,.5],[wt(9,11)+.1,'ding',0,0,.5]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.5)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of [.62,9.18,20.55,wt(6,11)-.3,wt(5,7)-.05]){const d=t-a;if(d>=0&&d<.12){c.fillStyle=`rgba(255,240,220,${.4*(1-d/.12)})`;c.fillRect(0,0,1080,1920)}}
+ if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>

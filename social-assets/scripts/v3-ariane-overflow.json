@@ -1,0 +1,43 @@
+[
+{
+"say": "A number too big for its box destroyed a rocket.",
+"gap": 0.15
+},
+{
+"say": "June 1996. Ariane 5 lifts off from French Guiana.",
+"gap": 0.15
+},
+{
+"say": "Under a minute later, it veers sideways and tears apart.",
+"gap": 0.2
+},
+{
+"say": "Nobody was aboard. Hundreds of millions of dollars were.",
+"gap": 0.2
+},
+{
+"say": "The cause? One speed number, stored in a tiny box.",
+"gap": 0.2
+},
+{
+"say": "Nothing above thirty-two thousand, seven hundred sixty-seven fits.",
+"show": "Nothing above 32,767 _ _ _ _ fits.",
+"gap": 0.2
+},
+{
+"say": "Reused code from Ariane 4. But Ariane 5's number came out bigger.",
+"gap": 0.2
+},
+{
+"say": "The box overflowed. Both guidance units shut down.",
+"gap": 0.2
+},
+{
+"say": "And after liftoff, that calculation served no purpose.",
+"gap": 0.3
+},
+{
+"say": "A useless number, too big for its box. Hundreds of millions, gone.",
+"gap": 0.3
+}
+]
