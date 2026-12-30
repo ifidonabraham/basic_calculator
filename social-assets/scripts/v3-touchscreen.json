@@ -1,0 +1,46 @@
+[
+{
+"say": "Your touchscreen doesn't feel you press.",
+"gap": 0.15
+},
+{
+"say": "Press as hard as you like. It isn't measuring that.",
+"gap": 0.15
+},
+{
+"say": "Under the glass is a grid of wires, thinner than a hair.",
+"gap": 0.2
+},
+{
+"say": "The phone sends a faint electric signal along every one.",
+"gap": 0.2
+},
+{
+"say": "And you? You're a good conductor of electricity.",
+"gap": 0.2
+},
+{
+"say": "When your finger lands, it changes the signal at that exact spot.",
+"gap": 0.2
+},
+{
+"say": "The phone finds that spot. That's your tap.",
+"gap": 0.2
+},
+{
+"say": "But wear a cloth glove, and the screen goes deaf.",
+"gap": 0.2
+},
+{
+"say": "Cloth doesn't conduct, so nothing changes.",
+"gap": 0.2
+},
+{
+"say": "Yet one drop of water can set it off.",
+"gap": 0.2
+},
+{
+"say": "It never felt you. It felt your electricity.",
+"gap": 0.3
+}
+]
