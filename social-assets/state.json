@@ -996,6 +996,20 @@
    "format": "v3",
    "world": "violet",
    "opening_move": 7.7
+  },
+  {
+   "idx": null,
+   "slug": "v3-mpesa",
+   "title": "M-Pesa wasn't built to send money",
+   "hook": "M-Pesa wasn't built to send money.",
+   "topic": "M-Pesa: planned as microfinance loans by phone, Thika prototype, recipients sent money hundreds of miles, rebuilt around transfer, SMS on basic phones, launched March 2007, 31.8M active Kenyan users 2019 (Vodafone, PMI; Safaricom page unreadable, banked-share figure left out)",
+   "seconds": 38.1,
+   "media_id": "18039619475880537",
+   "posted_at": "2026-12-30T20:40:00Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "dusk",
+   "opening_move": 9.0
   }
  ],
  "failures": [
