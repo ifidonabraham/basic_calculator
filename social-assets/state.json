@@ -940,6 +940,20 @@
       "format": "v3",
       "world": "teal",
       "opening_move": 8.2
+    },
+    {
+      "idx": null,
+      "slug": "v3-contactless-card",
+      "title": "Your bank card has no battery.",
+      "hook": "Your bank card has no battery.",
+      "topic": "contactless card powered by the reader's field: coil, 13.56 MHz, about 10 cm range, LED cards shown at Trustech Paris 1-3 Dec 2026 (one to three LEDs, no battery)",
+      "seconds": 37.9,
+      "media_id": "18100702169162114",
+      "posted_at": "2026-12-30T06:50:11Z",
+      "type": "reel",
+      "format": "v3",
+      "world": "warm",
+      "opening_move": 9.5
     }
   ],
   "failures": [

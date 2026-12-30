@@ -1,6 +1,6 @@
 # Story ideas (top = next). Mark `[x] slug date` when posted. Angles are unverified until a run checks sources.
 Order set 2026-12-30: the first six have checked facts and working links in FACTS.md, so a fact check should not cost a slot. Things people do with their own hands lead, because tap-to-pay (1,426 views) is far ahead; that is one post, so history and disaster stories stay mixed in. Do not post two payment stories in a row.
-- [ ] Your bank card has no battery. The shop's machine powers it through the air. (contactless induction) Open: a card slaps down on a reader in a market stall and its chip lights up. World: warm, but a different place from tap-to-pay. FACTS.md: ready.
+- [x] v3-contactless-card 2026-12-30 (media 18100702169162114) Your bank card has no battery. The shop's machine powers it through the air. (contactless induction) Open: a card slaps down on a reader in a market stall and its chip lights up. World: warm, but a different place from tap-to-pay. FACTS.md: ready.
 - [ ] Your touchscreen doesn't feel you press. It feels your electricity. (capacitive touch) Open: a giant fingertip crashes down on a glass floor and the grid lines bend. World: teal. FACTS.md: ready.
 - [ ] A number too big for its box destroyed a rocket. (Ariane 5, 1996) Open: the rocket tears off its pad past the camera. World: day. FACTS.md: ready.
 - [ ] Your headphones fight noise with more noise. (active noise cancelling, opposite waves) Open: a wave smashes into its mirror image inside a bus and both vanish. World: violet. FACTS.md: ready.
