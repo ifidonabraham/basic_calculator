@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_noise.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="noise.bundle.js"></script><script>
+const S=SHOTS;window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.5]),
+[.88,'boom',0,0,1],[.9,'crack',0,0,.7],[.9,'ding',1,0,.7],[0,'riser',.8,0,.5],[1.93,'boom',0,0,1.1],[1.95,'crack',0,0,.8],[1.95,'ding',3,0,.8],
+[wt(1,2),'pop',2,0,.6],[LINES[1][0]+.5,'tick',0,0,.4],[LINES[1][0]+1.1,'tick',1,0,.4],[LINES[1][0]+1.7,'tick',2,0,.4],
+[wt(2,6)-.05,'riser',.5,0,.5],[wt(2,6),'stamp',0,0,.7],[wt(2,6)+.05,'ding',2,0,.7],
+[LINES[3][0]+.2,'riser',2.6,0,.5],[wt(3,8)+.05,'boom',0,0,.9],[wt(3,8)+.05,'ding',4,0,.9],
+[LINES[4][0]+.1,'rumble',1.8,0,.7],[wt(4,5),'ding',1,0,.7],[wt(4,5),'pop',3,0,.6],
+[LINES[5][0]+.2,'rumble',2.4,0,.4],[wt(5,8),'rumble',1.4,0,.8],
+[wt(6,2)-.1,'riser',.3,0,.6],[wt(6,2),'boom',0,0,1],[wt(6,2),'crack',0,0,1],[wt(6,4),'pop',1,0,.6],
+[wt(7,5)-.05,'stamp',0,0,1],[wt(7,5),'boom',0,0,.7],
+[wt(8,1),'pop',1,0,.7],[wt(8,6),'rumble',1.5,0,.6],
+[wt(9,1)-.1,'riser',.3,0,.6],[wt(9,1),'boom',0,0,1],[wt(9,1),'crack',0,0,.9],
+[wt(10,8)+.25-.03,'boom',0,0,1],[wt(10,8)+.25,'ding',4,0,1],[TOTAL-.5,'whoosh',0,0,.6]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.45)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of S.slice(1)){const d=t-a;if(d>=0&&d<.1){c.fillStyle=`rgba(255,250,235,${.3*(1-d/.1)})`;c.fillRect(0,0,1080,1920)}}
+  if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>

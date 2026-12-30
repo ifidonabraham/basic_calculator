@@ -1,0 +1,48 @@
+[
+{
+"say": "Your headphones fight noise with more noise.",
+"gap": 0.15
+},
+{
+"say": "A tiny microphone listens to the roar around you.",
+"gap": 0.15
+},
+{
+"say": "Then the speaker plays that sound flipped upside down.",
+"gap": 0.15
+},
+{
+"say": "A wave meets its mirror image, and both go flat.",
+"gap": 0.2
+},
+{
+"say": "That's how a loud bus goes quiet.",
+"gap": 0.2
+},
+{
+"say": "But it only works on steady, low rumbles, like engines.",
+"gap": 0.2
+},
+{
+"say": "A sudden bang, or someone talking, slips straight through.",
+"gap": 0.2
+},
+{
+"say": "The idea is from a nineteen thirty-six patent.",
+"show": "The idea is from a 1936 _ patent.",
+"gap": 0.2
+},
+{
+"say": "In nineteen seventy-eight, Amar Bose tried headphones on a flight.",
+"show": "In 1978, _ Amar Bose tried headphones on a flight.",
+"gap": 0.15
+},
+{
+"say": "The roar spoiled the sound.",
+"gap": 0.2
+},
+{
+"say": "So silence, in your ears, is two sounds cancelling.",
+"gap": 0.1
+}
+]

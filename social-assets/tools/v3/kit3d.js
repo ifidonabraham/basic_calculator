@@ -211,3 +211,14 @@ export function marketStall(s){const out={piles:[]};
  for(let i=0;i<12;i++){const x=-6.6+i*1.2,y=4.6-Math.sin((i/11)*Math.PI)*.6;const b=mesh(new T.SphereGeometry(.2,12,10),glow('#fff0c0',1.5),[x,y,1.8],false);s.add(b);const sp=sprite('#ffd890',1.9,.55);sp.position.set(x,y,1.8);s.add(sp)}
  const fl=['#ff4f6e','#ffd23f','#35c9a4','#4a8bff','#ff9a3c'];for(let i=0;i<16;i++){const x=-7+i*.93,y=5.35-Math.sin((i/15)*Math.PI)*.7;const m=mesh(new T.ConeGeometry(.28,.6,3),mat(fl[i%5],{side:2,roughness:.7}),[x,y,-.2]);m.rotation.set(Math.PI,0,0);s.add(m)}
  return out}
+// over-ear headphones. Origin = centre of the head, band arches over +y, cups at x=+-1.05 (pads face the head). g.userData.mics = glowing mic dots on the outer faces.
+export function headphones(o={}){const g=new T.Group(),body=mat(o.color||'#f4f2fa',{roughness:.32,metalness:.3}),pad=mat(o.pad||'#1b1824',{roughness:.85});g.userData.mics=[];
+ g.add(mesh(new T.TorusGeometry(1.05,.1,14,64,Math.PI),body));
+ for(const s of[-1,1]){const cup=new T.Group(),c=mesh(new T.CylinderGeometry(.64,.64,.4,40),body);c.rotation.z=Math.PI/2;cup.add(c);
+  const pd=mesh(new T.TorusGeometry(.5,.17,14,40),pad);pd.rotation.y=Math.PI/2;pd.position.x=-s*.22;cup.add(pd);
+  const rg=mesh(new T.TorusGeometry(.44,.035,8,48),glow(o.accent||'#35e0ff',1.5),null,false);rg.rotation.y=Math.PI/2;rg.position.x=s*.205;cup.add(rg);
+  const mic=mesh(new T.SphereGeometry(.07,12,10),glow('#ffffff',2.2),[s*.21,.32,.2],false);cup.add(mic);g.userData.mics.push(mic);cup.position.x=s*1.07;g.add(cup)}return g}
+// a row of glowing beads along local x. g.set((x,u)=>[y,z,sizeScale] or y, (x,u)=>Color optional)
+export function waveBeads(n=140,color='#ff8a3c',size=.08,len=8,i0=1.8){const g=new T.Group(),im=new T.InstancedMesh(new T.SphereGeometry(1,10,8),glow('#ffffff',i0),n),o=new T.Object3D(),cc=new T.Color();im.frustumCulled=false;g.add(im);
+ for(let i=0;i<n;i++)im.setColorAt(i,cc.set(color));
+ g.set=(f,cf)=>{for(let i=0;i<n;i++){const u=i/(n-1),x=(u-.5)*len,r=f(x,u),y=Array.isArray(r)?r[0]:r,z=Array.isArray(r)?(r[1]||0):0,sc=Array.isArray(r)&&r[2]!==undefined?r[2]:1;o.position.set(x,y,z);o.scale.setScalar(Math.max(.0001,sc*size));o.updateMatrix();im.setMatrixAt(i,o.matrix);if(cf)im.setColorAt(i,cf(x,u))}im.instanceMatrix.needsUpdate=true;if(cf)im.instanceColor.needsUpdate=true};return g}
