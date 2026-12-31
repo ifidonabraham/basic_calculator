@@ -1,0 +1,10 @@
+[
+{"say": "Your iPhone just fired thousands of invisible dots at your face.", "gap": 0.3},
+{"say": "You can't see them. They're infrared.", "gap": 0.24},
+{"say": "Together, they build a 3D map of you, even in total darkness.", "tts": "Together, they build a three D map of you... even in total darkness.", "align": "together they build a three d map of you even in total darkness", "show": "Together, they build a 3D _ map of you, even in total darkness.", "gap": 0.3},
+{"say": "It even knows if your eyes are open.", "gap": 0.4},
+{"say": "Could a stranger get in? Less than one in a million.", "show": "Could a stranger get in? Less than 1 in a million.", "gap": 0.4},
+{"say": "But your twin? The odds go up.", "gap": 0.25},
+{"say": "Same for kids under thirteen.", "show": "Same for kids under 13.", "gap": 0.4},
+{"say": "Got a twin? Apple's own advice: use a passcode.", "gap": 0.95}
+]

@@ -1,0 +1,143 @@
+{
+ "ada": {
+  "sex": "female",
+  "race": {
+   "african": 0.8,
+   "caucasian": 0.2
+  },
+  "age": 24,
+  "skin": "young_african_female",
+  "hair": "long01",
+  "outfit": "female_casualsuit01",
+  "eyebrows": "eyebrow001",
+  "face": {
+   "head/head-oval": 0.5,
+   "eyes/l-eye-scale-incr": 0.22,
+   "eyes/r-eye-scale-incr": 0.22,
+   "nose/nose-scale-horiz-decr": 0.45,
+   "chin/chin-width-decr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#e8a33d"
+ },
+ "twin": {
+  "sex": "female",
+  "race": {
+   "african": 0.8,
+   "caucasian": 0.2
+  },
+  "age": 24,
+  "skin": "young_african_female",
+  "hair": "long01",
+  "outfit": "female_casualsuit01",
+  "eyebrows": "eyebrow001",
+  "face": {
+   "head/head-oval": 0.5,
+   "eyes/l-eye-scale-incr": 0.22,
+   "eyes/r-eye-scale-incr": 0.22,
+   "nose/nose-scale-horiz-decr": 0.45,
+   "chin/chin-width-decr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#3fb3a2"
+ },
+ "kid": {
+  "sex": "male",
+  "race": {
+   "african": 1
+  },
+  "age": 9,
+  "skin": "young_african_male",
+  "hair": "afro01",
+  "outfit": "male_casualsuit03",
+  "eyebrows": "eyebrow001"
+ },
+ "s1": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 38,
+  "skin": "middleage_caucasian_male",
+  "hair": "short02",
+  "outfit": "male_casualsuit01",
+  "eyes": "blue",
+  "outfitSolid": 1,
+  "outfitColor": "#7d8aa3"
+ },
+ "s2": {
+  "sex": "male",
+  "race": {
+   "african": 1
+  },
+  "age": 45,
+  "skin": "middleage_african_male",
+  "hair": "none",
+  "outfit": "male_elegantsuit01"
+ },
+ "s3": {
+  "sex": "female",
+  "race": {
+   "asian": 1
+  },
+  "age": 30,
+  "skin": "young_asian_female",
+  "hair": "toigo_blunt_bob",
+  "outfit": "toigo_female_suit"
+ },
+ "s4": {
+  "sex": "male",
+  "race": {
+   "asian": 1
+  },
+  "age": 65,
+  "skin": "old_asian_male",
+  "hair": "short04",
+  "outfit": "male_casualsuit06"
+ },
+ "s5": {
+  "sex": "female",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 60,
+  "skin": "old_caucasian_female",
+  "hair": "bob01",
+  "outfit": "female_elegantsuit01",
+  "eyes": "green"
+ },
+ "s6": {
+  "sex": "female",
+  "race": {
+   "african": 1
+  },
+  "age": 40,
+  "skin": "middleage_african_female",
+  "hair": "ponytail01",
+  "outfit": "toigo_female_suit"
+ },
+ "s7": {
+  "sex": "male",
+  "race": {
+   "asian": 0.5,
+   "caucasian": 0.5
+  },
+  "age": 25,
+  "skin": "young_asian_male",
+  "hair": "culturalibre_hair_05",
+  "outfit": "male_casualsuit05"
+ },
+ "s8": {
+  "sex": "male",
+  "race": {
+   "african": 0.6,
+   "asian": 0.4
+  },
+  "age": 30,
+  "skin": "young_african_male",
+  "hair": "short03",
+  "outfit": "male_casualsuit01",
+  "outfitSolid": 1,
+  "outfitColor": "#c9d1dc"
+ }
+}

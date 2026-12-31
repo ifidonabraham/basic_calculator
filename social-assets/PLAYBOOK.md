@@ -3,7 +3,8 @@ The posting run reads this before every video. The daily review edits it when th
 Abraham's verdict on the old videos (words on a black screen, robot voice): "terrible", "irritating". Never return to that look.
 
 ## The bar
-Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`, `scripts/v3-ocean-cable.json`). Every video must look at least this good. If it does not, do not post it: a skipped slot is better than a weak video.
+Reference since 2026-12-31: `videos/v4-faceid.mp4` (source `tools/v4/faceid.js`, `faceid.html`, `scripts/v4-faceid.json`, `scripts/v4-faceid.cast.json`). Every video must look and sound at least this good. If it does not, do not post it: a skipped slot is better than a weak video. **If you would call it "mid", "okay" or "acceptable", that is a no.** (On 31 Dec v3-faceid was posted although the run itself judged it mid-quality. Do not repeat that.)
+v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its objects in `kit3d.js` can still be copied from.
 
 ## The formula (from studying Zack D. Films, neuronvisuals and other top faceless channels, Dec 2026)
 1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
@@ -22,13 +23,17 @@ Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`
 ## Variety
 Never re-skin the ocean video. Each story gets its own world, palette and objects. Do not use the same setting twice in 5 posts. Reuse helpers in `kit3d.js`, and add new good ones to it (person, phone, room, city, chip, robot arm, coin...).
 
-## How to build (from social-assets/)
-1. Script: `scripts/v3-<slug>.json`, list of `{"say","show"?,"gap"?}`. `show` = caption text with the same word count as `say` (`_` = silent filler, for spoken numbers).
-2. `python3 tools/v2/voice.py scripts/v3-<slug>.json /tmp/<slug>.wav tools/v3/tl_<slug>.js am_michael 1.08`
-3. `tools/v3/<slug>.js` (scenes: `shot(startTime, ()=>{build scene once; return t=>{animate; draw(scene,cam)}})`) and `tools/v3/<slug>.html`, modelled on ocean. Then `sh tools/v3/build.sh <slug>`.
-4. Stills: `python3 tools/v3/sheet.py tools/v3/<slug>.html 0,1.2,2.5,... /tmp/a.png`, every ~1.2 s across the whole video, and Read them. Expect two or three rounds of fixes. The sheet prints CUT OFF or BEHIND CAPTIONS for label() words nobody can read: fix each one that is meant to be read at that moment (a label still flying in or out is fine). It only sees `label()` words, so still look for cropped objects. Check: glare, objects cut off, camera inside an object, captions covering the subject, empty frames, things that look wrong or cheap.
-   Before rendering run `python3 tools/v3/opening.py tools/v3/<slug>.html`: under 7 prints WEAK, so redo shot 1. It is a floor, not a target (Ariane scored 11.1 and lost 38%, noise-cancel 7.7 and lost 21%): do not add camera shake just to raise it.
-5. `python3 tools/v2/render.py tools/v3/<slug>.html /tmp/<slug>.wav videos/v3-<slug>.mp4` (about 7-10 min; run in background and poll). Then Read a contact sheet from the mp4 itself.
+## How to build (v4, from social-assets/)
+Everything installs itself from npm and pip. Allow about 45 minutes in total; the render alone takes 15-20.
+1. **Script** `scripts/v4-<slug>.json`: `{"say","show"?,"tts"?,"align"?,"gap"?}`. `say`/`show`/`align` need the same word count (`_` = silent filler). `tts` = spelling for the voice, `align` = the words as spoken. Write for the ear: short sentences, contractions, a question, a twist.
+2. **Voice** `python3 tools/v4/voice.py scripts/v4-<slug>.json /tmp/voice.wav tools/v4/tl_<slug>.js 7 .93 7`. Supertonic 3, speaker 7 (the channel voice), 7 takes a line, best one kept. It prints clarity (share of words a plain recogniser hears; under 0.6 on a line of common words = rewrite the line) and pitch range (under 9 = flat).
+3. **Cast** `scripts/v4-<slug>.cast.json`: people by sex, race, age, skin, hair, outfit, face, pose (see `people.py`). Real faces that blink, look, smile and turn. Different clothes for each person (`outfitSolid` + `outfitColor`). Under-18s: ordinary clothes, ordinary scenes.
+4. **Scenes** `tools/v4/<slug>.js`, modelled on `faceid.js`, using `kit.js`: `world` (photographed light), `room`, `person`, `phone`, `ui`, `projector`, `flare`, `look` (lens, focus, depth of field) and `film` (motion blur, soft shadows, bloom, film grade). Objects a story needs: build them with `RoundedBoxGeometry` and `mat`, and add good ones to `kit.js`. Stories without people work too.
+5. **Sound**: in the html, `SFX=[[time,'folder/name',volume,pan]]` from 320 recorded CC0 sounds (`~/bu/node_modules/@fastmotion/sfx/sounds`). One sound per cut and per hit, on the exact word.
+6. **Stills** `python3 tools/v4/film.py stills <slug> 0,0.3,0.9,... /tmp/a.png`, every ~0.8 s, then Read them. Two or three rounds. Look for: heads or hands inside each other, blown-out windows behind people, everyone dressed alike, subject under the caption, brackets off their target.
+7. **Render** `nohup python3 tools/v4/film.py render <slug> /tmp/voice.wav videos/v4-<slug>.mp4 &`, then poll. If it is cut off, the same command with `mix` instead of `render` resumes. Then Read a contact sheet from the mp4.
+8. Log `"format": "v4"` in state.json.
+Do not run the `ara3d` package itself; `people.py` only reads the CC0 data files of `ara3d-data`.
 
 ## Known traps
 - Black voids: all three first videos opened on 43-67% near-black picture. Use `studio({world:'dusk'|'day'|'teal'|'violet'|'warm'|'mint', floorY})` for a lit sky, horizon and coloured floor; a different world for each story. `sheet.py` prints DARK for mostly black stills: fix any before 3 s. A phone needs its screen on. Keep the world default light: extra key or ambient light blows out white objects.
@@ -43,6 +48,7 @@ Caption: first line is the hook in new words, then 2-3 short human sentences wit
 Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
 
 ## Learnings (daily review adds dated lines here, with the numbers behind them)
+- 2026-12-31: Abraham asked for a much better picture and voice. Hence v4 (people, film lighting, recorded sounds, new voice). No numbers yet: compare v4 posts with v3 at 24 h.
 - 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. Measured over 94 old-style posts: 89% skipped within 3 s, 2.2 s average watch, median 8.5 views. The first 3 seconds are the whole fight: spend the most care on shot 1, its first line, its first sound and its motion.
 - 2026-12-28: first three 3D stories, 10-16 h old: 34% skipped (old style 86%), 11.8 s average watch (old 2.1 s), views 168, 133 and 18 (old median 5). Keep the 3D story format and the belief-breaking first line. Early numbers: no topic is a winner yet.
 - 2026-12-28: today's experiment: bright, full opening shot in a lit world (see JOURNAL). Record `"world"` in the state.json entry.
