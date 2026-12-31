@@ -1082,6 +1082,11 @@
    "time": "2026-12-31T17:27:01Z",
    "step": "7 quality gate (xz-backdoor, v4)",
    "error": "Built script, cast and 10 new 3D shots (tools/v4/xz-backdoor.js/html, scripts/v4-xz-backdoor.*). Facts confirmed at Openwall and InfoQ. Stills judged mid: toy-like conveyor shot (laptops unreadable, flat blocks), plain brown desk in shots 1 and 9, crude door, rack/calendar framing only fair. Below v4-faceid, so not rendered or posted. To resume: fix the conveyor shot (L6) and door model, rerun voice.py for the tl file, then film.py render. IDEAS.md XZ idea left unticked."
+  },
+  {
+   "time": "2026-12-31T20:35:00Z",
+   "step": "7 quality gate (xz-backdoor, v4, second try)",
+   "error": "Reran voice (20.3 s, clarity ok) and rebuilt; stills still fail: frame 1 is a near-empty brown desk with the stopwatch cut off at the top, door model is a flat orange slab, conveyor shot (17-18 s) is toy-like with the red package cut off, length 20 s is under the 22-27 s test. Not rendered or posted. To resume: rebuild shots 1, 8 and the door in tools/v4/xz-backdoor.js, add ~3 s of script, rerun voice.py, then film.py render. Consider taking the webcam coffee-pot idea instead."
   }
  ],
  "ready": []
