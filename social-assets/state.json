@@ -1040,6 +1040,21 @@
    "world": "violet bedroom",
    "opening_move": 8.8,
    "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v3-recaptcha",
+   "title": "You helped type out old books without knowing it",
+   "hook": "You helped type out old books without knowing it.",
+   "topic": "reCAPTCHA: control word + unknown scanned word, Carnegie Mellon, 440M words first year, 17,600 books, >99% accuracy, NYT archive back to 1851 (ScienceDaily, NPR; FACTS.md)",
+   "seconds": 24.7,
+   "media_id": "17929575996451330",
+   "posted_at": "2026-12-31T13:28:30Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "mint library / warm / teal / day",
+   "opening_move": 10.3,
+   "test": "short"
   }
  ],
  "failures": [
