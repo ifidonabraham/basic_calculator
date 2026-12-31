@@ -1,0 +1,9 @@
+[
+{"say":"Your phone just threw thousands of invisible dots at your face.","gap":0.15},
+{"say":"They build a depth map, even in total darkness.","gap":0.15},
+{"say":"It checks your eyes are open.","gap":0.15},
+{"say":"But it isn't perfect.","gap":0.2},
+{"say":"A stranger has under one in a million odds.","show":"A stranger has under 1 in a million odds.","gap":0.15},
+{"say":"For twins, siblings and kids under thirteen, the odds are higher.","show":"For twins, siblings and kids under 13, the odds are higher.","gap":0.2},
+{"say":"If that worries you, Apple says use a passcode.","gap":0.2}
+]
