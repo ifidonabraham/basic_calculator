@@ -8,8 +8,8 @@ Reference: `videos/v3-ocean-cable.mp4` (source `tools/v3/ocean.js`, `ocean.html`
 ## The formula (from studying Zack D. Films, neuronvisuals and other top faceless channels, Dec 2026)
 1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
 2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
-   **Shot 1 action (on test since 2026-12-29):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
-3. **25-40 s, 70-100 words, 10-12 lines.** New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
+   **Shot 1 action (keep; tested 29-30 Dec, does not lower skips by itself):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
+3. **On test from 2026-12-31: 22-27 s, 50-62 words, 7-8 lines**, one question, stop when it is answered. Log `"test": "short"` in state.json. (Before the test: 25-40 s, 70-100 words, 10-12 lines; go back to that if the review says so.) New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
 4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
 5. **A "But..." turn** about halfway, then rising stakes with real numbers, a date or a place. Nigeria or Africa when it is truly part of the story.
 6. **End on a punchline fact.** No "follow for more", no question card. Last picture should connect to the first so it loops.
@@ -26,8 +26,8 @@ Never re-skin the ocean video. Each story gets its own world, palette and object
 1. Script: `scripts/v3-<slug>.json`, list of `{"say","show"?,"gap"?}`. `show` = caption text with the same word count as `say` (`_` = silent filler, for spoken numbers).
 2. `python3 tools/v2/voice.py scripts/v3-<slug>.json /tmp/<slug>.wav tools/v3/tl_<slug>.js am_michael 1.08`
 3. `tools/v3/<slug>.js` (scenes: `shot(startTime, ()=>{build scene once; return t=>{animate; draw(scene,cam)}})`) and `tools/v3/<slug>.html`, modelled on ocean. Then `sh tools/v3/build.sh <slug>`.
-4. Stills: `python3 tools/v3/sheet.py tools/v3/<slug>.html 0,1.2,2.5,... /tmp/a.png`, every ~1.2 s across the whole video, and Read them. Expect two or three rounds of fixes. Check: glare, objects cut off, camera inside an object, captions covering the subject, empty frames, things that look wrong or cheap.
-   Before rendering run `python3 tools/v3/opening.py tools/v3/<slug>.html`: under 7 prints WEAK, so redo shot 1. It is a floor, not a target: do not add camera shake just to raise it.
+4. Stills: `python3 tools/v3/sheet.py tools/v3/<slug>.html 0,1.2,2.5,... /tmp/a.png`, every ~1.2 s across the whole video, and Read them. Expect two or three rounds of fixes. The sheet prints CUT OFF or BEHIND CAPTIONS for label() words nobody can read: fix each one that is meant to be read at that moment (a label still flying in or out is fine). It only sees `label()` words, so still look for cropped objects. Check: glare, objects cut off, camera inside an object, captions covering the subject, empty frames, things that look wrong or cheap.
+   Before rendering run `python3 tools/v3/opening.py tools/v3/<slug>.html`: under 7 prints WEAK, so redo shot 1. It is a floor, not a target (Ariane scored 11.1 and lost 38%, noise-cancel 7.7 and lost 21%): do not add camera shake just to raise it.
 5. `python3 tools/v2/render.py tools/v3/<slug>.html /tmp/<slug>.wav videos/v3-<slug>.mp4` (about 7-10 min; run in background and poll). Then Read a contact sheet from the mp4 itself.
 
 ## Known traps
@@ -38,6 +38,7 @@ Never re-skin the ocean video. Each story gets its own world, palette and object
 - Put the camera so the key action is centred: the frame is narrow (9:16).
 
 ## Captions and posting
+Log `posted_at` in real UTC (`date -u`), not Lagos time with a Z.
 Caption: first line is the hook in new words, then 2-3 short human sentences with one extra fact not in the video, one real question, 3 specific hashtags. Write like a curious Nigerian techie talking to friends: plain, warm, no hype, no corporate tone. Do not claim personal experiences that did not happen.
 Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
 
@@ -49,3 +50,6 @@ Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic
 - 2026-12-29: numbers under 24 h old move a lot (ocean 18 views -> 188, 46% -> 34% skipped). Do not judge or copy a post before then.
 - 2026-12-30: four of five slots on 29 Dec were lost at the fact check, all on one idea (contactless card). Account views fell from 1,530 to 153. Hence FACTS.md and the "next idea" rule above.
 - 2026-12-30: eight 3D posts are now over 24 h old: median 162 views, tap 1,426. QR and GPS stayed the most skipped (51%, 59%) and still have the least opening movement. Movement is not enough, though: CrowdStrike scored 8.2 and is at 38% skipped (15 h old, provisional). Moth has 23% skipped and 16.1 s watch but only 169 views, so a good hold does not guarantee reach.
+- 2026-12-31: opening action on six posts: 39, 26, 33, 38, 21, 33% skipped, median 33%, same as the eight before. Not a fix by itself; five of the six are under 24 h old, so provisional.
+- 2026-12-31: all 14 3D posts are 36-40 s long and are watched for 8-17 s on average; tap, the best, holds 46% of its length, the median post about 32%. Hence the short-length test. Median views of the nine posts over 24 h old: 160.
+- 2026-12-31: do not open on a bare number or a term that needs explaining. Ariane opened on "32,768" and holds least of the posts with over 100 views (8.1 s, 38% skipped; one post, 15 h old, provisional).

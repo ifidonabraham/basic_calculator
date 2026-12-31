@@ -1,4 +1,34 @@
 # Account journal (daily review, newest first)
+## 2026-12-31: five posts went out, none broke away
+Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2026-12-31.csv`.
+
+| Post | Age | Views | Reach | Avg watch | Skipped in 3 s | Likes | Saves | Opening move |
+|---|---|---|---|---|---|---|---|---|
+| v3-contactless-card (37.9 s) | 22 h | **195** | 160 | 13.7 s | 26% | 0 | 0 | 9.5 |
+| v3-touchscreen (38.2 s) | 18 h | 10 | 8 | 9.7 s | 33% | 0 | 0 | 8.0 |
+| v3-ariane-overflow (39.6 s) | 15 h | 118 | 102 | 8.1 s | 38% | 1 | 0 | 11.1 |
+| v3-noise-cancel (37.6 s) | 11 h | 117 | 101 | 12.3 s | 21% | 0 | 0 | 7.7 |
+| v3-mpesa (38.1 s) | 9 h | 130 | 107 | 11.2 s | 33% | 0 | 1 | 9.0 |
+| v3-crowdstrike (38.8 s) | 39 h | 160 | 131 | 13.7 s | 39% | 2 | 0 | 8.2 |
+| Eight older 3D posts | 57-87 h | 22 to 1,426 | | 11.2-17.4 s | 22-59% | | | |
+
+Account views on 30 Dec: 418 (416 from non-followers). 29 Dec now reads 314 (it read 153 yesterday, so a day's total can keep rising). 28 Dec: 1,530; 27 Dec: 844. Median of the nine 3D posts over 24 h old: 160. All 14 together: 3,138 views, 0 comments, 0 shares, 2 saves. No comments to read.
+- **All five posts from 30 Dec are under 24 h old, so their numbers are provisional.** Touchscreen at 10 views says nothing yet (ocean once went from 18 to 188).
+- **Last experiment (opening action): not the answer by itself.** Six posts used it, skipped 39, 26, 33, 38, 21, 33%. One is under the 25% goal, one just over. Median 33%, the same as the eight earlier posts (33%). Only CrowdStrike is over 24 h old, so check again tomorrow. More movement did not mean fewer skips: Ariane had the most (11.1) and 38%, noise-cancel the least (7.7) and 21%. Keep 7 as a floor; stop chasing a higher score.
+- **Best over 24 h: still tap-to-pay** (1,426 views, 22% skipped). First 3 s: a phone swoops over a bright shop counter, lands on the terminal at about 1 s, green tick and rings.
+- **Best new one so far: contactless card.** First 3 s: a big bank card drops through a lit market stall onto the reader, "PAID" pops up, then a battery with a red X. You know the object, the act and the claim without help. It is the second most viewed 3D post, though in the usual 118-195 band.
+- **Weakest over 24 h: GPS** (22 views, 59% skipped, thin). First 3 s: a clock and a map hanging in empty blue.
+- **Weakest hold among the new ones: Ariane** (8.1 s of 39.6 s). First 3 s: an orange block reading "32,768" smashes a small glass box in front of a rocket, then slides half out of frame behind the captions. The number means nothing yet to a stranger, and the rocket only lifts off at about 2 s. Later the explosion is over by about 11 s and the rest is boxes, bars and labels.
+- **What the low-skip openings share (tap, noise-cancel, moth, contactless: 21-26%)** is unclear. Three of the four are about a thing people use, but touchscreen, photo, QR and GPS are too, at 33-59%. No rule from this.
+- **The clearest pattern: people leave long before the end.** Average watch is 8 to 17 s on videos that are all 36-40 s. Even tap holds only 46% of its length; the median post holds about 32%. We have never tried anything shorter.
+- Recommendation: nearly all views are from strangers, so no sign of an eligibility block.
+- **Experiment today: length.** Every post is **22-27 s, 50-62 words, 7-8 lines**, answering one question and stopping when it is answered. Cut the second example, the history aside and the recap, never the turn or the punchline. Everything else stays as it is (shot 1 rule, voice, captions, lit worlds). Judge at 24 h: average watch **12 s or more** and at least 45% of length on most posts, with median views not under 160. The percentage will rise just because the video is shorter, so the seconds and the views decide. Log `"seconds"` as usual and `"test": "short"`.
+- **First slot today: Y2K / 2038**, because it is New Year's Eve. Facts are in FACTS.md.
+- Next to try, not today: a last line worth sending to a friend (still 0 shares).
+- **Tools fixed.** (1) `build.sh` never installed `qrcode-generator`, so on a fresh machine the first build failed; now it does. (2) Words cut off by the frame or hidden behind captions kept coming back (Ariane "NO GUIDANCE" and "32,767", contactless "PARIS", GPS "SLOWER"). `sheet.py` now prints CUT OFF or BEHIND CAPTIONS for them. Tested on those three videos: it caught all of these.
+- Outside reading (no rule changed). Metricool (Feb 2026): there is no official figure for a good skip rate; test one thing at a time (metricool.com/instagram-reel-analytics). D. Rusnok on one of Zack D. Films' shorts: 31 s, asks its question at once and ends the moment it is answered (danielrusnok.substack.com/p/how-a-faceless-channel-engineered). Social Media Examiner (May 2026, about YouTube Shorts): each "but" should open a new problem, and a tacked-on call to action breaks the story. These are opinions, not data; they fit today's test.
+- Data note: Ariane and M-Pesa were logged in Lagos time marked as UTC, an hour late. Corrected in state.json.
+
 ## 2026-12-30: a quiet day, because four posts never got made
 Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2026-12-30.csv`.
 

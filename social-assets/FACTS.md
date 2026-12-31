@@ -53,3 +53,52 @@ Written by the daily review. Every line below was read on the page linked, on th
 - Caught while mostly in test versions of Linux, before the widely used stable ones. (InfoQ, Openwall)
 - Avoid: who Jia Tan really is, and any number of computers "saved".
 - Links: https://www.openwall.com/lists/oss-security/2024/03/29/4 · https://en.wikipedia.org/wiki/XZ_Utils_backdoor · https://www.infoq.com/news/2024/04/xz-backdoor/
+
+## Y2K and 2038 (checked 2026-12-31)
+- Old systems kept only the last two digits of the year to save memory, so "00" could be read as 1900. (Mental Floss, TIME, The Conversation)
+- 1 Jan 2000: a video shop in upstate New York showed a tape as 100 years overdue, a bill of over $91,250. The US Naval Observatory site showed the year as "19100". A Danish hospital's computer registered a newborn as 100 years old. (all Mental Floss)
+- Fixing it cost at least $100 billion in the US. (Mental Floss, TIME: both estimates) So it stayed small partly because people did the work.
+- The next one: many older computers count seconds since 1 January 1970 in a 32-bit box. It is full at 2,147,483,647, which is 03:14:07 UTC on 19 January 2038. One second later the clock jumps back to 13 December 1901. (Wikipedia, Hackaday) That is about 11 years from now.
+- The fix is a 64-bit clock, good for about 292 billion years. Most at risk: old and built-in systems that are rarely or never updated. (Wikipedia)
+- Avoid: one world cost (sources say $300 billion or $300-600 billion), nuclear plant stories (link to Y2K not confirmed), "every computer will fail".
+- Links: https://www.mentalfloss.com/history/problems-caused-by-y2k · https://time.com/5752129/y2k-bug-history/ · https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042 · https://en.wikipedia.org/wiki/Year_2038_problem · https://hackaday.com/2025/07/22/the-epochalypse-y2k-but-38-years-later
+
+## Face ID (checked 2026-12-31)
+- It projects "thousands of invisible dots" to build a depth map of your face, and also takes an infrared picture. (Apple) "More than 30,000" was Apple's own launch figure in 2017. (PopSci, quoting Phil Schiller; Wikipedia) If used, say "at launch, Apple said".
+- Works in total darkness. (Apple) It checks that your eyes are open. (Apple; can be switched off in accessibility settings)
+- Face data does not leave the phone and is not backed up to iCloud. (Apple)
+- Chance a random person opens it: less than 1 in 1,000,000, but higher for twins, siblings who look like you, and children under 13. (Apple) This is the "But..." turn.
+- It adapts to make-up and a growing beard. (Apple) After five failed tries it wants the passcode. (Apple)
+- Avoid: "cannot be fooled"; that all phones do this (it is Apple's system).
+- Links: https://support.apple.com/102381 · https://en.wikipedia.org/wiki/Face_ID · https://www.popsci.com/apple-face-ID/
+
+## reCAPTCHA (checked 2026-12-31)
+- Made at Carnegie Mellon University by Luis von Ahn and colleagues. (NPR, ScienceDaily, Wikipedia) Released May 2007. (Wikipedia)
+- You were shown two words. One was a known control word, the real test. The other was a word from a scan that computers could not read. (NPR)
+- In its first year people deciphered over 440 million words, about 17,600 books, with better than 99% accuracy. By August 2008 it was over 4 million words a day. (ScienceDaily, NPR)
+- It helped digitise old New York Times newspapers and books for the Internet Archive. (ScienceDaily, NPR) The Times archive goes back to 1851. (NPR)
+- The word version shut down on 31 March 2018. (Wikipedia)
+- Avoid: "160 books a day" (does not fit the yearly figure), any sale price, claims that it trained self-driving cars (Google denies it).
+- Links: https://www.npr.org/2008/08/14/93605988/web-security-words-help-digitize-old-books · https://www.sciencedaily.com/releases/2008/08/080814154329.htm · https://en.wikipedia.org/wiki/ReCAPTCHA
+
+## Trojan Room coffee pot (checked 2026-12-31)
+- Cambridge University computer lab, 1991: Quentin Stafford-Fraser and Paul Jardetzky pointed a camera at the coffee pot, because some colleagues climbed several flights of stairs and found it empty. (Cambridge page, Wikipedia)
+- The picture was grey only and updated about three times a minute. (Cambridge page)
+- It went on the web in November 1993, thanks to Daniel Gordon and Martyn Johnson. (Cambridge timeline, Wikipedia) Before that it ran only inside the lab. Over 2 million hits by 1998. (Cambridge timeline)
+- Switched off 22 August 2001. The pot sold on eBay for £3,350 to Spiegel Online. (Cambridge timeline)
+- Avoid: calling it a webcam "on the web since 1991"; the 128 x 128 size (Wikipedia only).
+- Links: https://www.cl.cam.ac.uk/coffee/qsf/coffee.html · https://www.cl.cam.ac.uk/coffee/qsf/timeline.html · https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot
+
+## Cliff Stoll and the 75 cents (checked 2026-12-31)
+- 1986, Lawrence Berkeley National Laboratory: Stoll was asked to explain a 75-cent error in the computer accounts. Someone had used nine seconds of computer time without paying. (Wikipedia, Spyscape)
+- He hooked up about 50 borrowed terminals and printers to record the intruder. (Wikipedia, Spyscape) He then planted a fake project, SDInet, with an imaginary secretary as bait. (Wikipedia)
+- The hacker was Markus Hess in Hanover, West Germany, selling what he found to the KGB. (Wikipedia, Spyscape) Estimated 400 US military computers broken into. (Wikipedia, Spyscape) Convicted in 1990, suspended sentence. (Wikipedia, Guinness)
+- Avoid: how much the KGB paid (sources disagree), an exact sentence, "the first ever" (say "one of the first").
+- Links: https://en.wikipedia.org/wiki/The_Cuckoo%27s_Egg_(book) · https://en.wikipedia.org/wiki/Markus_Hess · https://spyscape.com/article/how-an-astronomer-unraveled-the-worlds-first-cyber-attack · https://guinnessworldrecords.com/world-records/612868-first-incident-of-cyber-espionage
+
+## Morris worm (checked 2026-12-31)
+- 2 November 1988: Robert Tappan Morris, a Cornell graduate student, let loose a program meant to be a quiet experiment. It copied itself again and again and clogged the machines. (Atlas Obscura, Cornell)
+- About 6,000 machines out of about 60,000 on the internet. (both; an estimate, so say "about" or "an estimated") It did not destroy files. (Cornell)
+- He was the first person convicted under the US Computer Fraud and Abuse Act: probation, 400 hours of community service, a fine. (Cornell) Later a professor at MIT. (both)
+- Avoid: where he launched it from (sources disagree), the "1 in 7" detail and where the floppy is kept (not confirmed).
+- Links: https://www.atlasobscura.com/articles/in-1988-one-rogue-worm-shut-down-10-percent-of-the-internet · https://alumni.cornell.edu/cornellians/morris-worm/ (the Wikipedia page would not open)

@@ -1,25 +1,28 @@
 # Story ideas (top = next). Mark `[x] slug date` when posted. Angles are unverified until a run checks sources.
-Order set 2026-12-30: the first six have checked facts and working links in FACTS.md, so a fact check should not cost a slot. Things people do with their own hands lead, because tap-to-pay (1,426 views) is far ahead; that is one post, so history and disaster stories stay mixed in. Do not post two payment stories in a row.
+Order set 2026-12-31: seven of the first nine say "FACTS.md: ready", so a fact check should not cost a slot. Things people do or hold come first, with history and disaster stories mixed in. Today's length test: 22-27 s (see PLAYBOOK).
+- [ ] Computers got midnight wrong in 2000. The next one is in 2038. (Y2K, then the 32-bit clock) **Post first on 31 Dec, New Year's Eve.** Open: a wall clock in a video shop hits midnight, the calendar slams to 1900 and a giant late-fee bill crashes on the counter. World: dusk. FACTS.md: ready.
+- [ ] Your phone throws thousands of invisible dots at your face. (Face ID) Open: a burst of dots hits a face-shaped statue in a bedroom. World: violet. FACTS.md: ready.
+- [ ] You proved you were human, and typed out an old book. (reCAPTCHA) Open: a stamp smashes a wobbly word off a dusty page and into a web box. World: mint. FACTS.md: ready.
+- [ ] One man noticed a half-second delay and stopped a huge hack. (XZ Utils, March 2024) Open: a stopwatch slams on a desk beside a door left ajar. World: dusk. FACTS.md: ready.
+- [ ] The first webcam watched a coffee pot. (Cambridge, Trojan Room) Open: a coffee pot slams on a lab bench and a camera swings round to stare at it. World: warm. FACTS.md: ready.
+- [ ] A 75-cent mistake on a computer bill led to a spy ring. (Cliff Stoll, Berkeley, 1986) Open: three coins crash onto a printed bill and a hidden door swings open. World: dusk. FACTS.md: ready.
+- [ ] Why your phone gets hot: billions of switches. Open: a phone drops on a table, camera dives through the glass into the chip.
+- [ ] Your phone knows which way is up because of tiny weights on springs. (motion sensor chip) Open: a phone tips off a sofa arm, camera dives in and a comb of silicon swings. World: mint.
+- [ ] A worm crippled the early internet by accident. (Morris worm, 1988; "about 10%" is an estimate) Open: a worm bursts out of a floppy drive in a 1980s lab. FACTS.md: ready.
+- [ ] The cloud is a building that drinks water. (data centres, cooling) Open: a cloud drops out of the sky and lands as a warehouse.
+- [ ] Your microwave and your Wi-Fi share the same airwaves. (2.4 GHz) Open: a microwave door slams in a kitchen and the video on a phone freezes. World: warm.
+- [ ] The first text message was a Christmas greeting. (UK, 1992) Open: a brick of a phone lands on a party table and buzzes. World: dusk.
+- [ ] The whole internet has a phone book, and it is easy to lie to. (DNS) Open: a page is ripped out and a forged one slapped in.
+- [ ] Inside a chip, the wires are smaller than a virus. Open: a virus thuds down across a chip's streets.
+- [ ] The padlock in your browser is made of prime numbers.
+- [ ] The first computer programmer never saw a computer. (Ada Lovelace)
+
+## Posted
 - [x] v3-contactless-card 2026-12-30 (media 18100702169162114) Your bank card has no battery. The shop's machine powers it through the air. (contactless induction) Open: a card slaps down on a reader in a market stall and its chip lights up. World: warm, but a different place from tap-to-pay. FACTS.md: ready.
 - [x] v3-touchscreen 2026-12-30 (media 18508074373107756) Your touchscreen doesn't feel you press. It feels your electricity. (capacitive touch) Open: a giant fingertip crashes down on a glass floor and the grid lines bend. World: teal. FACTS.md: ready.
 - [x] v3-ariane-overflow 2026-12-30 (media 17972745753249182) A number too big for its box destroyed a rocket. (Ariane 5, 1996) Open: the rocket tears off its pad past the camera. World: day. FACTS.md: ready.
 - [x] v3-noise-cancel 2026-12-30 (media 18101746388674976) Your headphones fight noise with more noise. (active noise cancelling, opposite waves) Open: a wave smashes into its mirror image inside a bus and both vanish. World: violet. FACTS.md: ready.
 - [x] v3-mpesa 2026-12-30 (media 18039619475880537) M-Pesa was built for loans. People used it to send money home instead, and it took over. (M-Pesa, SMS and USSD) Open: a phone lands on a kiosk counter and cash jumps out in another town. World: dusk. FACTS.md: ready.
-- [ ] One man noticed a half-second delay and stopped a huge hack. (XZ Utils, March 2024) Open: a stopwatch slams on a desk beside a door left ajar. World: dusk. FACTS.md: ready.
-- [ ] Your phone throws thousands of invisible dots at your face. (Face ID; check Apple's own number) Open: a burst of dots hits a face-shaped statue in a bedroom. World: violet.
-- [ ] The cloud is a building that drinks water. (data centres, cooling) Open: a cloud drops out of the sky and lands as a warehouse.
-- [ ] A worm crippled the early internet by mistake. (Morris worm, 1988; "about 10%" is an estimate) Open: a worm bursts out of a floppy drive in a 1980s lab.
-- [ ] A 75-cent mistake on a computer bill led to a spy ring. (Cliff Stoll, Berkeley, 1986) Open: three coins crash onto a printed bill and a hidden door swings open. World: dusk.
-- [ ] The first webcam watched a coffee pot. (Cambridge, Trojan Room) Open: a coffee pot slams on a lab bench and a camera swings round to stare at it. World: warm.
-- [ ] You proved you were human, and typed out an old book. (reCAPTCHA) Open: a stamp smashes a wobbly word off a dusty page and into a web box. World: mint.
-- [ ] Why your phone gets hot: billions of switches. Open: a phone drops on a table, camera dives through the glass into the chip.
-- [ ] The whole internet has a phone book, and it is easy to lie to. (DNS) Open: a page is ripped out and a forged one slapped in.
-- [ ] Inside a chip, the wires are smaller than a virus. Open: a virus thuds down across a chip's streets.
-- [ ] The padlock in your browser is made of prime numbers.
-- [ ] Why a bigger number is wrong at midnight. (Y2K, and 2038 next)
-- [ ] The first computer programmer never saw a computer. (Ada Lovelace)
-
-## Posted
 - [x] v3-crowdstrike 2026-12-29 (media 18130546337006833) One bad update grounded planes worldwide. (CrowdStrike, 19 July 2024) Open: an airport hall, a departures board slams to blue, row after row. World: day.
 - [x] v3-tap-to-pay 2026-12-28 (media 18110263277535939) When you tap to pay, a race starts. (card, terminal, bank, network and back in about a second or two) Open in a bright shop, mid-tap. World: warm.
 - [x] v3-gps-clocks 2026-12-28 (media 17962552107282171) Your phone finds you with clocks, not maps. (GPS satellites, atomic clocks, Einstein's correction) Open on satellites over a daylit Earth. World: day.
