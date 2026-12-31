@@ -1,0 +1,5 @@
+{
+ "eng": {"sex":"male","race":{"asian":0.5,"caucasian":0.5},"age":34,"skin":"young_asian_male","hair":"culturalibre_hair_05","outfit":"male_casualsuit05","outfitSolid":1,"outfitColor":"#3a6f8f"},
+ "mnt": {"sex":"male","race":{"caucasian":1},"age":52,"skin":"middleage_caucasian_male","hair":"short02","outfit":"male_casualsuit01","eyes":"blue","outfitSolid":1,"outfitColor":"#8a6a4a"},
+ "new": {"sex":"female","race":{"african":0.6,"asian":0.4},"age":29,"skin":"young_african_female","hair":"ponytail01","outfit":"toigo_female_suit"}
+}

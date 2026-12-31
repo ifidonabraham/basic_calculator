@@ -1,0 +1,10 @@
+[
+{"say": "Half a second caught a secret backdoor.", "gap": 0.35},
+{"say": "An engineer noticed his logins were slow.", "gap": 0.25},
+{"say": "Three tenths of a second had become eight.", "show": "0.3 _ of a second had become 0.8.", "gap": 0.35},
+{"say": "Inside a tiny tool called XZ, someone had hidden a door.", "tts": "Inside a tiny tool called X Z, someone had hidden a door.", "align": "inside a tiny tool called x z someone had hidden a door", "show": "Inside a tiny tool called XZ, _ someone had hidden a door.", "gap": 0.35},
+{"say": "A secret key would let them run code from far away.", "gap": 0.4},
+{"say": "It took years. They earned the developer's trust first.", "gap": 0.35},
+{"say": "He caught it before it reached most computers.", "gap": 0.45},
+{"say": "Half a second.", "gap": 0.9}
+]

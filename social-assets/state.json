@@ -1077,6 +1077,11 @@
    "time": "2026-12-29T20:20:00Z",
    "step": "5 fact check (contactless induction idea)",
    "error": "web-fetch agent refused Wikipedia pages again (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned only patent PDF titles. No facts confirmed, so no video made."
+  },
+  {
+   "time": "2026-12-31T17:27:01Z",
+   "step": "7 quality gate (xz-backdoor, v4)",
+   "error": "Built script, cast and 10 new 3D shots (tools/v4/xz-backdoor.js/html, scripts/v4-xz-backdoor.*). Facts confirmed at Openwall and InfoQ. Stills judged mid: toy-like conveyor shot (laptops unreadable, flat blocks), plain brown desk in shots 1 and 9, crude door, rack/calendar framing only fair. Below v4-faceid, so not rendered or posted. To resume: fix the conveyor shot (L6) and door model, rerun voice.py for the tl file, then film.py render. IDEAS.md XZ idea left unticked."
   }
  ],
  "ready": []
