@@ -1,0 +1,9 @@
+[
+{"say":"In 2000, a video shop's computer called a tape a hundred years overdue.","gap":0.15},
+{"say":"Late fee: over ninety one thousand dollars.","show":"Late fee: over $91,000 _ _ _","gap":0.2},
+{"say":"Old computers kept two digits of the year, so zero zero meant nineteen hundred.","show":"Old computers kept two digits of the year, so 00 _ meant 1900 _","gap":0.2},
+{"say":"The US spent at least a hundred billion dollars fixing it.","gap":0.2},
+{"say":"Now it's coming back: January nineteenth, twenty thirty eight.","show":"Now it's coming back: January 19, 2038 _ _","gap":0.2},
+{"say":"Older clocks run out of numbers, and jump back to nineteen oh one.","show":"Older clocks run out of numbers, and jump back to 1901 _ _","gap":0.2},
+{"say":"Eleven years left.","show":"11 years left.","gap":0.2}
+]

@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><body style="background:#000"><script src="tl_y2k.js"></script><script>window.CAPLEN=20</script><script src="../v2/lib.js"></script>
+<script>cv.style.cssText='position:absolute;left:0;top:0;z-index:2'</script><script src="y2k.bundle.js"></script><script>
+window.MUSIC='dark';
+const S=SHOTS;window.SFX=[...S.slice(1).map((t,i)=>[t-.1,'whoosh',0,i%2?.4:-.4,.5]),
+[.45,'riser',.4,0,.5],[.8,'stamp',0,0,1],[.8,'boom',0,0,.7],[.85,'crack',0,0,.5],
+[wt(0,10),'stamp',0,0,.9],[wt(0,10),'ding',1,0,.6],
+[4.95,'stamp',0,0,.9],[5.25,'boom',0,0,.8],...[0,1,2,3,4,5,6,7].map(i=>[wt(1,2)+i*.07,'tick',i,0,.5]),[wt(1,3)+.3,'ding',2,0,.8],
+[wt(2,3),'pop',0,0,.8],[wt(2,4)+.05,'crack',0,0,.7],[wt(2,4)+.1,'boom',0,0,.6],
+[wt(2,9),'tick',0,0,.8],[wt(2,9)+.1,'tick',1,0,.8],[wt(2,12),'stamp',0,0,1],[wt(2,12),'boom',0,0,.8],
+...[0,1,2,3,4,5,6,7,8,9].map(i=>[wt(3,5)+i*.1,'tick',i,0,.4]),[wt(3,7),'ding',3,0,.8],[wt(3,7),'boom',0,0,.6],
+[16.9,'crack',0,0,.7],[17.4,'ding',4,0,.8],
+[18.2,'stamp',0,0,1],[18.2,'boom',0,0,.8],[wt(4,5),'pop',1,0,.8],[wt(4,6),'stamp',0,0,.9],[wt(4,6),'ding',2,0,.8],
+[20.9,'riser',1.3,0,.7],[22.0,'boom',0,0,.7],
+...[...Array(14)].map((_,i)=>[22.5+i*.07,'tick',i,0,.4]),[wt(5,3),'crack',0,0,1],[wt(5,3),'boom',0,0,1],[wt(5,3)-.8,'riser',.8,0,.6],
+[wt(5,7),'riser',.7,0,.7],[wt(5,10),'stamp',0,0,1],[wt(5,10),'boom',0,0,1],[wt(5,10),'ding',1,0,.7],
+[wt(6,0),'stamp',0,0,.9],[wt(6,0),'ding',3,0,.7],[TOTAL-.6,'whoosh',0,0,.7]];
+window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1080,1920);
+ const g=c.createRadialGradient(540,900,560,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.5)');c.fillStyle=g;c.fillRect(0,0,1080,1920);
+ for(const a of S.slice(1)){const d=t-a;if(d>=0&&d<.1){c.fillStyle=`rgba(235,240,255,${.32*(1-d/.1)})`;c.fillRect(0,0,1080,1920)}}
+ if(window.HUD&&HUD.n){const sz=Math.min(230,Math.floor(980/(HUD.n.length*.66)));txt(HUD.n,540,300,sz,'#fff',{stroke:'#3a0510',lw:sz*.14});txt(HUD.sub,540,300+sz*.62,52,'#FFD23F',{stroke:'#1b1140'})}
+ if(t<TOTAL-.12)caption(t,1395,{size:98,maxW:900})}
+</script>
