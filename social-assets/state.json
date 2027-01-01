@@ -1132,5 +1132,12 @@
    "error": "Reran voice (20.3 s, clarity ok) and rebuilt; stills still fail: frame 1 is a near-empty brown desk with the stopwatch cut off at the top, door model is a flat orange slab, conveyor shot (17-18 s) is toy-like with the red package cut off, length 20 s is under the 22-27 s test. Not rendered or posted. To resume: rebuild shots 1, 8 and the door in tools/v4/xz-backdoor.js, add ~3 s of script, rerun voice.py, then film.py render. Consider taking the webcam coffee-pot idea instead."
   }
  ],
- "ready": []
+ "ready": [],
+ "in_progress": [
+  {
+   "slug": "v4-mood-full",
+   "idea": "Facebook mood experiment, full story (remake of v4-mood-test)",
+   "started_at": "2027-01-01T04:54:39Z"
+  }
+ ]
 }

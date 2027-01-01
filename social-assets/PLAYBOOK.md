@@ -76,6 +76,7 @@ Do not run the `ara3d` package itself; `people.py` only reads the CC0 data files
 - Put the camera so the key action is centred: the frame is narrow (9:16).
 
 ## Captions and posting
+**Daily limit (Abraham, 2027-01-01): 5 posts a day, counted by Lagos date (UTC+1) over every entry in state.json `posted`.** Check it at the start and again right before publishing. At 5, post nothing: put a finished video in `ready` for the next day instead. Aim for 5, but never rush for it: work as long as a video needs, follow every step, and a day with fewer good ones is fine.
 Log `posted_at` in real UTC (`date -u`), not Lagos time with a Z.
 Caption: first line is the hook in new words, then 2-3 short human sentences with one extra fact not in the video, one real question, 3 specific hashtags. Write like a curious Nigerian techie talking to friends: plain, warm, no hype, no corporate tone. Do not claim personal experiences that did not happen.
 Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
