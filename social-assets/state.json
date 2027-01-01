@@ -1192,13 +1192,20 @@
       "thumb_offset": 25500,
       "caption": "Your TV could tell what you were watching without a camera or a microphone.\n\nFrom 2014, Vizio TVs copied a few pixels from the screen, matched them to a library of shows and adverts, and the data was sold on. In the US government's 2017 case, people who bought one from August 2014 saw no notice on the screen at all. Vizio paid $2.2 million, admitted no wrongdoing and said it never linked the data to names.\n\nHave you ever checked your TV's settings for viewing data?\n\nReal stock clips and AI-made scenes. Sources: FTC complaint (2017), Walmart (2024), UCL (2024).\n\n#smarttv #dataprivacy #vizio",
       "note": "REPOST, requested by Abraham on 2027-01-01. Post it as the FIRST post of Lagos 2 Jan, but ONLY if the first post (media 18125083646104553) is gone: check get_data instagram media_id for the last 3 days; if 18125083646104553 is still listed, do not post, leave this entry and send Abraham one PushNotification asking him to delete the old one in the Instagram app. After posting, add a new 'posted' entry with the new media id."
-    }
-  ],
-  "in_progress": [
+    },
     {
       "slug": "v5-batterygate",
-      "idea": "Apple slowed down old iPhones and did not say so",
-      "started_at": "2027-01-01T17:14:00Z"
+      "file": "videos/v5-batterygate.mp4",
+      "title": "Apple slowed your old iPhone and didn't tell you",
+      "hook": "Your old iPhone didn't just get slow. Apple slowed it down. And didn't tell you.",
+      "topic": "Apple iPhone slowdown, iOS 10.2.1 (Geekbench 2017, Apple letter 2017, France DGCCRF 2020, US settlements 2020)",
+      "seconds": 135.9,
+      "thumb_offset": 3500,
+      "caption": "Your iPhone felt old. Part of that slowness was a software choice Apple didn't tell you about.\n\nIn 2016 an update held back the chip on iPhones with worn batteries, to stop them shutting down. Apple admitted it in December 2017, after a Geekbench chart showed it. France also made Apple post a statement on its website for a month.\n\nShould a company be allowed to slow your phone to protect it, without asking you first?\n\nReal stock clips and drawn graphics. Sources: Geekbench blog (2017), Apple's letter (2017), TechCrunch, NPR.\n\n#iphone #batterygate #apple",
+      "format": "v5",
+      "test": "full story",
+      "note": "Built 1 Jan while Lagos 1 Jan was already at 6 posts. Post on Lagos 2 Jan, after the v5-vizio entry above is handled (that one has its own condition). Passed the quality gate in the run that built it."
     }
-  ]
+  ],
+  "in_progress": []
 }

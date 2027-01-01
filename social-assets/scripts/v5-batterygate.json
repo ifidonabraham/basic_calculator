@@ -1,0 +1,115 @@
+[
+ {
+  "say": "Your old iPhone didn't just get slow. Apple slowed it down. And didn't tell you.",
+  "chunk": 0,
+  "gap": 0.5
+ },
+ {
+  "say": "It's twenty seventeen. Your iPhone six S is two years old. Apps open late. The keyboard lags.",
+  "chunk": 1,
+  "gap": 0.3,
+  "show": "It's 2017. _ Your iPhone 6s _ is two years old. Apps open late. The keyboard lags.",
+  "align": "it's twenty seventeen  your iphone six s  is two years old  apps open late  the keyboard lags "
+ },
+ {
+  "say": "So you think, that's it. It's old. Time for a new one.",
+  "chunk": 1,
+  "gap": 0.45
+ },
+ {
+  "say": "But on Reddit, people found something strange. Put a new battery in the slow phone, and it was fast again.",
+  "chunk": 2,
+  "gap": 0.4
+ },
+ {
+  "say": "Why would a battery change the speed of a phone?",
+  "chunk": 2,
+  "gap": 0.5
+ },
+ {
+  "say": "In December twenty seventeen, John Poole went looking. His app, Geekbench, measures how fast phones are, and people send in their scores.",
+  "chunk": 3,
+  "gap": 0.35,
+  "show": "In December 2017, _ John Poole went looking. His app, Geekbench, measures how fast phones are, and people send in their scores."
+ },
+ {
+  "say": "Normally, the same phone gets about the same score. On a chart, that's one big hill.",
+  "chunk": 4,
+  "gap": 0.35
+ },
+ {
+  "say": "But after one update, iOS ten point two point one, the hill broke apart. Smaller hills appeared, lower down. Phones running slower.",
+  "chunk": 4,
+  "gap": 0.4,
+  "tts": "But after one update, eye oh ess ten point two point one, the hill broke apart. Smaller hills appeared, lower down. Phones running slower.",
+  "show": "But after one update, iOS _ _ 10.2.1, _ _ _ _ the hill broke apart. Smaller hills appeared, lower down. Phones running slower.",
+  "align": "but after one update  i o s ten point two point one  the hill broke apart  smaller hills appeared  lower down  phones running slower "
+ },
+ {
+  "say": "Poole wrote that the change was too sudden to be just old batteries.",
+  "chunk": 5,
+  "gap": 0.45
+ },
+ {
+  "say": "Days later, Apple admitted it. Yes. It was slowing down iPhones with older batteries.",
+  "chunk": 5,
+  "gap": 0.5
+ },
+ {
+  "say": "Here's their reason. A battery wears out with age. When the phone suddenly works hard, a worn battery can't keep up, and the phone can just switch off.",
+  "chunk": 6,
+  "gap": 0.35
+ },
+ {
+  "say": "So the update held the chip back at those moments, to stop the crashes. Apple said it cut surprise shutdowns by eighty percent on the six S.",
+  "chunk": 7,
+  "gap": 0.45
+ },
+ {
+  "say": "But nobody was told. No message. No switch. People thought their phone was dying, when a new battery would have fixed it.",
+  "chunk": 8,
+  "gap": 0.5
+ },
+ {
+  "say": "The anger was huge. Apple said sorry. We know that some of you feel Apple has let you down.",
+  "chunk": 9,
+  "gap": 0.4
+ },
+ {
+  "say": "It cut the price of a new battery from seventy nine dollars to twenty nine, and promised a new setting that shows your battery's health.",
+  "chunk": 10,
+  "gap": 0.45,
+  "show": "It cut the price of a new battery from $79 _ _ to $29, _ and promised a new setting that shows your battery's health.",
+  "align": "it cut the price of a new battery from seventy nine dollars to twenty nine  and promised a new setting that shows your battery's health "
+ },
+ {
+  "say": "Then the bills came. In twenty twenty, France fined Apple twenty five million euros, for not telling people.",
+  "chunk": 11,
+  "gap": 0.35,
+  "show": "Then the bills came. In 2020, _ France fined Apple €25 _ million, _ for not telling people.",
+  "align": "then the bills came  in twenty twenty  france fined apple twenty five million euros  for not telling people "
+ },
+ {
+  "say": "In America, it agreed to pay up to five hundred million dollars to settle with owners. Then a hundred and thirteen million more, to US states.",
+  "chunk": 12,
+  "gap": 0.4,
+  "show": "In America, it agreed to pay up to $500 _ million _ to settle with owners. Then $113 _ _ _ million more, to US _ states.",
+  "align": "in america  it agreed to pay up to five hundred million dollars to settle with owners  then a hundred and thirteen million more  to u s states ",
+  "tts": "In America, it agreed to pay up to five hundred million dollars to settle with owners. Then a hundred and thirteen million more, to U S states."
+ },
+ {
+  "say": "In America, Apple admitted no wrongdoing. It says it has never done anything to shorten the life of its products on purpose.",
+  "chunk": 13,
+  "gap": 0.45
+ },
+ {
+  "say": "Today, that battery health setting is still on your iPhone. Go and look.",
+  "chunk": 14,
+  "gap": 0.4
+ },
+ {
+  "say": "But ask yourself. Should anyone be allowed to slow down your phone, without asking you first?",
+  "chunk": 15,
+  "gap": 1.2
+ }
+]
