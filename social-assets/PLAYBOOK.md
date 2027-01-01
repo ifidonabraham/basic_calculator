@@ -46,6 +46,8 @@ His verdict on the 28 s Facebook video: people came for a good explanation and g
 - Change the energy: fast, then quiet, then a hit. Leave a short silence after the biggest line.
 - No padding: no repeats, no recap, no "stay till the end". Every line adds a fact, a cause or a feeling.
 
+**Model film since 2027-01-01: `videos/v4-great-seal.mp4`** (109 s, 46 shots, `tools/v4/great-seal.js`): one colour for sound, one for the radio beam, kept throughout, and every step of the mechanism shown as it is said. Long films: free each scene after use as it does, and render with `FILMQ="n=6&q=.75&a=2&lite=1"`; keep the mp4 under 90 MB.
+
 **Script gate, before any voice or picture.** Read it as a stranger who knows nothing. All must be yes: Can I retell it to a friend? Do I know who, when, how, why, how big, and how we know? Is there any sentence where I would say "wait, what?" or "says who?" Does each line follow from the one before? Would I miss something if I left at the halfway point? If not, rewrite. Model script: `scripts/v4-mood-full.json`.
 
 **Why (checked 2027-01-01)**

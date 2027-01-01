@@ -1098,6 +1098,21 @@
    "world": "cold blue feed light / New Year gold",
    "voice": "pocket-michael",
    "test": "true conspiracy + closing question"
+  },
+  {
+   "idx": null,
+   "slug": "v4-great-seal",
+   "title": "The gift that was listening",
+   "hook": "A group of children gave an ambassador a gift. It was listening.",
+   "topic": "The Great Seal bug, Moscow 1945-1952 (CIA, Cryptomuseum, UCL, NSA)",
+   "seconds": 109.4,
+   "media_id": "18124575490784228",
+   "posted_at": "2027-01-01T08:27:34Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "1940s wood-panelled Moscow residence, blue snow outside",
+   "voice": "chatterbox-fenrir",
+   "test": "full story"
   }
  ],
  "failures": [
@@ -1139,11 +1154,6 @@
  ],
  "ready": [],
  "in_progress": [
-  {
-   "slug": "v4-great-seal",
-   "idea": "Great Seal bug",
-   "started_at": "2027-01-01T04:57:53Z"
-  },
   {
    "slug": "v4-dieselgate",
    "idea": "Volkswagen test-sensing car",
