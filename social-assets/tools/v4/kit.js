@@ -8,7 +8,7 @@ export {T,RoundedBoxGeometry};
 export const V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lerp=(a,b,k)=>a+(b-a)*k,pr=(t,a,b)=>cl((t-a)/(b-a)),
  eo=k=>1-Math.pow(1-k,3),ei=k=>k*k*k,eio=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,ss=k=>k*k*(3-2*k),rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 export const wt=(l,i,e=0)=>WORDS.filter(w=>w[3]==l)[i][1+e];
-const W=1080,H=1920,Q=+(new URLSearchParams(location.search).get('q')||.75),w3=Math.round(W*Q),h3=Math.round(H*Q); // 3D is drawn at Q size, titles stay full size
+const qp=new URLSearchParams(location.search),ANI=+(qp.get('a')||8),LITE=qp.get('lite');const W=1080,H=1920,Q=+(new URLSearchParams(location.search).get('q')||.75),w3=Math.round(W*Q),h3=Math.round(H*Q); // 3D is drawn at Q size, titles stay full size
 
 export const R=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});
 R.setPixelRatio(1);R.setSize(W,H);R.toneMapping=T.NoToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;document.body.appendChild(R.domElement);
@@ -19,16 +19,16 @@ export async function env(name,data){const t=await new EXRLoader().loadAsync(dat
 export function world(name,o={}){const s=new T.Scene();s.environment=envs[name];s.environmentIntensity=o.env??.5;if(o.color)s.background=new T.Color(o.color);else{s.background=envs[name];s.backgroundBlurriness=o.blur??.35;s.backgroundIntensity=o.bg??.4}
  if(o.rot!=null){s.backgroundRotation.y=o.rot;s.environmentRotation.y=o.rot}return s}
 // ---------- materials ----------
-export const mat=(color,o={})=>new T.MeshPhysicalMaterial({color,roughness:.5,...o});
+export const mat=(color,o={})=>{if(LITE){const{clearcoat,clearcoatRoughness,sheen,sheenColor,sheenRoughness,...r}=o;return new T.MeshStandardMaterial({color,roughness:.5,...r})}return new T.MeshPhysicalMaterial({color,roughness:.5,...o})};
 export const glow=(color,i=1,o={})=>new T.MeshBasicMaterial({color:new T.Color(color).multiplyScalar(i),...o});
 export const mesh=(g,m,p,sh=true)=>{const o=new T.Mesh(g,m);if(p)o.position.set(...p);o.castShadow=o.receiveShadow=sh;return o};
-export function canvasTex(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;const x=new T.CanvasTexture(c);x.colorSpace=T.SRGBColorSpace;x.anisotropy=8;x.draw=g=>{g(c.getContext('2d'),w,h);x.needsUpdate=true};if(f)x.draw(f);return x}
+export function canvasTex(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;const x=new T.CanvasTexture(c);x.colorSpace=T.SRGBColorSpace;x.anisotropy=ANI;x.draw=g=>{g(c.getContext('2d'),w,h);x.needsUpdate=true};if(f)x.draw(f);return x}
 const soft=canvasTex(128,128,c=>{const g=c.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'#fff');g.addColorStop(.25,'rgba(255,255,255,.45)');g.addColorStop(.6,'rgba(255,255,255,.08)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,0,128,128)});
 export const flare=(color,s,o=1)=>{const m=new T.Sprite(new T.SpriteMaterial({map:soft,color,transparent:true,opacity:o,blending:T.AdditiveBlending,depthWrite:false}));m.scale.setScalar(s);return m};
 // ---------- people ----------
 const b64=(s,A=Float32Array)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new A(u.buffer)};
 const tl=new T.TextureLoader(),texs={};
-const load=async(u,srgb=true)=>{const k=u.length+u.slice(-60)+srgb;if(texs[k])return texs[k];const t=await tl.loadAsync(u);if(srgb)t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return texs[k]=t};
+const load=async(u,srgb=true)=>{const k=u.length+u.slice(-60)+srgb;if(texs[k])return texs[k];const t=await tl.loadAsync(u);if(srgb)t.colorSpace=T.SRGBColorSpace;t.anisotropy=ANI;return texs[k]=t};
 function bend(m,U){const prev=m.onBeforeCompile;m.onBeforeCompile=(s,r)=>{prev?.call(m,s,r);Object.assign(s.uniforms,U);
  s.vertexShader='uniform mat3 uHead;uniform vec3 uPiv;uniform vec2 uBend;\n'+s.vertexShader.replace('#include <defaultnormal_vertex>','{float w=smoothstep(uBend.x,uBend.y,position.y);objectNormal=normalize(mix(objectNormal,uHead*objectNormal,w));}\n#include <defaultnormal_vertex>')
  .replace('#include <project_vertex>','{float w=smoothstep(uBend.x,uBend.y,position.y);transformed=mix(transformed,uHead*(transformed-uPiv)+uPiv,w);}\n#include <project_vertex>')}}

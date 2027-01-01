@@ -30,7 +30,7 @@ def stills(slug, ts, out):
     from playwright.sync_api import sync_playwright; from PIL import Image, ImageDraw
     page = build(slug); ims = []
     with sync_playwright() as p:
-        g = tab(p, page, "n=4&q=.5")
+        g = tab(p, page, os.environ.get("FILMQ", "n=4&q=.5"))
         for t in ts:
             g.evaluate(f"render({t})"); g.screenshot(path="/tmp/_s.png"); im = Image.open("/tmp/_s.png").convert("RGB").resize((400, 711)); a = np.asarray(im.convert("L")); ImageDraw.Draw(im).text((8, 8), f"{t:.2f}", fill="yellow"); ims.append(im)
             if (a < 16).mean() > .6: print(f"DARK {t}s: {(a < 16).mean():.0%} near-black" + ("  <- opening, fix this" if t < 3 else ""))
@@ -40,7 +40,7 @@ def stills(slug, ts, out):
 def shoot(page, frames, d):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        g = tab(p, page, "n=7&q=.75")
+        g = tab(p, page, os.environ.get("FILMQ", "n=7&q=.75"))   # long films: FILMQ="n=6&q=.75&a=2&lite=1" is about a third faster
         for i in frames:
             if not os.path.exists(f"{d}/{i:05d}.jpg"): g.evaluate(f"render({i / FPS})"); g.screenshot(path=f"{d}/_{i}.jpg", type="jpeg", quality=95); os.rename(f"{d}/_{i}.jpg", f"{d}/{i:05d}.jpg")
 
@@ -83,8 +83,9 @@ def mix(slug, voice, frames, out, total, ev, cuts):
         t, k, v = e[:3]; p = e[3] if len(e) > 3 else 0; s = flac(k) * v; i = max(0, int(t * SR)); s = s[:max(0, n - i)]; fx[i:i + len(s), 0] += s[:, 0] * (1 - max(0, p)); fx[i:i + len(s), 1] += s[:, 1] * (1 + min(0, p))
     r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", voice, "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"], capture_output=True, check=True).stdout; v = np.frombuffer(r, "<f4"); v = np.pad(v, (0, max(0, n - len(v))))[:n]; v = v / np.abs(v).max() * .9
     env = np.clip(lp(np.abs(v), 4) / .07, 0, 1); mus = mus * (1 - .5 * env)[:, None] * .5; fx = np.tanh(fx * (1 - .45 * env)[:, None] * .62); x = np.tanh(v[:, None] * 1.0 + mus + fx) * .95
+    rate = min(9, 82 * 8 / total - .3)                              # keeps long films under GitHub's 100 MB a file
     raw = out + ".pcm"; x.astype("<f4").tofile(raw)
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{frames}/%05d.jpg", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", raw, "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p",
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{frames}/%05d.jpg", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", raw, "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", f"{rate:.2f}M", "-bufsize", f"{2 * rate:.2f}M", "-pix_fmt", "yuv420p",
         "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "256k", "-t", f"{total:.3f}", "-movflags", "+faststart", out]); os.remove(raw)
     db = lambda a: round(20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9), 1); print("ok", out, round(total, 2), "s | dB voice", db(v), "music", db(mus), "fx", db(fx), "| MB", round(os.path.getsize(out) / 1e6, 1))
 

@@ -1,0 +1,1187 @@
+{
+ "amb": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 54,
+  "skin": "middleage_caucasian_male",
+  "hair": "short04",
+  "outfit": "toigo_male_double-breasted_suit",
+  "hairColor": "#3a2e28",
+  "eyes": "brown",
+  "arms": {
+   "R": {
+    "to": [
+     -2.95,
+     2.7,
+     6.2
+    ],
+    "elbow": [
+     -1,
+     -1,
+     -0.5
+    ],
+    "fwd": [
+     0.25,
+     0.1,
+     1
+    ],
+    "back": [
+     -1,
+     0.05,
+     -0.2
+    ],
+    "curl": [
+     30,
+     40,
+     20
+    ],
+    "thumb": [
+     10,
+     5,
+     0
+    ]
+   },
+   "L": {
+    "to": [
+     2.95,
+     2.7,
+     6.2
+    ],
+    "elbow": [
+     1,
+     -1,
+     -0.5
+    ],
+    "fwd": [
+     -0.25,
+     0.1,
+     1
+    ],
+    "back": [
+     1,
+     0.05,
+     -0.2
+    ],
+    "curl": [
+     30,
+     40,
+     20
+    ],
+    "thumb": [
+     10,
+     5,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-rectangular": 0.7,
+   "nose/nose-hump-incr": 0.7,
+   "nose/nose-scale-vert-incr": 0.5,
+   "chin/chin-width-incr": 0.6,
+   "cheek/l-cheek-bones-incr": 0.5,
+   "cheek/r-cheek-bones-incr": 0.5
+  },
+  "hairDye": 1,
+  "shoes": "shoes02"
+ },
+ "boy": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 12,
+  "skin": "young_caucasian_male",
+  "hair": "short02",
+  "outfit": "male_casualsuit02",
+  "hairColor": "#8a6a42",
+  "eyes": "blue",
+  "arms": {
+   "R": {
+    "to": [
+     -1.0,
+     -0.5,
+     4.4
+    ],
+    "elbow": [
+     -1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     0.3,
+     0.2,
+     1
+    ],
+    "back": [
+     -0.5,
+     -1,
+     0.1
+    ],
+    "curl": [
+     20,
+     35,
+     20
+    ],
+    "thumb": [
+     20,
+     10,
+     0
+    ]
+   },
+   "L": {
+    "to": [
+     1.0,
+     -0.5,
+     4.4
+    ],
+    "elbow": [
+     1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     -0.3,
+     0.2,
+     1
+    ],
+    "back": [
+     0.5,
+     -1,
+     0.1
+    ],
+    "curl": [
+     20,
+     35,
+     20
+    ],
+    "thumb": [
+     20,
+     10,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#8fa3b8",
+  "hairDye": 1,
+  "shoes": "shoes01"
+ },
+ "girl": {
+  "sex": "female",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 12,
+  "skin": "young_caucasian_female",
+  "hair": "long01",
+  "outfit": "male_casualsuit02",
+  "hairColor": "#7a5636",
+  "eyes": "green",
+  "arms": {
+   "R": {
+    "to": [
+     -1.0,
+     -0.5,
+     4.4
+    ],
+    "elbow": [
+     -1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     0.3,
+     0.2,
+     1
+    ],
+    "back": [
+     -0.5,
+     -1,
+     0.1
+    ],
+    "curl": [
+     20,
+     35,
+     20
+    ],
+    "thumb": [
+     20,
+     10,
+     0
+    ]
+   },
+   "L": {
+    "to": [
+     1.0,
+     -0.5,
+     4.4
+    ],
+    "elbow": [
+     1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     -0.3,
+     0.2,
+     1
+    ],
+    "back": [
+     0.5,
+     -1,
+     0.1
+    ],
+    "curl": [
+     20,
+     35,
+     20
+    ],
+    "thumb": [
+     20,
+     10,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005",
+  "outfitSolid": 1,
+  "outfitColor": "#e6dcc6",
+  "hairDye": 1,
+  "shoes": "shoes01"
+ },
+ "inv": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 38,
+  "skin": "young_caucasian_male2",
+  "hair": "culturalibre_hair_02",
+  "outfit": "toigo_suit_with_jacket_and_bowtie",
+  "hairColor": "#2c221c",
+  "eyes": "grey",
+  "arms": {
+   "R": {
+    "to": [
+     -2.6,
+     4.2,
+     5.2
+    ],
+    "elbow": [
+     -1,
+     -0.8,
+     -0.3
+    ],
+    "fwd": [
+     0.5,
+     0.35,
+     1
+    ],
+    "back": [
+     -0.3,
+     1,
+     -0.2
+    ],
+    "curl": [
+     14,
+     18,
+     10
+    ],
+    "thumb": [
+     5,
+     0,
+     0
+    ]
+   },
+   "L": {
+    "to": [
+     3.4,
+     1.2,
+     4.6
+    ],
+    "elbow": [
+     1,
+     -0.8,
+     -0.3
+    ],
+    "fwd": [
+     -0.2,
+     -0.1,
+     1
+    ],
+    "back": [
+     0.1,
+     1,
+     0
+    ],
+    "curl": [
+     8,
+     12,
+     8
+    ],
+    "thumb": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-triangular": 0.5,
+   "nose/nose-hump-incr": 0.9,
+   "chin/chin-height-incr": 0.5,
+   "cheek/l-cheek-inner-decr": 0.7,
+   "cheek/r-cheek-inner-decr": 0.7
+  },
+  "hairDye": 1,
+  "shoes": "shoes02"
+ },
+ "op": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 29,
+  "skin": "young_caucasian_male",
+  "hair": "short01",
+  "outfit": "male_casualsuit01",
+  "hairColor": "#5a3d24",
+  "eyes": "bluegreen",
+  "arms": {
+   "R": {
+    "to": [
+     -2.05,
+     7.0,
+     1.5
+    ],
+    "elbow": [
+     -1,
+     -0.8,
+     0.5
+    ],
+    "fwd": [
+     0.3,
+     1,
+     0
+    ],
+    "back": [
+     -1,
+     0.2,
+     0.2
+    ],
+    "curl": [
+     10,
+     16,
+     10
+    ],
+    "thumb": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-round": 0.7,
+   "nose/nose-point-up": 0.8,
+   "nose/nose-scale-vert-decr": 0.5,
+   "chin/chin-width-decr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#5d6844",
+  "hairDye": 1
+ },
+ "amb2": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 48,
+  "skin": "middleage_caucasian_male",
+  "hair": "short01",
+  "outfit": "male_elegantsuit01",
+  "hairColor": "#8d8a86",
+  "eyes": "blue",
+  "arms": {
+   "R": {
+    "to": [
+     -1.9,
+     2.2,
+     5.4
+    ],
+    "elbow": [
+     -1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     0.5,
+     0.5,
+     1
+    ],
+    "back": [
+     -1,
+     -0.1,
+     0.6
+    ],
+    "curl": [
+     35,
+     45,
+     25
+    ],
+    "thumb": [
+     20,
+     10,
+     10
+    ]
+   },
+   "L": {
+    "to": [
+     1.9,
+     2.2,
+     5.4
+    ],
+    "elbow": [
+     1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     -0.5,
+     0.5,
+     1
+    ],
+    "back": [
+     1,
+     -0.1,
+     0.6
+    ],
+    "curl": [
+     35,
+     45,
+     25
+    ],
+    "thumb": [
+     20,
+     10,
+     10
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-oval": 0.8,
+   "nose/nose-scale-horiz-incr": 0.6,
+   "nose/nose-point-down": 0.5,
+   "forehead/forehead-scale-vert-incr": 0.5,
+   "mouth/mouth-scale-horiz-incr": 0.5
+  },
+  "hairDye": 1
+ },
+ "tech": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 35,
+  "skin": "young_caucasian_male",
+  "hair": "short04",
+  "outfit": "male_casualsuit03",
+  "hairColor": "#1d1714",
+  "eyes": "darkbrown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.7,
+     2.6,
+     5.2
+    ],
+    "elbow": [
+     -1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     0.6,
+     0.2,
+     1
+    ],
+    "back": [
+     -1,
+     0,
+     0.5
+    ],
+    "curl": [
+     30,
+     40,
+     20
+    ],
+    "thumb": [
+     15,
+     10,
+     5
+    ]
+   },
+   "L": {
+    "to": [
+     1.7,
+     2.6,
+     5.2
+    ],
+    "elbow": [
+     1,
+     -1,
+     -0.3
+    ],
+    "fwd": [
+     -0.6,
+     0.2,
+     1
+    ],
+    "back": [
+     1,
+     0,
+     0.5
+    ],
+    "curl": [
+     30,
+     40,
+     20
+    ],
+    "thumb": [
+     15,
+     10,
+     5
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-square": 0.8,
+   "nose/nose-volume-incr": 0.6,
+   "chin/chin-cleft-incr": 0.9,
+   "chin/chin-prominent-incr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#7c5a3a",
+  "hairDye": 1,
+  "shoes": "shoes02"
+ },
+ "s1": {
+  "sex": "male",
+  "race": {
+   "caucasian": 0.5,
+   "african": 0.5
+  },
+  "age": 41,
+  "skin": "middleage_african_male",
+  "hair": "short04",
+  "outfit": "male_elegantsuit01",
+  "hairColor": "#17130f",
+  "eyes": "darkbrown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.2,
+     1.0,
+     5.0
+    ],
+    "elbow": [
+     -1,
+     -0.8,
+     -0.5
+    ],
+    "fwd": [
+     0.3,
+     -0.3,
+     1
+    ],
+    "back": [
+     -1,
+     0.2,
+     0.3
+    ],
+    "curl": [
+     55,
+     65,
+     35
+    ],
+    "thumb": [
+     30,
+     20,
+     20
+    ]
+   },
+   "L": {
+    "to": [
+     0.8,
+     3.0,
+     6.2
+    ],
+    "elbow": [
+     1,
+     -0.8,
+     -0.3
+    ],
+    "fwd": [
+     -0.4,
+     0.1,
+     1
+    ],
+    "back": [
+     1,
+     0.2,
+     0.4
+    ],
+    "curl": [
+     55,
+     65,
+     35
+    ],
+    "thumb": [
+     30,
+     20,
+     20
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  },
+  "hairDye": 1,
+  "outfitDye": 1,
+  "outfitColor": "#8a6a4c",
+  "shoes": "shoes02"
+ },
+ "off": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 44,
+  "skin": "middleage_caucasian_male",
+  "hair": "short02",
+  "outfit": "toigo_male_double-breasted_suit",
+  "hairColor": "#9a6b3a",
+  "eyes": "green",
+  "arms": {
+   "R": {
+    "to": [
+     -2.9,
+     2.0,
+     4.8
+    ],
+    "elbow": [
+     -1,
+     -1,
+     0
+    ],
+    "fwd": [
+     0.5,
+     0.5,
+     1
+    ],
+    "back": [
+     -0.6,
+     0.2,
+     -0.5
+    ],
+    "curl": [
+     18,
+     25,
+     12
+    ],
+    "thumb": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-fat-incr": 0.7,
+   "nose/nose-scale-horiz-incr": 0.9,
+   "neck/neck-double-incr": 0.5,
+   "mouth/mouth-scale-horiz-decr": 0.3
+  },
+  "outfitColor": "#59616f",
+  "hairDye": 1,
+  "outfitDye": 1,
+  "shoes": "shoes02"
+ },
+ "now": {
+  "sex": "female",
+  "race": {
+   "african": 1
+  },
+  "age": 30,
+  "skin": "young_african_female",
+  "hair": "long01",
+  "outfit": "female_casualsuit02",
+  "hairColor": "#1f1714",
+  "eyes": "brown",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005",
+  "outfitSolid": 1,
+  "outfitColor": "#7d9a8c",
+  "hairDye": 1,
+  "arms": {
+   "R": {
+    "to": [
+     -2.3,
+     0.6,
+     1.8
+    ],
+    "elbow": [
+     -1,
+     -0.3,
+     -0.3
+    ],
+    "fwd": [
+     0.6,
+     -0.8,
+     0.2
+    ],
+    "back": [
+     0,
+     0.2,
+     1
+    ],
+    "curl": [
+     14,
+     18,
+     12
+    ]
+   },
+   "L": {
+    "to": [
+     2.3,
+     0.6,
+     1.8
+    ],
+    "elbow": [
+     1,
+     -0.3,
+     -0.3
+    ],
+    "fwd": [
+     -0.6,
+     -0.8,
+     0.2
+    ],
+    "back": [
+     0,
+     0.2,
+     1
+    ],
+    "curl": [
+     14,
+     18,
+     12
+    ]
+   }
+  }
+ },
+ "s2": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 41,
+  "skin": "middleage_caucasian_male",
+  "hair": "short02",
+  "outfit": "toigo_male_double-breasted_suit",
+  "hairColor": "#4a3a2c",
+  "eyes": "brown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.2,
+     1.0,
+     5.0
+    ],
+    "elbow": [
+     -1,
+     -0.8,
+     -0.5
+    ],
+    "fwd": [
+     0.3,
+     -0.3,
+     1
+    ],
+    "back": [
+     -1,
+     0.2,
+     0.3
+    ],
+    "curl": [
+     55,
+     65,
+     35
+    ],
+    "thumb": [
+     30,
+     20,
+     20
+    ]
+   },
+   "L": {
+    "to": [
+     0.8,
+     3.0,
+     6.2
+    ],
+    "elbow": [
+     1,
+     -0.8,
+     -0.3
+    ],
+    "fwd": [
+     -0.4,
+     0.1,
+     1
+    ],
+    "back": [
+     1,
+     0.2,
+     0.4
+    ],
+    "curl": [
+     55,
+     65,
+     35
+    ],
+    "thumb": [
+     30,
+     20,
+     20
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-diamond": 0.7,
+   "nose/nose-scale-vert-incr": 0.7,
+   "chin/chin-height-incr": 0.6
+  },
+  "hairDye": 1,
+  "outfitDye": 1,
+  "outfitColor": "#8c8c8c",
+  "shoes": "shoes02"
+ },
+ "armH": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 35,
+  "skin": "young_caucasian_male",
+  "hair": "none",
+  "outfit": "male_casualsuit03",
+  "hairColor": "#1d1714",
+  "eyes": "darkbrown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.9,
+     5.2,
+     5.6
+    ],
+    "elbow": [
+     0,
+     -1,
+     0
+    ],
+    "fwd": [
+     0,
+     0,
+     1
+    ],
+    "back": [
+     -1,
+     0,
+     0
+    ],
+    "curl": [
+     68,
+     82,
+     45
+    ],
+    "thumb": [
+     35,
+     25,
+     25
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-square": 0.8,
+   "nose/nose-volume-incr": 0.6,
+   "chin/chin-cleft-incr": 0.9,
+   "chin/chin-prominent-incr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#7c5a3a",
+  "only": "R"
+ },
+ "armP": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 35,
+  "skin": "young_caucasian_male",
+  "hair": "none",
+  "outfit": "male_casualsuit03",
+  "hairColor": "#1d1714",
+  "eyes": "darkbrown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.9,
+     5.2,
+     5.6
+    ],
+    "elbow": [
+     0,
+     -1,
+     0
+    ],
+    "fwd": [
+     0,
+     0.05,
+     1
+    ],
+    "back": [
+     0,
+     -1,
+     0
+    ],
+    "curl": [
+     16,
+     20,
+     14
+    ],
+    "thumb": [
+     -5,
+     0,
+     0
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-square": 0.8,
+   "nose/nose-volume-incr": 0.6,
+   "chin/chin-cleft-incr": 0.9,
+   "chin/chin-prominent-incr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#7c5a3a",
+  "only": "R"
+ },
+ "armN": {
+  "sex": "female",
+  "race": {
+   "african": 1
+  },
+  "age": 30,
+  "skin": "young_african_female",
+  "hair": "none",
+  "outfit": "female_casualsuit02",
+  "hairColor": "#1f1714",
+  "eyes": "brown",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005",
+  "outfitSolid": 1,
+  "outfitColor": "#7d9a8c",
+  "arms": {
+   "R": {
+    "to": [
+     -1.9,
+     5.2,
+     5.6
+    ],
+    "elbow": [
+     0,
+     -1,
+     0
+    ],
+    "fwd": [
+     0,
+     -0.35,
+     1
+    ],
+    "back": [
+     0,
+     1,
+     0.35
+    ],
+    "curl": [
+     34,
+     38,
+     20
+    ],
+    "thumb": [
+     28,
+     12,
+     8
+    ]
+   }
+  },
+  "only": "R"
+ },
+ "armA": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 54,
+  "skin": "middleage_caucasian_male",
+  "hair": "none",
+  "outfit": "toigo_male_double-breasted_suit",
+  "hairColor": "#3a2e28",
+  "eyes": "brown",
+  "arms": {
+   "R": {
+    "to": [
+     -1.9,
+     5.2,
+     5.6
+    ],
+    "elbow": [
+     0,
+     -1,
+     0
+    ],
+    "fwd": [
+     0,
+     -0.2,
+     1
+    ],
+    "back": [
+     -0.3,
+     1,
+     0.2
+    ],
+    "curl": [
+     40,
+     45,
+     25
+    ],
+    "thumb": [
+     25,
+     15,
+     10
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-rectangular": 0.7,
+   "nose/nose-hump-incr": 0.7,
+   "nose/nose-scale-vert-incr": 0.5,
+   "chin/chin-width-incr": 0.6,
+   "cheek/l-cheek-bones-incr": 0.5,
+   "cheek/r-cheek-bones-incr": 0.5
+  },
+  "only": "R"
+ },
+ "slp": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 35,
+  "skin": "young_caucasian_male",
+  "hair": "short04",
+  "outfit": "male_casualsuit02",
+  "hairColor": "#1d1714",
+  "eyes": "darkbrown",
+  "arms": {
+   "R": {
+    "to": [
+     -2.3,
+     1.0,
+     2.4
+    ],
+    "elbow": [
+     -1,
+     -0.3,
+     -0.2
+    ],
+    "fwd": [
+     0.8,
+     -0.4,
+     0.2
+    ],
+    "back": [
+     0,
+     0.2,
+     1
+    ],
+    "curl": [
+     14,
+     18,
+     12
+    ]
+   },
+   "L": {
+    "to": [
+     1.6,
+     1.6,
+     2.7
+    ],
+    "elbow": [
+     1,
+     -0.4,
+     -0.2
+    ],
+    "fwd": [
+     -1,
+     0.1,
+     0.1
+    ],
+    "back": [
+     0,
+     0,
+     1
+    ],
+    "curl": [
+     12,
+     15,
+     10
+    ]
+   }
+  },
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8,
+   "head/head-square": 0.8,
+   "nose/nose-volume-incr": 0.6,
+   "chin/chin-cleft-incr": 0.9,
+   "chin/chin-prominent-incr": 0.5
+  },
+  "outfitSolid": 1,
+  "outfitColor": "#d9d6cc",
+  "hairDye": 1
+ }
+}
