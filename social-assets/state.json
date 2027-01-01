@@ -1205,13 +1205,20 @@
    "format": "v5",
    "test": "full story",
    "note": "Built 1 Jan while Lagos 1 Jan was already at 6 posts. Post on Lagos 2 Jan, after the v5-vizio entry above is handled (that one has its own condition). Passed the quality gate in the run that built it."
-  }
- ],
- "in_progress": [
+  },
   {
    "slug": "v5-cuckoo",
-   "idea": "Cliff Stoll 75-cent error, Berkeley 1986",
-   "started_at": "2027-01-01T19:13:23Z"
+   "file": "videos/v5-cuckoo.mp4",
+   "title": "75 cents led to a KGB hacker",
+   "hook": "A computer bill was off by seventy five cents. It led to a spy selling secrets to the KGB.",
+   "topic": "Cliff Stoll and the 75-cent error, Berkeley 1986, Markus Hess and the KGB (AP/Deseret 1989, Harvard Crimson 1989, California magazine 2016, Wikipedia)",
+   "seconds": 151.2,
+   "thumb_offset": 5800,
+   "caption": "A lab's computer bill was 75 cents short. Chasing it led one man to a hacker selling secrets to the KGB.\n\nIn 1986 Cliff Stoll, an astronomer looking after computers at a lab in Berkeley, refused to let it go. He watched the intruder for months and set a trap of fake files to keep him on the line long enough to trace him. Later, the CIA gave him a certificate of appreciation.\n\nWould you have chased 75 cents, or let it go?\n\nReal stock clips and drawn maps and graphics. Sources: AP and Harvard Crimson (1989), California magazine (2016), Stoll's book The Cuckoo's Egg.\n\n#cybersecurity #hacking #cuckoosegg",
+   "format": "v5",
+   "test": "full story",
+   "note": "Built 1 Jan while Lagos 1 Jan was already at 6 posts. Post after the v5-vizio and v5-batterygate entries above (same Lagos-date limit of 5). Passed the quality gate in the run that built it (contact sheet checked, words checked with a recogniser)."
   }
- ]
+ ],
+ "in_progress": []
 }

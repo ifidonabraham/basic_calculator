@@ -132,12 +132,17 @@ def quote1000(f, t, d):
 def nine(f, t, d):
     im = f.clip(28900, 2, t, cx=.55, zoom=(1.2, 1.35), d=d) * .5; f.layer(); k = at(f, 5, "nine")
     cx, cy, r = 540, 560, 230; D(f).ellipse((cx - r, cy - r, cx + r, cy + r), fill=(8, 12, 18, 220), outline=(255, 255, 255, 90), width=6)
-    s = cl(k / 2.2) * 9 if k > 0 else 0
+    m0 = at(f, 5, "missing"); s = cl(m0 / (w(5, "nine") - w(5, "missing") + .5)) * 9 if m0 > 0 else 0
     if s > 0: D(f).arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * s / 9, fill=AMBER + (255,), width=22)
     f.text(f"{int(s)} s", cx, cy, 160, WHITE, 900, shade=False)
     if at(f, 5, "some") > 0: tag(f, "UNKNOWN USER", 540, 940, at(f, 5, "some"), RED, 58)
     if at(f, 5, "dug") > -.1: f.text("HE DUG IN", 540, 250, 64, WHITE, 900, a=cl((at(f, 5, "dug") + .1) / .12))
     return f.over(im, .3)
+def someone(f, t, d):
+    im = f.clip(41266, 12, t, cx=.5, zoom=(1.1, 1.25), d=d) * .85; f.layer(); k = at(f, 5, "some")
+    if k > -.05: tag(f, "UNKNOWN USER", 540, 300, k + .05, RED, 66)
+    if at(f, 5, "right") > 0: f.text("no right to be there", 540, 440, 52, WHITE, 800, a=cl(at(f, 5, "right") / .12))
+    return f.over(im, .4)
 def prank(f, t, d):
     im = f.clip(100871, 3.2, t, cx=.5, zoom=(1.15, 1.3), d=d); f.layer(); k = at(f, 6, "kid")
     if k > 0: tag(f, "JUST A KID?", 540, 310, k, WHITE, 70)
@@ -196,7 +201,8 @@ def tally(f, t, d):
     return f.over(im, .3)
 def words(f, t, d):
     im = blur(f.clip(41266, 8, t, cx=.5, zoom=(1.2, 1.3), d=d), 5, .5); f.layer(); k = at(f, 10, "search")
-    crt(f, [("search: ", cl((k + .1) / .2), None)], a=cl((k + .1) / .12), y0=260, y1=520, title="THE INTRUDER SEARCHED FOR")
+    crt(f, [("search: ", cl((k + .1) / .2), None)], a=1., y0=260, y1=520, title="THE INTRUDER SEARCHED FOR")
+    if k < 0: tag(f, "MORE THAN 40 BROKEN INTO", 540, 700, 1., RED, 50)
     for i, (s, key, c) in enumerate((("NUCLEAR", "Nuclear", RED), ("SDI", "S", AMBER), ("NORAD", "NORAD", WHITE))):
         q = f.now - wt(10, ex(10, key))
         if q > -.02: big(f, s, 540, 680 + i * 190, 150, q, c)
@@ -283,6 +289,15 @@ def letter(f, t, d):
     if k > 0: tag(f, "A LETTER", 540, 420, k, AMBER, 66)
     if at(f, 17, "asking") > 0: tag(f, "asking for more SDInet files", 540, 560, at(f, 17, "asking"), WHITE, 44)
     return f.over(im, .4)
+def asking(f, t, d):
+    im = f.clip(13779, .3, t, cx=.5, zoom=(1.05, 1.15), d=d, speed=.7) * .7; f.layer(); k = at(f, 17, "asking")
+    if k > -.05: tag(f, "asking for more", 540, 300, k + .05, WHITE, 52); big(f, "SDInet FILES", 540, 440, 110, k - .3, AMBER)
+    return f.over(im, .3)
+def sentence(f, t, d):
+    im = f.clip(47234, 9, t, cx=.5, zoom=(1.25, 1.4), d=d) * .45; f.layer(); j = at(f, 19, "20")
+    big(f, "20 MONTHS", 540, 330, 130, j + .05, WHITE); f.text("suspended", 540, 450, 64, AMBER, 800, a=cl(at(f, 19, "susp") / .12))
+    if at(f, 19, "prison") > 0: big(f, "NO PRISON", 540, 640, 120, at(f, 19, "prison"), RED)
+    return f.over(im, .4)
 def others(f, t, d):
     im = f.clip(100869, 4, t, cx=.5, zoom=(1.35, 1.2), d=d) * .9; f.layer(); k = at(f, 17, "only")
     if k > -.1: big(f, "NOT THE ONLY", 540, 360, 110, k + .1, WHITE); big(f, "ONE READING", 540, 490, 110, k - .1, RED)
@@ -327,13 +342,13 @@ def would(f, t, d):
 
 
 F.shots = [(0, hook), (T(0, "It"), kgb, "glitch"), (T(1), year, "dip"), (T(1, "Cliff"), stoll, "flash"), (T(1, "now"), tapes, "flash"),
-    (T(2), bill, "glitch"), (T(3), match, "flash"), (T(4), quote1000, "dip"), (T(5), nine, "glitch"), (T(6), prank, "flash"),
+    (T(2), bill, "glitch"), (T(3), match, "flash"), (T(4), quote1000, "dip"), (T(5), nine, "glitch"), (T(5, "used"), someone, "flash"), (T(6), prank, "flash"),
     (T(7), typed, "glitch"), (T(7, "So"), printers, "flash"), (T(7, "hook") - .3, lines_in, "flash"), (T(8), floor, "dip"),
     (T(9), caught, "glitch"), (T(9, "The", 1), root, "flash"), (T(10), usmap, "glitch"), (T(10, "About"), tally, "flash"), (T(10, "He", 1), words, "glitch"),
     (T(11), nokid, "dip"), (T(12), fbi, "glitch"), (T(12, "No"), nomoney, "flash"), (T(13), months, "dip"), (T(13, "A"), beeper, "flash"),
     (T(14), trail, "glitch"), (T(14, "But"), lost, "flash"), (T(15), bait, "glitch"), (T(15, "Fake") + .9, sdinet, "flash"),
-    (T(16), hours, "glitch"), (T(16, "Long"), hanover, "flash"), (T(17), letter, "dip"), (T(17, "The", 0) if False else T(17, "hacker"), others, "glitch"),
-    (T(18), arrest, "glitch"), (T(18, "They"), paid, "flash"), (T(19), guilty, "dip"), (T(20), book, "flash"), (T(20, "It's"), first, "flash"),
+    (T(16), hours, "glitch"), (T(16, "Long"), hanover, "flash"), (T(17), letter, "dip"), (T(17, "asking"), asking, "flash"), (T(17, "The", 0) if False else T(17, "hacker"), others, "glitch"),
+    (T(18), arrest, "glitch"), (T(18, "They"), paid, "flash"), (T(19), guilty, "dip"), (wt(19, ex(19, "He")) - .06, sentence, "flash"), (T(20), book, "flash"), (T(20, "It's"), first, "flash"),
     (T(21), ending, "dip"), (T(22), would, "flash")]
 S = lambda l, s, n, v=.6, dt=0., k=0: (max(0, w(l, s, k) + dt), n, v)
 CUT = {"glitch": ("digital/digital-glitch-clear", .5), "flash": ("whooshes/whoosh-fast-medium", .5), "dip": ("whooshes/whoosh-slow-soft", .45)}

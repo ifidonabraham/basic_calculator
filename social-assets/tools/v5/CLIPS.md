@@ -7,3 +7,7 @@ Seen and good. 4K: marked *.
 - City: 22938 drive through Times Square · 41161 city street at night, dome · 26154 flats
 - Laptop: 4858 couple watching a laptop on a sofa
 Titles to try (not looked at): 24036 24038 hackers in a data centre · 23498 thief on camera · 12830 thief in a house · 47321 hacker typing · 41656 programmer · 23430 red carpet · 6754 41160 city at night · 42039 car at night · 28900 clock at midnight · 46131 abandoned house
+Added 2027-01-01 (v5-cuckoo). Mixkit topic pages answer with a browser user agent (`curl -A "Mozilla/5.0 (X11; Linux x86_64)"`); without one they give 429. New items (numbers above ~100000) are not on assets.mixkit.co/videos/N: open the item page once and take its `contentUrl`.
+- Retro: 100869* rainy phone booth at night · 100871 small CRT TV tuning · 100880 dialing an old desk phone · 100893 rotary dial (vertical) · 100886 typewriter close-up · 41268 old keyboard · 48532 cassette · 47234 neon tape reels · 10396 typewriter paper
+- Coins: 47017 coins falling on a calculator (use from 2 s) · 18263 coins in a hand · 31100 spinning coin (uneven light) · 18307 coin toss, dark, vertical
+- Other: 2649 2648 radio telescope dish · 2453 satellite dish · 28900 clock 11:59 to 12:00 · 25260 printer carriage · 31137 postman hands over envelope · 13779 envelope on blue (vertical; a "+1" icon appears after ~5 s) · 6754 night street bokeh
