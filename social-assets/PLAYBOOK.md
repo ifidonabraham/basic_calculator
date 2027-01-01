@@ -8,12 +8,13 @@ v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its ob
 
 ## The formula (from studying Zack D. Films, neuronvisuals and other top faceless channels, Dec 2026)
 1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
+   **Abraham, 2027-01-01: prefer true stories that sound like a conspiracy** and leave people with a question to argue about (secret tests, hidden listening, who decides what you see). It must be documented, and the video must say how big or small the effect really was. Never invent or hint at something the sources do not show.
 2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
    **Shot 1 action (keep; tested 29-30 Dec, does not lower skips by itself):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
 3. **On test from 2026-12-31: 22-27 s, 50-62 words, 7-8 lines**, one question, stop when it is answered. Log `"test": "short"` in state.json. (Before the test: 25-40 s, 70-100 words, 10-12 lines; go back to that if the review says so.) New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
 4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
 5. **A "But..." turn** about halfway, then rising stakes with real numbers, a date or a place. Nigeria or Africa when it is truly part of the story.
-6. **End on a punchline fact.** No "follow for more", no question card. Last picture should connect to the first so it loops.
+6. **End on a punchline fact, or one unsettling spoken question** (v4-mood-test: "How do you feel right now? Are you sure that's you?"). No "follow for more", no question card. Last picture should connect to the first so it loops.
 7. **Captions**: 2-5 words at a time, big, y about 1395. Keep key visuals between y=200 and y=1300.
 8. **Sound**: every impact, cut and movement has a sound (`window.SFX`). `window.MUSIC='dark'` for tense stories, unset for playful ones.
 9. **Truth**: open the source pages and check every number, name and date. Never invent. If a fact is only "suspected", say so.

@@ -18,6 +18,7 @@ Order set 2026-12-31: seven of the first nine say "FACTS.md: ready", so a fact c
 - [ ] The first computer programmer never saw a computer. (Ada Lovelace)
 
 ## Posted
+- [x] v4-mood-test 2027-01-01 (media 17953726497074853) Facebook once tried to change people's moods. In secret. (PNAS 2014)
 - [x] v3-contactless-card 2026-12-30 (media 18100702169162114) Your bank card has no battery. The shop's machine powers it through the air. (contactless induction) Open: a card slaps down on a reader in a market stall and its chip lights up. World: warm, but a different place from tap-to-pay. FACTS.md: ready.
 - [x] v3-touchscreen 2026-12-30 (media 18508074373107756) Your touchscreen doesn't feel you press. It feels your electricity. (capacitive touch) Open: a giant fingertip crashes down on a glass floor and the grid lines bend. World: teal. FACTS.md: ready.
 - [x] v3-ariane-overflow 2026-12-30 (media 17972745753249182) A number too big for its box destroyed a rocket. (Ariane 5, 1996) Open: the rocket tears off its pad past the camera. World: day. FACTS.md: ready.

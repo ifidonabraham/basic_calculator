@@ -1083,6 +1083,21 @@
    "format": "v4",
    "world": "red/teal server aisle, dark office, globe",
    "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-mood-test",
+   "title": "Facebook secretly tested people's moods",
+   "hook": "Facebook once tried to change people's moods. In secret.",
+   "topic": "Facebook emotional contagion experiment, January 2012 (PNAS 2014)",
+   "seconds": 28.5,
+   "media_id": "17953726497074853",
+   "posted_at": "2027-01-01T03:02:16Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "cold blue feed light / New Year gold",
+   "voice": "pocket-michael",
+   "test": "true conspiracy + closing question"
   }
  ],
  "failures": [
