@@ -1128,6 +1128,22 @@
    "world": "dyno lab / dusk highway",
    "voice": "chatterbox-fenrir",
    "test": "full story"
+  },
+  {
+   "idx": null,
+   "slug": "v5-vizio",
+   "title": "Your TV was watching you",
+   "hook": "Your TV was watching you. And then it sold what it saw.",
+   "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
+   "seconds": 123.3,
+   "media_id": "18125083646104553",
+   "posted_at": "2027-01-01T14:30:46Z",
+   "type": "reel",
+   "format": "v5",
+   "world": "real stock clips + AI stills, living room at night",
+   "voice": "qwen3-story_b",
+   "test": "full story",
+   "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit"
   }
  ],
  "failures": [
@@ -1168,11 +1184,5 @@
   }
  ],
  "ready": [],
- "in_progress": [
-  {
-   "slug": "v5-vizio",
-   "idea": "Your TV was watching you back (Vizio): re-render and post, approved by Abraham in chat",
-   "started_at": "2027-01-01T13:25:00Z"
-  }
- ]
+ "in_progress": []
 }
