@@ -1055,6 +1055,20 @@
    "world": "mint library / warm / teal / day",
    "opening_move": 10.3,
    "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-faceid",
+   "title": "Your iPhone just fired thousands of invisible dots at your face",
+   "hook": "Your iPhone just fired thousands of invisible dots at your face.",
+   "topic": "Face ID remake in the v4 style, approved by Abraham; same story as v3-faceid (Apple support page, CNBC, Macworld)",
+   "seconds": 22.2,
+   "media_id": "18118675433177611",
+   "posted_at": "2027-01-01T01:18:43Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "bedroom at night, realistic people",
+   "test": "short"
   }
  ],
  "failures": [
