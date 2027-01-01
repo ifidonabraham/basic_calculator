@@ -1,6 +1,6 @@
 {
  "res": {"sex":"female","race":{"asian":0.5,"caucasian":0.5},"age":38,"skin":"middleage_asian_female","hair":"toigo_curled_under_bob_with_bangs","hairDye":1,"hairColor":"#1e1712","outfit":"female_casualsuit02","outfitSolid":1,"outfitColor":"#35566b","eyes":"brown"},
- "sup": {"sex":"male","race":{"caucasian":1},"age":47,"skin":"middleage_caucasian_male","hair":"short01","outfit":"male_casualsuit01","outfitSolid":1,"outfitColor":"#6b7487","eyes":"blue"},
- "exe": {"sex":"male","race":{"caucasian":1},"age":67,"skin":"old_caucasian_male","hair":"short01","outfit":"male_casualsuit04","outfitSolid":1,"outfitColor":"#222733","eyes":"blue"},
+ "sup": {"sex":"male","race":{"caucasian":1},"age":47,"skin":"middleage_caucasian_male","hair":"short04","hairDye":1,"hairColor":"#4a3626","outfit":"male_casualsuit01","outfitSolid":1,"outfitColor":"#6b7487","eyes":"blue"},
+ "exe": {"sex":"male","race":{"caucasian":1},"age":67,"skin":"old_caucasian_male","hair":"short04","hairDye":1,"hairColor":"#b9b7b2","outfit":"toigo_male_double-breasted_suit","eyes":"blue"},
  "mgr": {"sex":"male","race":{"caucasian":0.7,"african":0.3},"age":44,"skin":"middleage_caucasian_male","hair":"short02","outfit":"male_casualsuit03","outfitSolid":1,"outfitColor":"#8a6a3a","eyes":"brown"}
 }

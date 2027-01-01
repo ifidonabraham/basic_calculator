@@ -12,7 +12,7 @@ def build(slug):
     if not os.path.isdir(f"{BU}/node_modules/@fastmotion/sfx"):
         if not os.path.exists(f"{BU}/package.json"): subprocess.check_call("npm init -y >/dev/null", shell=True, cwd=BU)
         subprocess.check_call("npm i three@0.180 esbuild @pmndrs/assets @fastmotion/sfx >/dev/null 2>&1", shell=True, cwd=BU)
-    if not all(os.path.isdir(f"{BU}/node_modules/{m}") for m in ("world-atlas", "topojson-client")): subprocess.check_call("npm i world-atlas topojson-client >/dev/null 2>&1", shell=True, cwd=BU)  # globe shots
+    if not all(os.path.isdir(f"{BU}/node_modules/{m}") for m in ("world-atlas", "topojson-client", "us-atlas")): subprocess.check_call("npm i world-atlas topojson-client us-atlas >/dev/null 2>&1", shell=True, cwd=BU)  # globe shots
     cast = f"{ROOT}/scripts/v4-{slug}.cast.json"; pd = f"{BU}/people/{slug}"
     if os.path.exists(cast) and (not os.path.exists(pd + "/.cast") or open(pd + "/.cast").read() != open(cast).read()):
         shutil.rmtree(pd, ignore_errors=True); subprocess.check_call([sys.executable, H + "/people.py", cast, pd]); shutil.copy(cast, pd + "/.cast")
