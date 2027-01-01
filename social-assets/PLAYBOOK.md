@@ -10,7 +10,7 @@ v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its ob
 1. **One surprising true story** about everyday tech, told like a person telling a friend. Not a lesson, not a list, no "5 tips", no "myth vs reality" labels.
    **Abraham, 2027-01-01: prefer true stories that sound like a conspiracy** and leave people with a question to argue about (secret tests, hidden listening, who decides what you see). It must be documented, and the video must say how big or small the effect really was. Never invent or hint at something the sources do not show.
 2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
-   **Shot 1 action (keep; tested 29-30 Dec, does not lower skips by itself):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
+   **Shot 1 action (tested 29-30 Dec: does not lower skips by itself).** Two openings are allowed. (a) A big human face that visibly changes because of something done to it, as in v4-mood-test. (b) One big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
 3. **Length: 55 s at the very least, as long as the story needs, never over 2 min 50 s.** Set by Abraham on 2027-01-01; it ends the 22-27 s test. Only Abraham changes this, not a daily experiment. Write the whole story first (usually 160-280 words, 60-100 s), then time it. If it does not fill 55 s without padding, dig for more facts or pick a bigger story. A new picture about every 3-5 s; one set can be used again from a new angle or after something has changed. Nothing still for more than 2 s. Log `"test": "full story"`.
    See "Telling the whole story" below.
 4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
@@ -21,6 +21,7 @@ v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its ob
 9. **Truth**: open the source pages and check every number, name and date. Never invent. If a fact is only "suspected", say so.
    **Start with `FACTS.md`**: checked facts and working links for the next stories. For other stories, open links exactly as WebSearch printed them; an address typed from memory or altered is refused (PROVENANCE_REQUIRED), and so are some Wikipedia links. After one refusal, use another site from the search results.
    **If a story still cannot be checked, take the next unticked idea in the same run**, starting with those in FACTS.md. Never spend a second slot on an idea that already failed its fact check today (see state.json "failures").
+   **Same for the quality gate:** if the stills still fail after three rounds, log what is wrong and give the next slot to another idea from FACTS.md, unless the fix left is one small, named thing. On 31 Dec two slots went to one film.
 
 ## Telling the whole story (Abraham, 2027-01-01)
 His verdict on the 28 s Facebook video: people came for a good explanation and got a story that "sounded half baked and almost even made up". A claim without its how, why and proof sounds invented, even when it is true.
@@ -80,6 +81,10 @@ Caption: first line is the hook in new words, then 2-3 short human sentences wit
 Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
 
 ## Learnings (daily review adds dated lines here, with the numbers behind them)
+- 2027-01-01: opening action is closed as an answer: six posts over 24 h old, median 34% skipped, same as the eight before. v4-mood-test has the least movement of the six newest (4.5) and the lowest skip rate of all 20 (17%, 325 views, under 2 h old). A face that changes counts as an opening.
+- 2027-01-01: six short posts (22-29 s, all under 24 h) were watched 11.6 s at the median; the fourteen of 36-40 s, 12.0 s. People leave at about 12 s whatever the length, so a full story must open its next question and start the "how" before then. Provisional.
+- 2027-01-01: v4 against v3 on the same Face ID story: 25% against 28% skipped, 10.6 against 9.2 s watched, 168 views at 3 h against 158 at 18 h. Early, and only one pair.
+- 2027-01-01: Y2K, posted on New Year's Eve, reached 1,454 views at 22 h (32% skipped). If a true story fits today's date, post it first. One post, so a habit to try, not a rule.
 - 2027-01-01: Abraham: videos are too short to explain themselves; at least 55 s from now on. The 22-27 s test is over (five posts: v3-faceid, v3-recaptcha, v4-faceid, v4-xz-backdoor, v4-mood-test). Review them at 24 h for the record only.
 - 2026-12-31: Abraham asked for a much better picture and voice. Hence v4 (people, film lighting, recorded sounds, new voice). No numbers yet: compare v4 posts with v3 at 24 h.
 - 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. Measured over 94 old-style posts: 89% skipped within 3 s, 2.2 s average watch, median 8.5 views. The first 3 seconds are the whole fight: spend the most care on shot 1, its first line, its first sound and its motion.

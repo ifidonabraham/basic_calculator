@@ -119,3 +119,79 @@ Written by the daily review. Every line below was read on the page linked, on th
 - October 2014, Facebook's technology chief Mike Schroepfer: "there are things we should have done differently". Sandberg: "We never meant to upset you." (Cornell Daily Sun)
 - Not checked: how the FTC, Irish and UK complaints ended.
 - Links: https://www.itpro.com/networking/22584/facebooks-mood-changing-news-feed-tests-prompt-apology-from-researchers · https://cornellsun.com/2014/10/02/facebook-offers-apology-following-news-feed-study-involving-cornell-professor/
+
+## Printer tracking dots (checked 2027-01-01)
+- Many colour laser printers print tiny yellow dots over every page. They are under 1 mm wide. (EFF 2005)
+- On one decoded line, the Xerox DocuColor, a grid of 15 by 8 dots holds the date, the time and the printer's serial number. (EFF guide)
+- You need blue light, a magnifying glass or a microscope; in pure blue light they look black. (EFF)
+- The US Secret Service admitted the tracking was part of a deal with selected printer makers, meant to catch counterfeiters. (EFF 2005)
+- "But...": not every printer uses dots. EFF's list (last notes 2015 and 2017, no longer updated) says it is safest to assume all recent colour laser printers print some tracking code, not always yellow dots.
+- Avoid: inkjet or black-and-white printers, "every printer", any named leaker, saying what today's models do as a fact.
+- Links: https://www.eff.org/press/archives/2005/10/16 · https://w2.eff.org/Privacy/printers/docucolor/ · https://www.eff.org/pages/list-printers-which-do-or-do-not-display-tracking-dots
+
+## Vizio TVs (checked 2027-01-01)
+- From February 2014, Vizio smart TVs captured second by second what was on the screen, from cable, streaming, DVD and more: 11 million TVs, without people's knowledge or consent. (FTC)
+- Details such as sex, age, income and marital status were added, and it was sold to other companies, for example to aim adverts at people on their other devices. (FTC)
+- The setting was called "Smart Interactivity" and described as offers and suggestions. (FTC)
+- February 2017: $2.2 million settlement with the FTC and New Jersey; data from before 1 March 2016 had to be deleted. (FTC) Vizio admitted no wrongdoing and names were not allowed to be attached. (TechCrunch)
+- Avoid: cameras or microphones (this was about the picture on the screen), "all smart TVs", what Vizio does today. The "TV looks at you" opening is a metaphor: the script must say it read the screen.
+- Links: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it · https://techcrunch.com/2017/02/06/vizio-settles-for-2-2-million-in-ftc-suit-over-snooping-on-consumers-viewing-habits/?ncid=rss
+
+## Volkswagen (checked 2027-01-01)
+- Software in the car sensed an emissions test from the position of the steering wheel, the speed, how long the engine had run and the air pressure. (notice quoted by Scientific American)
+- On the road the cars gave out nitrogen oxides at up to 40 times the standard. (EPA)
+- Found after researchers at West Virginia University, working with the International Council on Clean Transportation, tested cars. (EPA) In the lab they passed; on the road a Jetta was 15 to 35 times over. (Scientific American)
+- Public on 18 September 2015. Volkswagen agreed to a $2.8 billion criminal penalty, and $1.5 billion in civil settlements. (EPA)
+- Cars: about 590,000 in the US in the end, model years 2009-2016. (EPA page; the first notice said roughly 499,000, so do not mix them)
+- Avoid: a world total of cars, deaths, black smoke as fact (nitrogen oxides are mostly invisible; the smoke is only a picture).
+- Links: https://epa.gov/vw/learn-about-volkswagen-violations · https://www.epa.gov/archive/epa/newsreleases/epa-california-notify-volkswagen-clean-air-act-violations-carmaker-allegedly-used.html · https://www.scientificamerican.com/article/volkswagen-uses-software-to-fool-epa-pollution-tests/
+
+## The Great Seal bug, "The Thing" (checked 2027-01-01)
+- 1945, Moscow: Soviet schoolchildren gave US Ambassador Averell Harriman a carved wooden Great Seal. It hung in his residence, Spaso House, until 1952. (NSA, Mental Floss, Wikipedia)
+- Inside was a listening device with no battery and no wires. It only worked when a radio beam was aimed at it from outside. (Mental Floss, Wikipedia, Cryptomuseum)
+- Designed by Leon Theremin, who also invented the theremin, the instrument played without touching it. (designer: Mental Floss, Wikipedia; check the instrument line before using it)
+- A British radio operator heard a British officer's voice on Russian radio in 1951. In September 1952 technician Joseph Bezjian found it while the ambassador read a letter aloud as bait. (Mental Floss, Cryptomuseum)
+- Shown at the United Nations on 26 May 1960. (Cryptomuseum)
+- Avoid: radio frequency, van or building, study or library, the exact day (sources disagree on all). Say "about seven years" (the NSA page also says six).
+- Links: https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718563/cold-war-great-seal/ · https://www.mentalfloss.com/article/584493/soviet-spies-bugged-united-states-seven-years · https://cryptomuseum.com/covert/bugs/thing
+
+## Uber Greyball (checked 2027-01-01)
+- Uber showed some officials a fake version of its app, filled with ghost cars, so they could not catch its drivers. (Boston Globe)
+- It picked them out by, among other things, people who kept opening the app near government offices, and cards tied to a police credit union. (Boston Globe)
+- Portland, from December 2014: 17 accounts blocked, 16 of them government officials; 29 ride requests by city officers refused. (Fortune/Reuters)
+- Reported by the New York Times in March 2017. Uber then said it would stop using it on regulators. (Fortune) Uber's defence: it refused rides to people breaking its terms. (Boston Globe) Portland gave no fine. (Fortune)
+- Avoid: exactly when it ended (sources disagree), "illegal", how the US criminal inquiry ended (not checked).
+- Links: https://fortune.com/2017/09/15/uber-portland-greyball/ · https://www.bostonglobe.com/business/2017/03/03/uber-reportedly-used-secret-tool-avoid-authorities-cities-where-was-restricted-including-boston/lyjvekh9BqVl4BijyEhlON/story.html
+
+## Apple slowing old iPhones (checked 2027-01-01)
+- In 2016 Apple quietly updated its software to slow the chip in some iPhones with ageing batteries: iPhone 6, 7 and SE. (CNBC)
+- Why: worn batteries could make the phone shut down without warning. (CNBC, TechCrunch) This is the "But..." turn; always include it.
+- People noticed in 2017 and complained on Reddit and tech blogs; Apple admitted the slowing in December 2017. (NPR, CNBC)
+- Paid $113 million to US states in November 2020, after a settlement of up to $500 million with users in March 2020. Apple admitted no wrongdoing. (NPR, TechCrunch)
+- Apple: "We have never - and would never - do anything to intentionally shorten the life of any Apple product." (NPR) Since 2018 users can check battery health. (NPR)
+- Avoid: "to make you buy a new one" as fact (that was the states' argument), the number of states (sources differ).
+- Links: https://www.npr.org/2020/11/18/936268845/apple-agrees-to-pay-113-million-to-settle-batterygate-case-over-iphone-slowdowns · https://www.cnbc.com/2020/11/18/apple-us-states-reach-113-million-settlement-on-iphone-throttling.html · https://techcrunch.com/2020/11/18/charge-please-apple-will-pay-113m-to-settle-34-state-batterygate-lawsuit/
+
+## Crypto AG (checked 2027-01-01)
+- A Swiss company sold code machines to more than 120 countries. From 1970 it was secretly owned by the CIA and West German intelligence, who rigged the machines so they could read the messages. (Dark Reading, SCMP, Wikipedia)
+- Customers included Iran, India, Pakistan and the Vatican. (Dark Reading, SCMP) Nigeria is named by Dark Reading only, so say "one report names Nigeria".
+- The Soviet Union and China never bought them. (SCMP)
+- The Germans left in 1993; the CIA stayed until 2018. (Wikipedia) Revealed in February 2020 by the Washington Post and German TV channel ZDF; newspapers had raised suspicions in the 1990s. (Wikipedia)
+- A CIA report called it "the intelligence coup of the century". (Dark Reading)
+- Avoid: exactly how the machines were weakened; 130 countries (sources differ, say "more than 120").
+- Links: https://www.darkreading.com/threat-intelligence/cias-secret-ownership-of-crypto-ag-enabled-extensive-espionage/d/d-id/1337016 · https://www.scmp.com/news/world/europe/article/3050193/crypto-spy-caper-cia-secretly-owned-swiss-company-sold-encryption · https://en.wikipedia.org/wiki/Operation_Rubicon
+
+## OkCupid experiment (checked 2027-01-01)
+- 28 July 2014: the dating site said on its own blog that it took pairs with a 30% match and told them they were a 90% match. (OkCupid blog copy, CBS)
+- People sent more first messages when told they matched. (blog) Afterwards they were told the true figure. (blog footnote)
+- "If you use the Internet, you're the subject of hundreds of experiments at any given time, on every site. That's how websites work." (blog, CBS)
+- On 15 January 2013 it also hid all photos for 7 hours; 2,200 people were in the middle of "blind" chats when they came back. (blog)
+- Avoid: whether the false matches worked out in the end (the blog and Fortune read it differently), how many people were in the test. Do not post within a few days of mood-test: the stories are close.
+- Links: https://gwern.net/doc/psychology/okcupid/weexperimentonhumanbeings.html · https://www.cbsnews.com/sanfrancisco/news/okcupid-dating-website-admits-experimenting-on-users-manipulating-match-results
+
+## Strava heatmap (checked 2027-01-01)
+- Late 2017: the fitness app Strava published a world map of over a billion activities. (NPR, TechCrunch)
+- January 2018: Nathan Ruser, an Australian university student, noticed bright lines in dark places: bases in Afghanistan and Syria. (NPR, TechCrunch)
+- Strava: the map was anonymous and left out private activities. (TechCrunch) The Pentagon said it took it "very seriously" and was reviewing it. (NPR)
+- Avoid: his age, a harm that followed from it, "all bases were secret" (say "known and less known", or "military bases").
+- Links: https://www.npr.org/sections/thetwo-way/2018/01/29/581597949/pentagon-reviews-gps-data-after-soldiers-strava-tracks-are-seemingly-exposed · https://techcrunch.com/2018/01/28/strava-exposes-military-bases/?guccounter=1

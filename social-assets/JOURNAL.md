@@ -1,4 +1,35 @@
 # Account journal (daily review, newest first)
+## 2027-01-01: Y2K broke out, and the new v4 look starts well
+Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2027-01-01.csv`.
+
+| Post | Age | Views | Reach | Avg watch | Share of length | Skipped in 3 s | Likes | Shares | Saves | Opening move |
+|---|---|---|---|---|---|---|---|---|---|---|
+| v3-y2k (28.8 s) | 22 h | **1,454** | 1,041 | 14.0 s | 48% | 32% | 8 | 1 | 0 | 14.0 |
+| v3-faceid (23.2 s) | 18 h | 158 | 120 | 9.2 s | 40% | 28% | 0 | 0 | 0 | 7.1 |
+| v3-recaptcha (24.7 s) | 15 h | 139 | 105 | 11.9 s | 48% | 34% | 0 | 0 | 0 | 10.4 |
+| v4-faceid (22.2 s) | 3 h | 168 | 125 | 10.6 s | 48% | 25% | 3 | 0 | 0 | 7.0 |
+| v4-xz-backdoor (23.8 s) | 3 h | 509 | 357 | 11.3 s | 48% | 34% | 9 | 0 | 0 | 10.2 |
+| v4-mood-test (28.5 s) | **under 2 h** | 325 | 227 | 12.5 s | 44% | **17%** | 2 | 0 | **3** | 4.5 |
+| 14 older 3D posts (36-40 s) | 33-111 h | 22 to 1,426, median 150 | | median 12.0 s | 20-46% | median 34% | | | | |
+
+(Opening move measured on the mp4s today; Y2K's state.json entry says 15.6.) Account views on 31 Dec: 1,658 so far (1,656 from non-followers). 30 Dec now reads 1,505 (it read 418 yesterday), 29 Dec 314, 28 Dec 1,530. All 20 3D posts: 5,979 views, 0 comments, 1 share, 5 saves. No comments to read.
+- **All six new posts are under 24 h old: provisional.** No winner is called.
+- **Instagram's day does not end at midnight UTC.** The daily totals only add up with the post figures if Y2K's first views (posted 06:33 UTC on 31 Dec) count under 30 Dec, and the three posts from 01:18-03:02 UTC today count under 31 Dec. It looks like US Pacific time (day ends 08:00 UTC); this is worked out from the numbers, not read anywhere. So yesterday's total is still open, and about 1,000 of it comes from the three v4 posts.
+- **That also means Y2K got roughly 1,000 views in its first hour and a half.** Breakouts seem to start at once.
+- **Best: Y2K.** First 3 s: a big black video tape slams on a shop counter in front of bright shelves, a red OVERDUE stamp drops on it, then an old computer checks the return date. Then a $91,000 late fee. Why it may have worked: it was New Year's Eve, the object and the trouble are clear at once, and the bill is absurd. Its skip rate (32%) is ordinary, so the hook alone does not explain it. Topic and date, luck, or both: cannot tell from one post.
+- **Most promising: mood-test.** First 3 s: a smiling woman's face above a big gold dial; a hand turns it from HAPPY to SAD and her face falls, the light goes blue, then we see she is being watched. Lowest skip rate and most saves of all 20 posts. Very young, but 325 views is not a handful.
+- **Weakest of the new ones: recaptcha** (139 views, 34% skipped). First 3 s: a book drops on a desk, a small "winter" tag floats up into a white box and gets a tick. Small, tidy, no threat to anyone. Later: egg-head crowd, a 99% grid and number labels. **v3-faceid** held least (9.2 s).
+- **Same story, old look against new look (Face ID):** v4 168 views at 3 h, 25% skipped, 10.6 s; v3 158 at 18 h, 28%, 9.2 s. Small steps in the right direction. It was the second time the story ran, and the hours differ.
+- **Three v4 posts already sit above the old median of 150, within 2-3 h.** Style, topic, posting hour (evening in the US) and New Year's night all changed together, so this does not prove the style.
+- **Experiment of 30 Dec (opening action): finished, no effect.** All six posts are now over 24 h old: 39, 25, 35, 38, 21, 34% skipped, median 34%, same as the eight before. And mood-test, with the least movement of the six new posts (4.5), has the best skip rate of all. `opening.py` called it WEAK, which was wrong. A face that visibly changes can do the job too.
+- **Length test (22-27 s): stopped by Abraham today, numbers for the record.** Six short posts, all under 24 h: median watch 11.6 s against 12.0 s for the 36-40 s posts, median 247 views against 150. **People watched about 12 seconds whatever the length.** That is the number full stories have to beat.
+- **Two slots on 31 Dec were lost at the quality gate, both on XZ.** Not posting weak work was right; spending the second slot on the same film was not. New rule in the playbook.
+- **Watch the clock, no conclusion:** both posts over 1,400 views went out at about 06:35 UTC, but contactless used that slot too and got 196, and old-style posts gained nothing there.
+- Recommendation: nearly all views are from strangers, so no sign of an eligibility block.
+- **Experiment today: Abraham's full story, 55 s or more** (see his note below and PLAYBOOK, "Telling the whole story"). Judge at 24 h on average seconds watched: 12 s is the line to beat, 17.4 s (tap-to-pay) is our best so far. Then views, shares, comments. Log `"test": "full story"`. Nothing else is tested; stories come from the top of IDEAS.md, which now leads with documented secrets that have a person, a how, a why and an aftermath, as he asked. The first 12 seconds matter most: the how must have started by then.
+- Tools: `opening.py` no longer orders a redo when movement is low; it says what to check instead. Tested on mood-test, faceid and QR.
+- No craft reading today (done 30 and 31 Dec). Today's reading went into nine new checked stories.
+
 ## 2027-01-01: note from Abraham, length and story
 - **The 22-27 s test below is cancelled.** New rule: at least 55 s, longer when the story needs it, with a full explanation (PLAYBOOK, "Telling the whole story"). Do not propose a shorter length as an experiment.
 - Experiment from today: **full story**. Judge at 24 h on average seconds watched (our 36-40 s posts got 8-17 s), then views, comments and shares. Log `"test": "full story"`.

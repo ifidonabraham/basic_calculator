@@ -4,7 +4,8 @@ Reads the picture area above the captions for the first 2.5 s and prints:
   move  = average change between frames 0.2 s apart (0-100), first 1.5 s
   peak  = biggest single 0.2 s change in that time
   empty = share of the picture that is smooth background with no detail, at 0.4 s
-Limits come from only 8 posts (2026-12-29): the two weakest hooks (QR 4.4, GPS 5.0) had the lowest move; the other six had 7.2-11.5."""
+Limits come from only 8 posts (2026-12-29): the two weakest hooks (QR 4.4, GPS 5.0) had the lowest move; the other six had 7.2-11.5.
+2027-01-01: not a pass mark. v4-mood-test scored 4.5 (a face that changes) and had the lowest skip rate of 20 posts."""
 import io,os,subprocess,sys
 import numpy as np
 W,H=180,320
@@ -30,4 +31,4 @@ def score(f):
     return d[:7].mean(),d[:7].max(),100*(~b).mean()
 if __name__=='__main__':
     for f in sys.argv[1:]:
-        m,p,v=score(f);print(f'{f.split("/")[-1]:28} move {m:5.1f}  peak {p:5.1f}  empty {v:3.0f}%'+('   WEAK: too little happens, redo shot 1' if m<7 else ''))
+        m,p,v=score(f);print(f'{f.split("/")[-1]:28} move {m:5.1f}  peak {p:5.1f}  empty {v:3.0f}%'+('   LOW: fine if a big face visibly changes; otherwise check that something happens by 1 s' if m<7 else ''))
