@@ -1069,6 +1069,20 @@
    "format": "v4",
    "world": "bedroom at night, realistic people",
    "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-xz-backdoor",
+   "title": "Half a second stopped a huge hack",
+   "hook": "Half a second stopped a huge hack.",
+   "topic": "XZ Utils backdoor, March 2024 (Openwall, Wikipedia, InfoQ)",
+   "seconds": 23.8,
+   "media_id": "17983255830174749",
+   "posted_at": "2027-01-01T01:57:06Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "red/teal server aisle, dark office, globe",
+   "test": "short"
   }
  ],
  "failures": [
