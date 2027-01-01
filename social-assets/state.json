@@ -1143,7 +1143,7 @@
    "world": "real stock clips + AI stills, living room at night",
    "voice": "qwen3-story_b",
    "test": "full story",
-   "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit"
+   "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit; 5 views at 2.5 h, Abraham asked to delete and repost on 2 Jan (he deletes it in the app: the API cannot)"
   }
  ],
  "failures": [
@@ -1183,6 +1183,16 @@
    "error": "Facts (FACTS.md), 263-word script, cast done; Chatterbox voice running in /tmp/w (slow, ~10 min per line). Scene foundation in tools/v4/parts/dg1.js (shots 0-1 only) judged toy-like: blocky car, no visible hose/smoke. tools/v4/tl_dieselgate.js is a FAKE estimated timeline until voice3 overwrites it. Handed to an opus sub-agent."
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "slug": "v5-vizio",
+   "file": "videos/v5-vizio.mp4",
+   "title": "Your TV was watching you",
+   "seconds": 123.3,
+   "thumb_offset": 25500,
+   "caption": "Your TV could tell what you were watching without a camera or a microphone.\n\nFrom 2014, Vizio TVs copied a few pixels from the screen, matched them to a library of shows and adverts, and the data was sold on. In the US government's 2017 case, people who bought one from August 2014 saw no notice on the screen at all. Vizio paid $2.2 million, admitted no wrongdoing and said it never linked the data to names.\n\nHave you ever checked your TV's settings for viewing data?\n\nReal stock clips and AI-made scenes. Sources: FTC complaint (2017), Walmart (2024), UCL (2024).\n\n#smarttv #dataprivacy #vizio",
+   "note": "REPOST, requested by Abraham on 2027-01-01. Post it as the FIRST post of Lagos 2 Jan, but ONLY if the first post (media 18125083646104553) is gone: check get_data instagram media_id for the last 3 days; if 18125083646104553 is still listed, do not post, leave this entry and send Abraham one PushNotification asking him to delete the old one in the Instagram app. After posting, add a new 'posted' entry with the new media id."
+  }
+ ],
  "in_progress": []
 }
