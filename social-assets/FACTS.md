@@ -102,3 +102,13 @@ Written by the daily review. Every line below was read on the page linked, on th
 - He was the first person convicted under the US Computer Fraud and Abuse Act: probation, 400 hours of community service, a fine. (Cornell) Later a professor at MIT. (both)
 - Avoid: where he launched it from (sources disagree), the "1 in 7" detail and where the floppy is kept (not confirmed).
 - Links: https://www.atlasobscura.com/articles/in-1988-one-rogue-worm-shut-down-10-percent-of-the-internet · https://alumni.cornell.edu/cornellians/morris-worm/ (the Wikipedia page would not open)
+
+## Facebook mood experiment (checked 2027-01-01)
+- 11-18 January 2012, one week, 689,003 people using Facebook in English. (PNAS)
+- Each emotional post had a 10% to 90% chance of being left out of the News Feed: happy posts for one group, sad posts for another. The posts stayed visible on friends' own pages; messages were untouched. (PNAS)
+- Result: fewer happy posts in, slightly fewer happy and slightly more sad words written; the reverse for the other group. Tiny effect, about 0.1% or less. Never say it made people depressed. (PNAS)
+- Consent: the paper says agreeing to the Data Use Policy at sign-up counted. People were not asked individually. PNAS later printed an "Editorial Expression of Concern". (PNAS, EPIC)
+- The word "research" was added to that policy in May 2012, four months after the test. (EPIC, The Atlantic)
+- It became known when the paper was published in June 2014. Researcher Adam Kramer: "our goal was never to upset anyone". (The Atlantic)
+- Avoid: minors, military funding (Cornell corrected that: no external funding), a Sandberg quote (not checked).
+- Links: https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473 · https://news.cornell.edu/node/283081 · https://epic.org/documents/in-re-facebook-psychological-study/
