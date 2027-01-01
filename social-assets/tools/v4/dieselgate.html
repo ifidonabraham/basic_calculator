@@ -1,7 +1,29 @@
-<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><script src="tl_dieselgate.js"></script><script>window.HOT=['tested','behaved','passed','seventy','thirty','again','fail','admitted','steering','switched','off','eleven','twenty','prison','watching']</script>
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><script src="tl_dieselgate.js"></script><script>window.HOT=['tested','behaved','passed','limit','seventy','trunk','thirty','again','fail','hid','spotting','steering','noticed','down','cheat','admitted','resigned','eleven','billion','prison','rest']</script>
 <script src="models/sedan.js"></script><script src="models/cooler.js"></script><!--PEOPLE--><script src="dieselgate.bundle.js"></script><script src="hud.js"></script><script>
 const S=SHOTS;
-window.SFX=[[0,'whooshes/whoosh-fast-hard',.6],[.95,'impacts/impact-medium-soft',.6]];
+const A=AT,T0=i=>S[i];
+window.SFX=[
+[0,'whooshes/whoosh-fast-hard',.55,-.3],[.05,'booms-and-bass/boom-hit-soft',.5],[.66,'mechanical/mechanical-latch-heavy',.75,-.2],[.72,'impacts/impact-medium-firm',.55],
+[S[1],'whooshes/whoosh-medium-soft',.35],[A(0,'behaved')-.05,'notifications/notification-success-clear',.5],
+[S[2],'swishes-and-zips/swish-medium',.35],[S[2]+.4,'digital/digital-static',.12,.3],
+[S[3],'whooshes/whoosh-fast-soft',.35],[A(1,'limit')-.02,'impacts/impact-heavy-firm',.7],
+[S[4],'swishes-and-zips/swish-soft',.35],[S[5],'mechanical/mechanical-slider-heavy',.35,-.3],[S[6],'swishes-and-zips/swish-medium',.3],[A(2,'tube')+.1,'mechanical/mechanical-latch-heavy',.6],
+[S[7],'whooshes/whoosh-medium-soft',.3],[A(3,'passed'),'notifications/notification-success-chime',.5],[S[8],'shimmers/shimmer-medium-bright',.35],
+[S[9],'whooshes/whoosh-slow-soft',.4],[A(4,'west'),'pops/pop-large-in',.55],[S[10]+.02,'money/money-notes',.5],[S[10]+.35,'money/money-notes',.4,.2],[A(4,'dollars')-.1,'money/money-register',.45],[S[11],'whooshes/whoosh-fast-medium',.5,.4],
+[S[12]+.28,'impacts/impact-deep-firm',.6],[A(5,'size')-.15,'foley/foley-plastic-slide',.5,.3],[S[13],'digital/digital-power-up',.35],[A(5,'trunk')-.05,'mechanical/mechanical-lock-heavy',.5],[S[14],'whooshes/whoosh-fast-hard',.45,-.4],[S[15],'swishes-and-zips/zip-in-soft',.35],[A(5,'seattle'),'pops/pop-medium-in',.5],
+[S[16],'swishes-and-zips/swish-soft',.3],[A(6,'the',1),'risers-and-fallers/riser-2s-strong',.5],[A(6,'times'),'cinematic-hits/cinematic-drum-big',.6],
+[S[17],'booms-and-bass/bass-rumble-short',.35],[S[18],'whooshes/whoosh-fast-medium',.45,.3],[S[19],'swipes/swipe-fast-firm',.4],[A(7,'numbers'),'notifications/notification-failure-thud',.6],
+[S[20],'booms-and-bass/bass-sub-drop-short',.45],[A(8,'pass'),'mechanical/mechanical-switch-heavy',.6,-.4],[A(8,'fail'),'mechanical/mechanical-switch-heavy',.6,.4],[A(8,'fail')+.02,'notifications/notification-error-soft',.35],
+[S[21],'foley/foley-paper-slide',.6],[A(9,'software'),'writing-and-drawing/writing-highlighter',.5],[S[22],'data/data-progress-short',.3],[A(9,'better')-.05,'notifications/notification-success-sparkle',.45],
+[S[23],'booms-and-bass/bass-rumble-medium',.45],[A(10,'hid'),'mechanical/mechanical-slider-light',.6],[A(10,'hid')+.1,'booms-and-bass/boom-drop-medium',.55],[S[24],'digital/digital-power-up',.4],[A(10,'spotting')-.3,'digital/digital-scan-clear',.45],[A(10,'spotting')+.3,'notifications/notification-alert-clear',.45],
+[S[25],'mechanical/mechanical-slider-heavy',.4,-.3],[S[26],'swishes-and-zips/swish-medium',.35],[A(11,'steering')-.08,'interface/click-latch-medium',.5],[S[27],'booms-and-bass/boom-hit-soft',.5],[S[27]+.15,'digital/digital-blip-clear',.35],[S[27]+.43,'digital/digital-blip-clear',.35],[A(11,'noticed'),'digital/digital-denied',.5],
+[S[28],'digital/digital-power-up',.35],[S[29],'whooshes/whoosh-medium-medium',.4],[A(12,'turned')-.08,'digital/digital-power-down',.55],
+[S[30],'cinematic-hits/cinematic-metal-big',.3],[A(13,'sold')-.1,'impacts/impact-medium-soft',.4],[S[31],'swishes-and-zips/swish-hard',.35],[A(13,'taught')+.05,'mechanical/mechanical-lock-heavy',.7],[A(13,'cheat')-.05,'booms-and-bass/boom-hit-strong',.6],
+[S[32],'everyday-props/props-page-turn',.6],[S[32]+.45,'everyday-props/props-page-turn',.5],[S[32]+.9,'everyday-props/props-page-turn',.5],[S[33],'mechanical/mechanical-switch-light',.6],[A(14,'admitted'),'booms-and-bass/bass-808-short',.5],[S[34],'mechanical/mechanical-shutter-heavy',.5,-.3],[S[34]+.5,'mechanical/mechanical-shutter-light',.45,.3],[S[34]+1.1,'mechanical/mechanical-shutter-heavy',.4,.1],[S[34]+1.8,'mechanical/mechanical-shutter-light',.45,-.3],[A(14,'resigned')+.05,'mechanical/mechanical-shutter-heavy',.5],[S[35],'whooshes/whoosh-slow-soft',.3],[A(14,'any')+.3,'foley/foley-wood-touch',.8],
+[S[36],'data/data-countup-short',.35],[S[36]+.1,'whooshes/whoosh-slow-medium',.4],[A(15,'million'),'data/data-number-land',.5],[S[37],'money/money-notes',.5],[A(15,'twenty'),'money/money-notes',.5],[A(15,'billion')+.1,'cinematic-hits/cinematic-slam-big',.5],
+[S[38],'booms-and-bass/bass-rumble-short',.35],[A(16,'seven')-.04,'cinematic-hits/cinematic-metal-massive',.65],
+[S[39],'whooshes/whoosh-medium-soft',.35],[S[40],'swishes-and-zips/swish-soft',.3],...[0,1,2,3].map(i=>{const a=S[40]+.3,k=A(17,'does')-.1;return[a+(i+1)*(k-a)/4,'mechanical/mechanical-switch-heavy',.6,i%2?.3:-.3]}),[A(17,'does')-.05,'mechanical/mechanical-latch-heavy',.6],[A(17,'does')+.05,'booms-and-bass/boom-drop-strong',.5]];
+window.MUSIC='dark';
 window.render=t=>{const i=render3d(t);c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,1080,1920);
  let g=c.createLinearGradient(0,1120,0,1700);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,'rgba(0,0,0,.34)');g.addColorStop(1,'rgba(0,0,0,.45)');c.fillStyle=g;c.fillRect(0,1120,1080,800);const h=window.HUD;
  if(h&&h.txt){c.save();c.globalAlpha=eo(h.a??1);big(h.txt,540,h.y||330,h.sz||120,h.col||'#fff');c.restore()}

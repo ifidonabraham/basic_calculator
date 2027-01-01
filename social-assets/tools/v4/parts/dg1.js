@@ -50,10 +50,10 @@ function gas(s,n=90,col=NOX){const g=new T.InstancedBufferGeometry();const q=new
    return[p.x+d.x*w+j(1),Math.max(.05,p.y+d.y*w+up*u*u+j(2)*.7),p.z+d.z*w+j(3),on?.1+sz*Math.pow(u,.7):0,on*op*Math.min(1,u*9)*(1-u)*(1.2),age*.7*(rnd(i+3)-.5)]})};
  return{m,U,set,jet}}
 // ---------- screens and words in the scene ----------
-const label=(w,h,fn,px=1024,o={})=>{const tx=canvasTex(px,Math.round(px*h/w),(c,W,H)=>fn&&fn(c,W,H));return{tx,m:plane(w,h,new T.MeshBasicMaterial({map:tx,transparent:true,...o}))}};
+const label=(w,h,fn,px=1024,o={})=>{const tx=canvasTex(px,Math.round(px*h/w),(c,W,H)=>fn&&fn(c,W,H));return{tx,m:plane(w,h,new T.MeshBasicMaterial({map:tx,transparent:true,depthWrite:false,...o}))}};
 const txt=(c,s,x,y,sz,col='#fff',al='center',w=900)=>{c.font=`${w} ${sz}px ${M}`;c.textAlign=al;c.textBaseline='middle';c.fillStyle=col;c.fillText(s,x,y)};
 // wall screen: reading against the legal limit. st 1 pass, -1 fail, 0 measuring
-function noxScreen(w=5.4,h=3.5){const g=new T.Group(),o=label(w,h,null,1024);o.m.material.transparent=false;g.add(rbox(w+.24,h+.24,.2,.06,mat('#0c0f14',{roughness:.4,metalness:.6}),[0,0,-.11]),o.m);
+function noxScreen(w=5.4,h=3.5){const g=new T.Group(),o=label(w,h,null,1024);o.m.material.transparent=false;o.m.material.depthWrite=true;g.add(rbox(w+.24,h+.24,.2,.06,mat('#0c0f14',{roughness:.4,metalness:.6}),[0,0,-.11]),o.m);
  const draw=(v,st,tt='NOx GAS')=>o.tx.draw((c,W,H)=>{const col=st>0?'#3df08c':st<0?'#ff4058':'#ffc62e';const b=c.createLinearGradient(0,0,0,H);b.addColorStop(0,st>0?'#06301f':st<0?'#3a0610':'#0a1626');b.addColorStop(1,'#04080e');c.fillStyle=b;c.fillRect(0,0,W,H);txt(c,tt,W*.06,H*.13,H*.1,'#bcd0ea','left',800);
   if(st)txt(c,st>0?'PASS':'FAIL',W/2,H*.44,H*.42,col);else txt(c,v.toFixed(1)+'×',W/2,H*.44,H*.42,col);
   const x=W*.06,y=H*.74,ww=W*.88,hh=H*.1;c.fillStyle='rgba(160,190,230,.16)';c.fillRect(x,y,ww,hh);c.fillStyle=col;c.fillRect(x,y,ww*cl(v/3),hh);c.fillStyle='#fff';c.fillRect(x+ww/3-4,y-H*.03,8,hh+H*.06);txt(c,'LEGAL LIMIT',x+ww/3,y+hh+H*.09,H*.07,'#fff','center',800)});draw(1.8,0);g.userData={draw,m:o.m};return g}
@@ -80,7 +80,7 @@ function labSet(s,o={}){const G=new T.Group();const fl=canvasTex(2048,2048,(c,w,
  const fn=new T.Group();fn.position.set(4.6*(MOD.car.side||1),0,0);const bl=new T.Group();fn.add(rbox(.7,2,2,.1,mat('#e0a51b',{roughness:.45,metalness:.3}),[.1,1.15,0]));const ri=mesh(new T.TorusGeometry(.86,.07,16,60),mat('#1a1f26',{metalness:.6}),[-.27,1.15,0]);ri.rotation.y=Math.PI/2;fn.add(ri);bl.position.set(-.27,1.15,0);const dsk=mesh(new T.CircleGeometry(.85,50),mat('#0b0e12',{side:2}),[-.255,1.15,0]);dsk.rotation.y=Math.PI/2;fn.add(dsk);for(let i=0;i<6;i++){const b=box(.03,.72,.3,mat('#8d97a3',{metalness:.7,roughness:.35}),[0,.42,0]);const h=new T.Group();h.rotation.x=i*Math.PI/3;b.rotation.y=.5;h.add(b);bl.add(h)}fn.add(bl);s.add(fn);if(o.nofan)fn.visible=false;
  const sc=noxScreen();sc.position.set(o.sx??.4,4.15,-7.2);if(o.front){sc.position.set(4.6,3.55,-1.2);sc.rotation.y=-Math.PI/2+.1;sc.scale.setScalar(.72);}s.add(sc);
  return{D,sc,fn,bl,f,W0}}
-const sky=(s,cs=['#17224d','#5a3f78','#e0705a','#ffc27a'],r=240)=>{const tx=canvasTex(16,1024,(c,w,h)=>{const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,cs[0]);g.addColorStop(.3,cs[1]);g.addColorStop(.43,cs[2]);g.addColorStop(.5,cs[3]);g.addColorStop(1,cs[3]);c.fillStyle=g;c.fillRect(0,0,w,h)});const q=mesh(new T.SphereGeometry(r,48,48),new T.MeshBasicMaterial({map:tx,side:T.BackSide,fog:false,depthWrite:false}),null,false);q.renderOrder=-9;s.add(q);return q};
+const sky=(s,cs=['#17224d','#5a3f78','#e0705a','#ffc27a'],r=185)=>{const tx=canvasTex(16,1024,(c,w,h)=>{const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,cs[0]);g.addColorStop(.3,cs[1]);g.addColorStop(.43,cs[2]);g.addColorStop(.5,cs[3]);g.addColorStop(1,cs[3]);c.fillStyle=g;c.fillRect(0,0,w,h)});const q=mesh(new T.SphereGeometry(r,48,48),new T.MeshBasicMaterial({map:tx,side:T.BackSide,fog:false,depthWrite:false}),null,false);q.renderOrder=-9;s.add(q);return q};
 const ENV={lab:{env:.55,color:'#1a222c'}};
 // whole lab with car, lights, hose, gas
 function labScene(o={}){const s=K.world(o.env||'lab',{env:.5,color:'#1b232d',...o.w});const S=MOD.car.side||1;const l=labSet(s,o);const cr=car(o.car||{});cr.position.y=carY();s.add(cr);dir(s,'#eaf3ff',1.5,[-3,9,5],V(0,0,0),true,6);dir(s,'#ffd9a0',.9,[7,4,6],V(0,0,0),false);dir(s,'#6fa8ff',.5,[-7,3,-5],V(0,0,0),false);
@@ -92,4 +92,4 @@ function labScene(o={}){const s=K.world(o.env||'lab',{env:.5,color:'#1b232d',...
  return{s,cr,...l,mi,tip,setHose,hg,run,S}}
 
 const at=(l,w,n=0)=>{const q=WORDS.filter(x=>x[3]==l&&x[0].toLowerCase().replace(/[^a-z0-9']/g,'')==w)[n];if(!q)throw Error('no word '+l+' '+w);return q[1]};
-const end=l=>WORDS.filter(x=>x[3]==l).at(-1)[2];
+window.AT=at;const end=l=>WORDS.filter(x=>x[3]==l).at(-1)[2];
