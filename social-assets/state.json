@@ -1168,5 +1168,11 @@
   }
  ],
  "ready": [],
- "in_progress": []
+ "in_progress": [
+  {
+   "slug": "v5-vizio",
+   "idea": "Your TV was watching you back (Vizio)",
+   "started_at": "2027-01-01T12:10:00Z"
+  }
+ ]
 }
