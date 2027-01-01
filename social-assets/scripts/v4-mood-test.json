@@ -1,0 +1,10 @@
+[
+{"say":"Facebook once tried to change people's moods. In secret.","chunk":0},
+{"say":"It was January, fifteen years ago.","show":"It was January, 15 years ago.","chunk":0},
+{"say":"For one week, it hid happy posts from some people. From others, sad ones.","chunk":1},
+{"say":"Almost seven hundred thousand people. Nobody asked them.","show":"Almost 700,000 _ _ people. Nobody asked them.","chunk":1},
+{"say":"Their consent? The terms they accepted when they signed up.","chunk":2},
+{"say":"Did it work? Barely. Less joy in, sadder words out.","chunk":2},
+{"say":"And we only know because they published it.","chunk":3,"gap":0.45},
+{"say":"So, how do you feel right now? Are you sure that's you?","chunk":3,"gap":0.9}
+]

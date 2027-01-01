@@ -1,0 +1,166 @@
+{
+ "her": {
+  "sex": "female",
+  "race": {
+   "african": 0.65,
+   "caucasian": 0.35
+  },
+  "age": 27,
+  "skin": "young_african_female",
+  "hair": "toigo_curled_under_bob_with_bangs",
+  "outfit": "female_casualsuit02",
+  "outfitSolid": 1,
+  "outfitColor": "#c9c3b4",
+  "eyes": "brown",
+  "hairDye": 1,
+  "hairColor": "#2a1d18",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005"
+ },
+ "man": {
+  "sex": "male",
+  "race": {
+   "african": 1
+  },
+  "age": 34,
+  "skin": "young_african_male",
+  "hair": "short04",
+  "outfit": "male_casualsuit03",
+  "outfitSolid": 1,
+  "outfitColor": "#34506e",
+  "hairDye": 1,
+  "hairColor": "#1b1614",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  }
+ },
+ "ana": {
+  "sex": "female",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 41,
+  "skin": "middleage_caucasian_female",
+  "hair": "toigo_inverted_bob",
+  "outfit": "female_casualsuit01",
+  "outfitSolid": 1,
+  "outfitColor": "#7a3b46",
+  "eyes": "green",
+  "hairDye": 1,
+  "hairColor": "#7a4526",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005"
+ },
+ "ken": {
+  "sex": "male",
+  "race": {
+   "asian": 1
+  },
+  "age": 45,
+  "skin": "middleage_asian_male",
+  "hair": "short02",
+  "outfit": "male_casualsuit01",
+  "outfitSolid": 1,
+  "outfitColor": "#5a6268",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  }
+ },
+ "mei": {
+  "sex": "female",
+  "race": {
+   "asian": 1
+  },
+  "age": 35,
+  "skin": "young_asian_female",
+  "hair": "toigo_blunt_bob",
+  "outfit": "female_casualsuit02",
+  "outfitSolid": 1,
+  "outfitColor": "#b06a4a",
+  "hairDye": 1,
+  "hairColor": "#241c1a",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005"
+ },
+ "old": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 66,
+  "skin": "old_caucasian_male",
+  "hair": "short04",
+  "outfit": "male_casualsuit02",
+  "outfitSolid": 1,
+  "outfitColor": "#8a7350",
+  "hairColor": "#c9c5bd",
+  "eyes": "blue",
+  "hairDye": 1,
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  }
+ },
+ "ama": {
+  "sex": "female",
+  "race": {
+   "african": 1
+  },
+  "age": 52,
+  "skin": "middleage_african_female",
+  "hair": "elvs_french_braid_variation",
+  "outfit": "female_elegantsuit01",
+  "outfitSolid": 1,
+  "outfitColor": "#3f5f52",
+  "hairDye": 1,
+  "hairColor": "#4a403b",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 1.0
+  },
+  "eyebrows": "eyebrow005"
+ },
+ "raj": {
+  "sex": "male",
+  "race": {
+   "asian": 0.5,
+   "caucasian": 0.5
+  },
+  "age": 31,
+  "skin": "young_asian_male",
+  "hair": "culturalibre_hair_02",
+  "outfit": "male_casualsuit06",
+  "outfitSolid": 1,
+  "outfitColor": "#8c8f9a",
+  "face": {
+   "eyebrows/eyebrows-angle-up": 0.8
+  }
+ },
+ "hand": {
+  "sex": "male",
+  "race": {
+   "caucasian": 1
+  },
+  "age": 44,
+  "skin": "middleage_caucasian_male",
+  "hair": "none",
+  "outfit": "none",
+  "hand": {
+   "curl": [
+    38,
+    42,
+    22
+   ],
+   "spread": 0,
+   "thumb": [
+    25,
+    12,
+    18
+   ]
+  }
+ }
+}

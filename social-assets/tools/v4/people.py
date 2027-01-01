@@ -59,6 +59,22 @@ def build(tri, P, uvs, morphs):
     return {"p": e(P[v]), "n": e(N[v]), "uv": e(uvs[u]), "i": e(idx, "<u4"), "m": {k: [e(d[v]), e((nrm(P + d) - N)[v])] for k, d in morphs.items() if np.abs(d[v]).max() > 1e-4}}
 
 
+def axis(u, deg):
+    """rotation about unit axis u as the (x, y, z) degrees that rot() takes"""
+    u = u / np.linalg.norm(u); a = math.radians(deg); K = np.array([[0, -u[2], u[1]], [u[2], 0, -u[0]], [-u[1], u[0], 0]]); R = np.eye(3) + math.sin(a) * K + (1 - math.cos(a)) * K @ K
+    return [math.degrees(q) for q in (math.atan2(R[2, 1], R[2, 2]), math.asin(-R[2, 0]), math.atan2(R[1, 0], R[0, 0]))]
+
+
+def pose_hand(c, by, J):
+    """"hand": {"curl": [knuckle, middle, tip], "spread": deg, "thumb": [in, bend, tip]} bends the right hand's fingers about their own axes"""
+    h = c["hand"]; k = {i: J[by[f"finger{i}-1.R"]["head"]] for i in range(1, 6)}; w = J[by["wrist.R"]["head"]]; fwd = k[3] - w; across = k[2] - k[5]; n = np.cross(fwd, across); n /= np.linalg.norm(n); ps = c.setdefault("pose", {})
+    c["_hand"] = {"wrist": w, "fwd": fwd / np.linalg.norm(fwd), "n": n, "arm": w - J[by["lowerarm01.R"]["head"]]}
+    for i in range(2, 6):
+        f = J[by[f"finger{i}-2.R"]["head"]] - k[i]; f /= np.linalg.norm(f); ax = np.cross(f, n)
+        for j, d in enumerate(h["curl"]): ps[f"finger{i}-{j + 1}.R"] = axis(ax, d)
+    t = J[by["finger1-2.R"]["head"]] - k[1]; t /= np.linalg.norm(t); a, b, e = h["thumb"]; ps["finger1-1.R"] = axis(fwd, a); ps["finger1-2.R"] = axis(np.cross(t, across), b); ps["finger1-3.R"] = axis(np.cross(t, across), e)
+
+
 def person(D, name, c, out):
     P = D.P.copy(); age = c.get("age", 26); race = c.get("race", {"african": 1}); sex = c.get("sex", "female")
     aw = {"child": max(0, min(1, (25 - age) / 13.5))} if age < 25 else {"old": min(1, (age - 25) / 65)}; aw["young"] = 1 - sum(aw.values())
@@ -69,10 +85,11 @@ def person(D, name, c, out):
     for k, w in c.get("face", {}).items(): P += D.delta(k) * w
     ex = max(race, key=race.get); U = lambda k: D.delta(f"expression/units/{ex}/{k}")
     M = {"blinkL": U("eye-left-closure"), "blinkR": U("eye-right-closure"), "wideL": U("eye-left-opened-up"), "wideR": U("eye-right-opened-up"), "smile": U("mouth-corner-puller"), "open": U("mouth-open"),
-         "browUp": U("eyebrows-left-up") + U("eyebrows-right-up"), "browDown": U("eyebrows-left-down") + U("eyebrows-right-down"), "browL": U("eyebrows-left-up"), "sad": U("mouth-depression")}
+         "browUp": U("eyebrows-left-up") + U("eyebrows-right-up"), "browDown": U("eyebrows-left-down") + U("eyebrows-right-down"), "browL": U("eyebrows-left-up"), "browIn": U("eyebrows-left-inner-up") + U("eyebrows-right-inner-up"), "sad": U("mouth-depression")}
     # pose the skeleton (rotations in degrees about world axes, parents first)
     J = {k: P[v].mean(0) for k, v in D.bm["joints"].items()}; mats = {}
     by = {b["name"]: b for b in D.bm["bones"]}
+    if "hand" in c: pose_hand(c, by, J)
     def bone(n):
         if n not in by: return np.eye(4)
         if n not in mats:
@@ -96,6 +113,7 @@ def person(D, name, c, out):
         i = c.get(kind, {"eyebrows": "eyebrow001", "eyelashes": "eyelashes01", "teeth": "teeth_base"}.get(kind))
         if not i or i == "none": continue
         x = cat(key, i); m, a, Q, dm = fit(x["file"]); mt = x["material"]
+        if kind == "hair": dm = {}                                  # the fringe must not move with the eyebrows
         if kind == "outfit": keep[a["deleteVerts"]] = False
         g = build(tris(a["faceVerts"], a["faceUVs"], a["faceSizes"], np.ones(len(Q), bool)), Q, a["uvs"].reshape(-1, 2), dm)
         t = mt.get("dye") if c.get(kind + "Dye") and mt.get("dye") else mt.get("solid") if c.get(kind + "Solid") and mt.get("solid") else mt["diffuse"]
@@ -103,11 +121,14 @@ def person(D, name, c, out):
     nv = 13380                                                     # body only; the rest of the base mesh is helper geometry
     fv = D.b["faceVerts"].reshape(-1, 4); keep[nv:] = False; ok = keep.copy()
     lo = c.get("cropY"); ok &= (P[:, 1] > lo) if lo is not None else True
+    if "_hand" in c:                                               # keep only the hand and forearm
+        q = c.pop("_hand"); ln = np.linalg.norm(q["arm"]); ok &= ((P - q["wrist"]) @ (q["arm"] / ln) > -.62 * ln) & (P[:, 0] < 0) & (np.linalg.norm(P - q["wrist"], axis=1) < 3.2); parts = []; hand = {k: np.asarray(v).tolist() for k, v in q.items()}
+    else: hand = None
     parts.insert(0, {"kind": "skin", **build(tris(D.b["faceVerts"], D.b["faceUVs"], np.full(len(fv), 4), ok), P, D.b["uvs"].reshape(-1, 2), M), "map": tex("skin_" + c["skin"] + ".jpg"), "color": c.get("skinTint", "#ffffff"), "alpha": "opaque"})
     m, a, Q, _ = fit("proxies/eyes_high-poly.pack"); T = tris(a["faceVerts"], a["faceUVs"], a["faceSizes"], np.ones(len(Q), bool)); eyes = []
     for s in (1, -1):
         tt = [t for t in T if Q[t[0][0], 0] * s > 0]; vs = np.unique([[x[0] for x in t] for t in tt]); ce = (Q[vs].max(0) + Q[vs].min(0)) / 2; eyes.append({"c": ce.tolist(), "r": float(np.ptp(Q[vs][:, 1]) / 2), **build(tt, Q - ce, a["uvs"].reshape(-1, 2), {})})
-    d = {"parts": parts, "eyes": eyes, "eyeMap": tex(f"eyes_{c.get('eyes','darkbrown')}.png"), "bones": mats, "wristR": J["wrist.R____head"].tolist(), "top": float(P[:nv][:, 1].max()), "size": P[:nv].min(0).tolist() + P[:nv].max(0).tolist()}
+    d = {"parts": parts, "eyes": eyes, "hand": hand, "eyeMap": tex(f"eyes_{c.get('eyes','darkbrown')}.png"), "bones": mats, "wristR": J["wrist.R____head"].tolist(), "top": float(P[:nv][:, 1].max()), "size": P[:nv].min(0).tolist() + P[:nv].max(0).tolist()}
     open(f"{out}/{name}.js", "w").write(f"(window.PEOPLE??={{}})[{json.dumps(name)}]={json.dumps(d)};"); print(name, "tris", sum(len(p["i"]) * 3 // 4 // 12 for p in parts), "eyes", [np.round(e["c"], 2).tolist() for e in eyes], "size", np.round(d["size"], 2))
 
 
