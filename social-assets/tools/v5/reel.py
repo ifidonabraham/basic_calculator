@@ -55,8 +55,9 @@ class Film:
         path = key if str(key).endswith(".mp4") else fetch(key)
         k = (path, at); cap = s.src.get(k)
         if cap is None:
-            c = cv2.VideoCapture(path); fps = c.get(5) or 25; c.set(1, int(at * fps)); cap = s.src[k] = [c, fps, int(at * fps) - 1, None]
-        want = int((at + t * speed) * cap[1])
+            c = cv2.VideoCapture(path); fps = c.get(5) or 25; nf = int(c.get(7)) - 2; c.set(1, min(nf, int(at * fps))); cap = s.src[k] = [c, fps, min(nf, int(at * fps)) - 1, None, nf]
+        want = int((at + t * speed) * cap[1]); nf = cap[4]
+        if want > nf: want = abs(nf - (want - nf) % (2 * nf)) if nf > 0 else 0      # past the end: play back and forth instead of failing
         if want < cap[2]: cap[0].set(1, want); cap[2] = want - 1
         while cap[2] < want:
             ok, fr = cap[0].read(); cap[2] += 1

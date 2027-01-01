@@ -1,0 +1,127 @@
+[
+ {
+  "say": "A computer bill was off by seventy five cents. It led to a spy selling secrets to the KGB.",
+  "chunk": 0,
+  "gap": 0.5,
+  "show": "A computer bill was off by 75 _ cents. It led to a spy selling secrets to the KGB."
+ },
+ {
+  "say": "It's August, nineteen eighty six, at a lab in Berkeley, California. Cliff Stoll, an astronomer, now looks after the lab's computers.",
+  "chunk": 1,
+  "gap": 0.35,
+  "show": "It's August, 1986 _ _ at a lab in Berkeley, California. Cliff Stoll, an astronomer, now looks after the lab's computers.",
+  "align": "it's august nineteen eighty six at a lab in berkeley california cliff stoll an astronomer now looks after the lab's computers"
+ },
+ {
+  "say": "Back then, using the lab's computer cost money, and every user got a bill.",
+  "chunk": 2,
+  "gap": 0.3
+ },
+ {
+  "say": "Two programs kept the bills. But they didn't match. Seventy five cents was missing.",
+  "chunk": 2,
+  "gap": 0.45,
+  "show": "Two programs kept the bills. But they didn't match. 75 _ cents was missing."
+ },
+ {
+  "say": "If it had been a thousand dollars off, Stoll said later, he wouldn't have thought anything of it.",
+  "chunk": 3,
+  "gap": 0.35,
+  "show": "If it had been $1,000 _ _ off, Stoll said later, he wouldn't have thought anything of it."
+ },
+ {
+  "say": "So he dug. The missing money was nine seconds of computer time, used by someone with no right to be there.",
+  "chunk": 3,
+  "gap": 0.4
+ },
+ {
+  "say": "He guessed it was a kid on campus, playing a prank.",
+  "chunk": 4,
+  "gap": 0.35
+ },
+ {
+  "say": "But he wanted to see what they typed. So one Friday night, he borrowed fifty printers from his colleagues, and hooked them to every line coming in.",
+  "chunk": 4,
+  "gap": 0.35,
+  "show": "But he wanted to see what they typed. So one Friday night, he borrowed 50 printers from his colleagues, and hooked them to every line coming in."
+ },
+ {
+  "say": "Then he slept on the office floor.",
+  "chunk": 4,
+  "gap": 0.45
+ },
+ {
+  "say": "The printers caught everything. The intruder had found a hole in one program, and made himself boss of the computer.",
+  "chunk": 5,
+  "gap": 0.35
+ },
+ {
+  "say": "From the lab, he went after computers at the Pentagon, military bases and defence firms. About four hundred and fifty of them. He got into more than forty, and searched for words. Nuclear. S D I. Norad.",
+  "chunk": 5,
+  "gap": 0.55,
+  "show": "From the lab, he went after computers at the Pentagon, military bases and defence firms. About 450 _ _ _ of them. He got into more than 40, and searched for words. Nuclear. S D I. NORAD."
+ },
+ {
+  "say": "This was no kid.",
+  "chunk": 6,
+  "gap": 0.5
+ },
+ {
+  "say": "Stoll called the FBI. They weren't interested. No big money lost, no secrets taken.",
+  "chunk": 7,
+  "gap": 0.35
+ },
+ {
+  "say": "So he kept watching, for months. A beeper woke him whenever the hacker logged on.",
+  "chunk": 7,
+  "gap": 0.4
+ },
+ {
+  "say": "The trail led through a phone network, across the ocean, to West Germany. But the hacker never stayed on long enough to be found.",
+  "chunk": 8,
+  "gap": 0.45
+ },
+ {
+  "say": "So Stoll made bait. Fake files about a Star Wars defence project, S D I net, run by a secretary who didn't exist.",
+  "chunk": 9,
+  "gap": 0.4
+ },
+ {
+  "say": "And the hacker bit. He stayed on for two hours, reading. Long enough for the German phone company to trace the call, to a home in Hanover.",
+  "chunk": 10,
+  "gap": 0.45
+ },
+ {
+  "say": "Then the strangest part. Months later, a letter came in the post, asking for more S D I net files. The hacker wasn't the only one reading.",
+  "chunk": 11,
+  "gap": 0.55
+ },
+ {
+  "say": "In March nineteen eighty nine, West Germany arrested the hacker, Markus Hess, and two others. They had sold what they found to the KGB, for about fifty four thousand dollars.",
+  "chunk": 12,
+  "gap": 0.4,
+  "show": "In March 1989, _ _ West Germany arrested the hacker, Markus Hess, and two others. They had sold what they found to the KGB, for about $54,000 _ _ _"
+ },
+ {
+  "say": "In nineteen ninety, Hess was found guilty of spying. He got twenty months, suspended. No prison.",
+  "chunk": 13,
+  "gap": 0.45,
+  "show": "In 1990, _ Hess was found guilty of spying. He got 20 months, suspended. No prison."
+ },
+ {
+  "say": "Stoll wrote it all in a book, The Cuckoo's Egg. It's one of the first known cases of hacking for a foreign spy agency.",
+  "chunk": 14,
+  "gap": 0.4
+ },
+ {
+  "say": "And it started with seventy five cents that nobody else would have chased.",
+  "chunk": 15,
+  "gap": 0.3,
+  "show": "And it started with 75 _ cents that nobody else would have chased."
+ },
+ {
+  "say": "Would you have?",
+  "chunk": 15,
+  "gap": 0.6
+ }
+]

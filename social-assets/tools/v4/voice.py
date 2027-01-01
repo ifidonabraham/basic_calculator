@@ -29,7 +29,7 @@ def engine():
     return say
 
 
-EXTRA = {"vizio": "V IH Z IY OW", "iphone": "AY F OW N", "iphones": "AY F OW N Z", "reddit": "R EH D IH T", "lg": "EH L JH IY", "adverts": "AE D V ER T S"}      # names the dictionary lacks: add more here (ARPAbet)
+EXTRA = {"vizio": "V IH Z IY OW", "iphone": "AY F OW N", "iphones": "AY F OW N Z", "reddit": "R EH D IH T", "lg": "EH L JH IY", "adverts": "AE D V ER T S", "norad": "N AO R AE D"}      # names the dictionary lacks: add more here (ARPAbet)
 
 
 def align(x, words):
