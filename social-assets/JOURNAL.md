@@ -1,4 +1,8 @@
 # Account journal (daily review, newest first)
+## 2027-01-01: note from Abraham, length and story
+- **The 22-27 s test below is cancelled.** New rule: at least 55 s, longer when the story needs it, with a full explanation (PLAYBOOK, "Telling the whole story"). Do not propose a shorter length as an experiment.
+- Experiment from today: **full story**. Judge at 24 h on average seconds watched (our 36-40 s posts got 8-17 s), then views, comments and shares. Log `"test": "full story"`.
+
 ## 2026-12-31: five posts went out, none broke away
 Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2026-12-31.csv`.
 

@@ -112,3 +112,10 @@ Written by the daily review. Every line below was read on the page linked, on th
 - It became known when the paper was published in June 2014. Researcher Adam Kramer: "our goal was never to upset anyone". (The Atlantic)
 - Avoid: minors, military funding (Cornell corrected that: no external funding), a Sandberg quote (not checked).
 - Links: https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473 · https://news.cornell.edu/node/283081 · https://epic.org/documents/in-re-facebook-psychological-study/
+- Why they ran it: "We felt it was important to investigate the common worry that seeing friends post positive content leads to people feeling negative or left out." Adam Kramer, Facebook data scientist. (ITPro)
+- How a post was judged happy or sad: software looked for at least one positive or negative word. Critics said it misreads lines like "I am not happy". (PNAS, The Atlantic)
+- Why a feed chooses at all: about 1,500 pieces of content could be shown in an average feed. (Facebook, in The Atlantic)
+- Size: about 0.1 percentage point, or one word in a thousand. The authors said that even d = 0.001 would be "hundreds of thousands of emotion expressions in status updates per day" in early 2013. (PNAS)
+- October 2014, Facebook's technology chief Mike Schroepfer: "there are things we should have done differently". Sandberg: "We never meant to upset you." (Cornell Daily Sun)
+- Not checked: how the FTC, Irish and UK complaints ended.
+- Links: https://www.itpro.com/networking/22584/facebooks-mood-changing-news-feed-tests-prompt-apology-from-researchers · https://cornellsun.com/2014/10/02/facebook-offers-apology-following-news-feed-study-involving-cornell-professor/

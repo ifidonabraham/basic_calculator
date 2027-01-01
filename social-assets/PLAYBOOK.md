@@ -11,7 +11,8 @@ v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its ob
    **Abraham, 2027-01-01: prefer true stories that sound like a conspiracy** and leave people with a question to argue about (secret tests, hidden listening, who decides what you see). It must be documented, and the video must say how big or small the effect really was. Never invent or hint at something the sources do not show.
 2. **First frame is mid-action and strange.** First line is one short sentence that breaks a belief ("Your message didn't go to space."). No intro, title card, logo or "let me explain".
    **Shot 1 action (keep; tested 29-30 Dec, does not lower skips by itself):** one big object moves fast through a real, furnished place, hits something by about 1 s, and the result shows at once, whole and in frame. If the line says "tear", the viewer sees the tear. Model: shot 1 of `tools/v3/tap.js`.
-3. **On test from 2026-12-31: 22-27 s, 50-62 words, 7-8 lines**, one question, stop when it is answered. Log `"test": "short"` in state.json. (Before the test: 25-40 s, 70-100 words, 10-12 lines; go back to that if the review says so.) New 3D shot about every 2.5-3 s, each with a different place, angle and camera move. Nothing still for more than 1.5 s.
+3. **Length: 55 s at the very least, as long as the story needs, never over 2 min 50 s.** Set by Abraham on 2027-01-01; it ends the 22-27 s test. Only Abraham changes this, not a daily experiment. Write the whole story first (usually 160-280 words, 60-100 s), then time it. If it does not fill 55 s without padding, dig for more facts or pick a bigger story. A new picture about every 3-5 s; one set can be used again from a new angle or after something has changed. Nothing still for more than 2 s. Log `"test": "full story"`.
+   See "Telling the whole story" below.
 4. **Show the exact thing being said**, landing on the word that names it (`wt(line, word)`).
 5. **A "But..." turn** about halfway, then rising stakes with real numbers, a date or a place. Nigeria or Africa when it is truly part of the story.
 6. **End on a punchline fact, or one unsettling spoken question** (v4-mood-test: "How do you feel right now? Are you sure that's you?"). No "follow for more", no question card. Last picture should connect to the first so it loops.
@@ -21,13 +22,43 @@ v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its ob
    **Start with `FACTS.md`**: checked facts and working links for the next stories. For other stories, open links exactly as WebSearch printed them; an address typed from memory or altered is refused (PROVENANCE_REQUIRED), and so are some Wikipedia links. After one refusal, use another site from the search results.
    **If a story still cannot be checked, take the next unticked idea in the same run**, starting with those in FACTS.md. Never spend a second slot on an idea that already failed its fact check today (see state.json "failures").
 
+## Telling the whole story (Abraham, 2027-01-01)
+His verdict on the 28 s Facebook video: people came for a good explanation and got a story that "sounded half baked and almost even made up". A claim without its how, why and proof sounds invented, even when it is true.
+
+**Order**
+1. Hook (0-4 s): the strange claim.
+2. Put the viewer inside it: a place, a time, one person with a want. Use a real named person from the sources, or "you". Never make a person up.
+3. The ordinary rule: how the thing normally works, in everyday words. Without this the twist means nothing.
+4. What was done and HOW, step by step, one cause leading to the next.
+5. WHY they did it. Give their own reason fairly.
+6. "But...": what went wrong, or the result nobody expected. What it really means, and how big it really was.
+7. Proof and aftermath: who found out, when, what they said, what changed.
+8. Back to the viewer today: one last line or question that the story has earned.
+
+**Craft**
+- Join beats with "but", "so" or "because", never "and then" (Parker and Stone's rule).
+- Open a question early, answer it late, and open a smaller one each time you close one. Something must still be unanswered at every moment until the last line.
+- Follow one person, not a crowd. Give a big number only after we care about one case, then turn it into something you can picture ("one word in a thousand").
+- Explain every new idea at once, in words a 12-year-old knows, and show it working on screen.
+- Say where it comes from inside the story ("the study was published in 2014"). This is what stops it sounding made up.
+- Ask what a doubting viewer would say ("how did they know?", "is that even legal?", "did it work?") and answer it in the script.
+- Change the energy: fast, then quiet, then a hit. Leave a short silence after the biggest line.
+- No padding: no repeats, no recap, no "stay till the end". Every line adds a fact, a cause or a feeling.
+
+**Script gate, before any voice or picture.** Read it as a stranger who knows nothing. All must be yes: Can I retell it to a friend? Do I know who, when, how, why, how big, and how we know? Is there any sentence where I would say "wait, what?" or "says who?" Does each line follow from the one before? Would I miss something if I left at the halfway point? If not, rewrite. Model script: `scripts/v4-mood-full.json`.
+
+**Why (checked 2027-01-01)**
+- People get pulled into stories through characters and linked cause and effect; shuffling the order of events weakens it, and plausibility matters a lot (Green and Appel 2024, mcm.uni-wuerzburg.de). Plots hold people "by creating and resolving uncertainty" (Walsh et al. 2023, pmc.ncbi.nlm.nih.gov/articles/PMC10173355).
+- Length: 9.8 million Reels, Jan-Jun 2026: median views 4,700 under 30 s, 10,374 at 45-60 s, 9,790 at 60-90 s, 9,000 at 2-3 min (socialinsider.io/blog/instagram-reels-length). 2.7 million Reels by Buffer: 90 s to 3 min reached 7.4% above each account's average, over 3 min about 49% below (tutkit.com/en/news/1063-reels-length-reach-buffer). Over 3 min is not shown to people who do not follow you. These are correlations.
+- Our own warning: our 36-40 s posts were watched 8-17 s on average. Length alone will not fix that; an open question at every moment might. Watch average seconds, not the percentage.
+
 ## Variety
 Never re-skin the ocean video. Each story gets its own world, palette and objects. Do not use the same setting twice in 5 posts. Reuse helpers in `kit3d.js`, and add new good ones to it (person, phone, room, city, chip, robot arm, coin...).
 
 ## How to build (v4, from social-assets/)
-Everything installs itself from npm and pip. Allow about 45 minutes in total; the render alone takes 15-20.
+Everything installs itself from npm and pip. A 60-100 s film takes about 2 to 3 hours: voice 10-20 min, render about 40 s of work for each second of film. Start the render in the background and poll; it resumes if cut off.
 1. **Script** `scripts/v4-<slug>.json`: `{"say","show"?,"tts"?,"align"?,"gap"?}`. `say`/`show`/`align` need the same word count (`_` = silent filler). `tts` = spelling for the voice, `align` = the words as spoken. Write for the ear: short sentences, contractions, a question, a twist.
-2. **Voice** (since 2027-01-01, Abraham said the old voice still did not sound right) `python3 tools/v4/voice2.py scripts/v4-<slug>.json /tmp/voice.wav tools/v4/tl_<slug>.js michael 9 1.06`. Pocket TTS speaks 1-3 short lines in one breath: give them the same `"chunk"` number so the melody carries over. About 30 s a take; run it in the background and poll. It rejects takes where the model repeats itself. Afterwards check each line with a plain recogniser for added or missing words. `voice.py` (Supertonic) is only the fallback.
+2. **Voice** (since 2027-01-01, Abraham said the old voice still did not sound right) `python3 tools/v4/voice2.py scripts/v4-<slug>.json /tmp/voice.wav tools/v4/tl_<slug>.js michael 6 1.06`. Pocket TTS speaks 1-3 short lines in one breath: give them the same `"chunk"` number so the melody carries over. About 8 s a take; run it in the background and poll. It rejects takes where the model repeats itself. Afterwards check each line with a plain recogniser for added or missing words. `voice.py` (Supertonic) is only the fallback.
 3. **Cast** `scripts/v4-<slug>.cast.json`: people by sex, race, age, skin, hair, outfit, face, pose (see `people.py`). Real faces that blink, look, smile and turn. Different clothes for each person (`outfitSolid` + `outfitColor`). Under-18s: ordinary clothes, ordinary scenes.
 4. **Scenes** `tools/v4/<slug>.js`, modelled on `faceid.js`, using `kit.js`: `world` (photographed light), `room`, `person`, `phone`, `ui`, `projector`, `flare`, `look` (lens, focus, depth of field) and `film` (motion blur, soft shadows, bloom, film grade). Objects a story needs: build them with `RoundedBoxGeometry` and `mat`, and add good ones to `kit.js`. Stories without people work too.
 5. **Sound**: in the html, `SFX=[[time,'folder/name',volume,pan]]` from 320 recorded CC0 sounds (`~/bu/node_modules/@fastmotion/sfx/sounds`). One sound per cut and per hit, on the exact word.
@@ -49,6 +80,7 @@ Caption: first line is the hook in new words, then 2-3 short human sentences wit
 Post with `share_to_feed: true`, `is_ai_generated: true` (the voice is synthetic and sounds real), and `thumb_offset` at the most striking frame.
 
 ## Learnings (daily review adds dated lines here, with the numbers behind them)
+- 2027-01-01: Abraham: videos are too short to explain themselves; at least 55 s from now on. The 22-27 s test is over (five posts: v3-faceid, v3-recaptcha, v4-faceid, v4-xz-backdoor, v4-mood-test). Review them at 24 h for the record only.
 - 2026-12-31: Abraham asked for a much better picture and voice. Hence v4 (people, film lighting, recorded sounds, new voice). No numbers yet: compare v4 posts with v3 at 24 h.
 - 2026-12-27: baseline. Old style: under 3 views a video, reported by Abraham. Under Grok's management: about 1,500 views, reported by Abraham. Measured over 94 old-style posts: 89% skipped within 3 s, 2.2 s average watch, median 8.5 views. The first 3 seconds are the whole fight: spend the most care on shot 1, its first line, its first sound and its motion.
 - 2026-12-28: first three 3D stories, 10-16 h old: 34% skipped (old style 86%), 11.8 s average watch (old 2.1 s), views 168, 133 and 18 (old median 5). Keep the 3D story format and the belief-breaking first line. Early numbers: no topic is a winner yet.
