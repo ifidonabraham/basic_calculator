@@ -195,3 +195,17 @@ Written by the daily review. Every line below was read on the page linked, on th
 - Strava: the map was anonymous and left out private activities. (TechCrunch) The Pentagon said it took it "very seriously" and was reviewing it. (NPR)
 - Avoid: his age, a harm that followed from it, "all bases were secret" (say "known and less known", or "military bases").
 - Links: https://www.npr.org/sections/thetwo-way/2018/01/29/581597949/pentagon-reviews-gps-data-after-soldiers-strava-tracks-are-seemingly-exposed · https://techcrunch.com/2018/01/28/strava-exposes-military-bases/?guccounter=1
+
+## Great Seal bug, more detail (checked 2027-01-01, for v4-great-seal)
+- Given in 1945 by the Soviet Pioneer organisation to Ambassador Averell Harriman. Exact date disputed (4 August is most common). It hung in Spaso House, the ambassador's residence; sources disagree on library or study, and NSA says it spent some time in storage. (CIA, Cryptomuseum, UCL, NSA)
+- The bug: a copper can about 24 mm wide and 31 g, a membrane 6.35 thousandths of a millimetre thick, an antenna about 23 cm (sources differ on antenna). Carving about 60 cm wide. (Cryptomuseum, UCL)
+- Tiny holes under the eagle's beak led sound to the membrane. An outside radio beam lit it up; the shaking membrane changed what came back. Off when the beam was off. (Cryptomuseum)
+- Early sweeps, one with a metal detector in 1951, found nothing. (NSA, Cryptomuseum)
+- Leon Theremin: invented the theremin, was imprisoned, worked in a prison laboratory. (Cryptomuseum, Atlas Obscura)
+- 1951: a British radio operator heard the British air attache on Soviet radio traffic. (Cryptomuseum, Mental Floss; other sources say American voices)
+- September 1952: Ambassador George Kennan dictated an old, already public text as if it were secret. Joseph Bezjian traced the signal; the wall was opened with a mason's hammer. He slept with the bug under his pillow. (Atlas Obscura, Cryptomuseum, NSA)
+- Kennan: "It seemed that one could almost hear his breathing." (Atlas Obscura)
+- CIA: "It is difficult to determine exactly what and how much information may have been compromised."
+- 26 May 1960: Henry Cabot Lodge showed a replica at the UN, after the U-2 was shot down. (CIA, Atlas Obscura)
+- Not found in any page read: RFID link, a number of other bugs.
+- Links: https://www.cia.gov/stories/story/compromise-of-the-great-seal · https://cryptomuseum.com/covert/bugs/thing · https://atlasobscura.com/articles/how-a-gift-from-schoolchildren-let-the-soviets-spy-on-the-us-for-7-years · https://discovery.ucl.ac.uk/10151054/1/The_History_Column_The_Great_Seal.pdf

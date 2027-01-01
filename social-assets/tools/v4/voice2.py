@@ -27,7 +27,7 @@ def main():
     groups = []; [groups[-1].append((i, l)) if groups and l.get("chunk", i) == groups[-1][0][1].get("chunk", groups[-1][0][0]) else groups.append([(i, l)]) for i, l in enumerate(script)]
     for g in groups:
         W = [w for _, l in g for w in aw(l)]; best = None
-        for k in range(takes):
+        for k in ([g[0][1]["take"]] if "take" in g[0][1] else range(takes)):
             x = say(" ".join(l.get("tts", l["say"]) for _, l in g), 11 + k * 7, [.65, .75, .85][k % 3]); w, cl = V.align(x, W)
             if w is None: print("  take", k, "no alignment"); continue
             r = librosa.feature.rms(y=x, frame_length=1024, hop_length=441)[0]; loud = r > r.max() * .08; gaps = [(0, w[0][0])] + [(p[1], q[0]) for p, q in zip(w, w[1:])] + [(w[-1][1] + .15, len(x) / SR)]
