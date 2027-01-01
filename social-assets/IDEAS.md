@@ -4,15 +4,12 @@ Order set 2027-01-01. Full stories of 55 s or more (see PLAYBOOK, "Telling the w
 - [ ] Apple slowed down old iPhones and did not say so. (2016-2017) Open: a man taps his phone, his hand speeds up, the phone moves like syrup. World: bus stop. FACTS.md: ready.
 - [x] (v4-dieselgate, 2027-01-01) This car knew when it was being tested. (Volkswagen, 2015) Open: a car on rollers blows clean air at an inspector, the steering wheel turns and black smoke hits his face. World: bright garage, then road. FACTS.md: ready.
 - [ ] A 75-cent mistake on a computer bill led to a spy ring. (Cliff Stoll, Berkeley, 1986) Open: three coins crash onto a printed bill and a hidden door swings open. World: dusk. FACTS.md: ready.
-- [ ] Your TV was watching you back. (Vizio, 11 million TVs, FTC 2017) Open: a family laughs at a TV, the picture flips and the TV is looking at them; their smiles drop. World: living room, evening. FACTS.md: ready.
+- [~] v5-vizio, film made 2027-01-01, WAITING FOR ABRAHAM'S OK: do not remake or post it unless it is in state.json `ready`. Your TV was watching you back. (Vizio, 11 million TVs, FTC 2017) Open: a family laughs at a TV, the picture flips and the TV is looking at them; their smiles drop. World: living room, evening. FACTS.md: ready.
 - [ ] Uber had a fake version of its app, just for officials. (Greyball) Open: a woman in a city jacket watches little cars glide to her on a phone; she looks up and the street is empty. World: rainy street, day. FACTS.md: ready.
 - [ ] More than 120 countries bought their secret-code machines from a company the CIA secretly owned. They didn't know. (Crypto AG; one source names Nigeria as a customer) Open: an official locks a message in a machine, and it prints out again on a desk far away. World: 1970s office. FACTS.md: ready.
 - [ ] Your printer may be signing every page. (yellow tracking dots, Secret Service deal) Open: a printed page under a blue light, hidden dots appear all over it and over the man holding it. World: night office. FACTS.md: ready.
-- [ ] The first webcam watched a coffee pot. (Cambridge, Trojan Room) Open: a coffee pot slams on a lab bench and a camera swings round to stare at it. World: warm. FACTS.md: ready.
 - [ ] Soldiers went jogging and drew their bases on a map. (Strava, 2018) Open: a runner leaves a glowing line in a dark desert, camera pulls up and it draws a base. World: desert night. FACTS.md: ready.
 - [ ] A dating site told bad matches they were perfect, to see what would happen. (OkCupid, 2014) Open: two people under a "30%" sign that flips to "90%", and they start to smile. World: cafe. FACTS.md: ready.
-- [ ] Why your phone gets hot: billions of switches. Open: a phone drops on a table, camera dives through the glass into the chip.
-- [ ] Your phone knows which way is up because of tiny weights on springs. (motion sensor chip) Open: a phone tips off a sofa arm, camera dives in and a comb of silicon swings. World: mint.
 - [ ] A worm crippled the early internet by accident. (Morris worm, 1988; "about 10%" is an estimate) Open: a worm bursts out of a floppy drive in a 1980s lab. FACTS.md: ready.
 - [ ] The cloud is a building that drinks water. (data centres, cooling) Open: a cloud drops out of the sky and lands as a warehouse.
 - [ ] Your microwave and your Wi-Fi share the same airwaves. (2.4 GHz) Open: a microwave door slams in a kitchen and the video on a phone freezes. World: warm.
@@ -42,3 +39,8 @@ Order set 2027-01-01. Full stories of 55 s or more (see PLAYBOOK, "Telling the w
 - [x] v3-ocean-cable (posted 2026-12-27, media 18471821125184579)
 - [x] v3-deleted-photo (posted 2026-12-27, media 18178321816462574) You deleted that photo. It is still on your phone. (what "delete" really does; storage as a warehouse, label removed, box stays; note how modern encrypted phones differ)
 - [x] v3-lava-lamps (posted 2026-12-27, media 17999866845114945) A company guards the internet with lava lamps. (Cloudflare)
+
+## Lower: explanations, not scandals (Abraham, 2027-01-01: people want exposure and juicy stories)
+- [ ] The first webcam watched a coffee pot. (Cambridge, Trojan Room) Open: a coffee pot slams on a lab bench and a camera swings round to stare at it. World: warm. FACTS.md: ready.
+- [ ] Why your phone gets hot: billions of switches. Open: a phone drops on a table, camera dives through the glass into the chip.
+- [ ] Your phone knows which way is up because of tiny weights on springs. (motion sensor chip) Open: a phone tips off a sofa arm, camera dives in and a comb of silicon swings. World: mint.

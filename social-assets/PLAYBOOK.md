@@ -2,6 +2,23 @@
 The posting run reads this before every video. The daily review edits it when the evidence says so. Newest learning wins.
 Abraham's verdict on the old videos (words on a black screen, robot voice): "terrible", "irritating". Never return to that look.
 
+## New look and voice since 2027-01-01 (v5). This section wins over everything below it
+Abraham, after Dieselgate passed 2,200 views: he was right about length; now the picture must look real, "not just cartoon or drawn images", and the voice must be smoother. So:
+- **Picture: v5** (`tools/v5`). Real filmed clips, photoreal AI shots and clean graphics on top. No 3D or drawn characters. Model: `tools/v5/vizio.py`, film `videos/v5-vizio.mp4`. v4 (`tools/v4/*.js`, `people.py`) is retired for new films. If the scheduled prompt still says "v4 film pipeline" or "3D scenes", do this instead.
+- **Voice: `tools/v4/voice4.py`** (Qwen3-TTS, run locally, in the channel's own designed voice `voice_ref/story_b.wav`).
+- **Story: an exposé, not a lesson.** Abraham: "they want juicy story, not mere explanation ... exposure to things they don't already know". Views on 1 Jan: Dieselgate 2,275 (51 s watched, 13% skipped), Y2K 1,454, mood test 1,325, XZ hack 933; "how it works" posts mostly 120-200. One exception: Great Seal, 159 at 3 h. So: a named company, government or person, what they hid, how it worked, who caught them, what it cost them, and what they still do today. Explain only what the scandal needs. Plain "how it works" ideas go to the bottom of IDEAS.md.
+- Always fair: say what they admitted, denied or paid. "Caught", "secretly" and "sold" need a source. Never invent a villain.
+
+**Building a v5 film** (about 2 hours: voice 45 min, render 25 min, the rest pictures)
+1. Facts and script as below: 280-350 words, about 2 minutes. Script file `scripts/v5-SLUG.json`.
+2. Voice: `nohup sh -c 'for i in 1 2 3 4; do python3 tools/v4/voice4.py scripts/v5-SLUG.json ~/v5/voice.wav tools/v4/tl_SLUG.js && break; done' > ~/v5/voice.log &`. Names the aligner does not know go in `EXTRA` in `voice.py`. Work on the pictures meanwhile with a stub timeline (word lengths), then swap in the real one.
+3. Real clips: mixkit.co/free-stock-video/TOPIC/ lists clips; `f.clip(NUMBER, in_point, t, cx=...)` downloads and crops one. Use only clips marked "videoFree". **At most about 10 topic pages in a run, a few seconds apart**: the site blocked us after about 50 on 1 Jan. If it does, stop and use the numbers already in `tools/v5/CLIPS.md`. Many clips exist only in 720p: fine for dark or moving shots, not for a hero shot.
+4. AI shots (Hugging Face connector: `gr2_z_image_turbo_generate`, 1152x2048, then `gr1_wan2_2..._generate_video`). The free allowance covers about one video and five stills a day, so spend it on the opening first: **a real-looking face that changes** (the Vizio family laughs, then all stare at you). Give stills a slow move with `f.still(...)`. If the connector is missing or the allowance is used up, use real clips only. Words, coins and logos in AI pictures come out as nonsense: crop or paint them out.
+5. Film file: copy `vizio.py`. About one shot every 3-4 s, every label on the word that names it (`wt(line, word)`). `sh tools/v5/prev.sh SLUG out.png` shows one frame per shot: look at every one. Keep labels off faces, and the main thing above y=1300.
+6. Render: `~/w/bin/python tools/v5/SLUG.py render ~/v5/voice.wav videos/v5-SLUG.mp4` (make it once: `python3 -m venv ~/w && ~/w/bin/pip install opencv-python-headless numpy pillow faster-whisper librosa`; sounds: `npm i @fastmotion/sfx` in `~/bu`). Then a contact sheet, and check the words with a recogniser.
+7. Honesty: stock actors and AI people are only "someone". Never show one while naming a real person or as staff of a named company. No made-up documents, headlines or screenshots: show a quote as a plain card with its source. The caption says "Real stock clips and AI-made scenes".
+8. Log `"format": "v5"`.
+
 ## The bar
 Reference since 2026-12-31: `videos/v4-faceid.mp4` (source `tools/v4/faceid.js`, `faceid.html`, `scripts/v4-faceid.json`, `scripts/v4-faceid.cast.json`). Every video must look and sound at least this good. If it does not, do not post it: a skipped slot is better than a weak video. **If you would call it "mid", "okay" or "acceptable", that is a no.** (On 31 Dec v3-faceid was posted although the run itself judged it mid-quality. Do not repeat that.)
 v3 (`tools/v3`, Kokoro voice, egg-head people) is retired for new videos. Its objects in `kit3d.js` can still be copied from.

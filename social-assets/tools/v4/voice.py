@@ -29,11 +29,16 @@ def engine():
     return say
 
 
+EXTRA = {"vizio": "V IH Z IY OW", "lg": "EH L JH IY", "adverts": "AE D V ER T S"}      # names the dictionary lacks: add more here (ARPAbet)
+
+
 def align(x, words):
     """word start/end in seconds, and how well the audio matches the words (higher = clearer)"""
     import librosa; from pocketsphinx import Decoder
     y = (np.clip(librosa.resample(x, orig_sr=SR, target_sr=16000), -1, 1) * 32000).astype("<i2").tobytes()
     d = Decoder(samprate=16000, loglevel="FATAL"); miss = []
+    for w, ph in EXTRA.items():
+        if d.lookup_word(w) is None: d.add_word(w, ph, True)
     for w in words:
         if d.lookup_word(w) is None:                               # compound such as "passcode": join two known halves
             h = [(w[:i], w[i:]) for i in range(3, len(w) - 2) if d.lookup_word(w[:i]) and d.lookup_word(w[i:])]

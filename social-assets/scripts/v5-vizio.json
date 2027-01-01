@@ -1,0 +1,111 @@
+[
+{
+"say": "Your TV was watching you. And then it sold what it saw.",
+"chunk": 0,
+"gap": 0.5
+},
+{
+"say": "It's twenty fourteen. You buy a new Vizio TV, plug it in, and sit down to relax.",
+"chunk": 1,
+"gap": 0.3,
+"show": "It's 2014. _ You buy a new Vizio TV, plug it in, and sit down to relax.",
+"align": "it's twenty fourteen  you buy a new vizio tv  plug it in  and sit down to relax "
+},
+{
+"say": "But every second, that TV is copying tiny pieces of your screen, and sending them out of your house.",
+"chunk": 1,
+"gap": 0.4
+},
+{
+"say": "No camera. No microphone. It didn't need them.",
+"chunk": 2,
+"gap": 0.45
+},
+{
+"say": "It grabbed a few pixels, the little dots that make the picture, and matched them against a giant library of shows, movies and adverts. Like a fingerprint.",
+"chunk": 3,
+"gap": 0.35
+},
+{
+"say": "So they knew what you watched, when, and for how long. Cable, DVDs, even your streaming box.",
+"chunk": 4,
+"gap": 0.4,
+"align": "so they knew what you watched  when  and for how long  cable  dvds  even your streaming box "
+},
+{
+"say": "And if you bought your TV years before this started? They switched it on from far away, over the internet.",
+"chunk": 5,
+"gap": 0.4
+},
+{
+"say": "The government's own court papers say more than ten million TVs were sending up to a hundred billion pieces of data. Every day.",
+"chunk": 6,
+"gap": 0.5,
+"show": "The government's own court papers say more than 10 million TVs were sending up to 100 _ billion pieces of data. Every day.",
+"align": "the government's own court papers say more than ten million tvs were sending up to a hundred billion pieces of data  every day "
+},
+{
+"say": "Why? Money. That data went to other companies, matched with your age, your income, if you're married, if you own your house.",
+"chunk": 7,
+"gap": 0.35
+},
+{
+"say": "So adverts could follow you, from your TV to your phone.",
+"chunk": 7,
+"gap": 0.4
+},
+{
+"say": "Did they warn you? The setting was called Smart Interactivity. The menu said it enables program offers and suggestions. That's it.",
+"chunk": 8,
+"gap": 0.45
+},
+{
+"say": "Then, in February twenty seventeen, they got caught. The American government and New Jersey took them to court.",
+"chunk": 9,
+"gap": 0.35,
+"show": "Then, in February 2017, _ they got caught. The American government and New Jersey took them to court."
+},
+{
+"say": "The punishment? Two point two million dollars. For eleven million TVs, that's twenty cents each.",
+"chunk": 10,
+"gap": 0.55,
+"show": "The punishment? $2.2 _ _ million. _ For 11 million TVs, that's 20 cents each.",
+"align": "the punishment  two point two million dollars  for eleven million tvs  that's twenty cents each "
+},
+{
+"say": "Vizio admitted no wrongdoing, and said it never linked what you watched to your name. But it had to delete old data, and start asking permission.",
+"chunk": 11,
+"gap": 0.4,
+"align": "vizio admitted no wrongdoing  and said it never linked what you watched to your name  but it had to delete old data  and start asking permission "
+},
+{
+"say": "You'd think that killed the idea. No. In twenty twenty four, Walmart bought Vizio for over two billion dollars.",
+"chunk": 12,
+"gap": 0.3,
+"show": "You'd think that killed the idea. No. In 2024, _ _ Walmart bought Vizio for over $2 billion. _",
+"align": "you'd think that killed the idea  no  in twenty twenty four  walmart bought vizio for over two billion dollars "
+},
+{
+"say": "And by then, all of its gross profit came from the side that's mostly adverts. Not the TVs.",
+"chunk": 12,
+"gap": 0.45,
+"align": "and by then  all of its gross profit came from the side that's mostly adverts  not the tvs "
+},
+{
+"say": "And it's not just them. That same year, researchers found Samsung and LG TVs taking snapshots of the screen too. Even when it was only showing a laptop.",
+"chunk": 13,
+"gap": 0.45,
+"align": "and it's not just them  that same year  researchers found samsung and lg tvs taking snapshots of the screen too  even when it was only showing a laptop "
+},
+{
+"say": "You can turn it off. Look in your TV's settings, for anything about viewing data.",
+"chunk": 14,
+"gap": 0.4,
+"align": "you can turn it off  look in your tv's settings  for anything about viewing data "
+},
+{
+"say": "But tonight, when you press play, ask yourself. Who's really watching who?",
+"chunk": 15,
+"gap": 1.2
+}
+]
