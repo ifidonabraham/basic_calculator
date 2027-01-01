@@ -1130,6 +1130,11 @@
    "time": "2026-12-31T20:35:00Z",
    "step": "7 quality gate (xz-backdoor, v4, second try)",
    "error": "Reran voice (20.3 s, clarity ok) and rebuilt; stills still fail: frame 1 is a near-empty brown desk with the stopwatch cut off at the top, door model is a flat orange slab, conveyor shot (17-18 s) is toy-like with the red package cut off, length 20 s is under the 22-27 s test. Not rendered or posted. To resume: rebuild shots 1, 8 and the door in tools/v4/xz-backdoor.js, add ~3 s of script, rerun voice.py, then film.py render. Consider taking the webcam coffee-pot idea instead."
+  },
+  {
+   "time": "2027-01-01T07:10:00Z",
+   "step": "7b escalation (v4-dieselgate)",
+   "error": "Facts (FACTS.md), 263-word script, cast done; Chatterbox voice running in /tmp/w (slow, ~10 min per line). Scene foundation in tools/v4/parts/dg1.js (shots 0-1 only) judged toy-like: blocky car, no visible hose/smoke. tools/v4/tl_dieselgate.js is a FAKE estimated timeline until voice3 overwrites it. Handed to an opus sub-agent."
   }
  ],
  "ready": [],

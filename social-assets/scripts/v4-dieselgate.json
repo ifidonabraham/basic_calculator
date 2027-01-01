@@ -1,24 +1,66 @@
 [
-{"say": "This car knew when it was being tested. And only then, it behaved.", "chunk": 0},
-{"say": "Here's the rule. A diesel engine makes a polluting gas called nitrogen oxide, so the law sets a limit.", "chunk": 1},
-{"say": "Every new car proves it passes in a lab, on rollers, with a tube on the exhaust.", "chunk": 1},
-{"say": "Volkswagen's diesels passed. Every time.", "chunk": 2},
-{"say": "Then a European non-profit wanted proof that clean diesels were clean on real roads too.", "chunk": 3},
-{"say": "So it paid a small team at West Virginia University about seventy thousand dollars.", "chunk": 3},
-{"say": "They put a measuring box, the size of a picnic cooler, in the trunk of a Volkswagen. And they drove. Around California, and all the way up to Seattle.", "chunk": 4},
-{"say": "The lab said clean. The road said something else. Up to thirty five times over the limit.", "chunk": 5},
-{"say": "The lead researcher said a scientist starts by doubting his own results. So they ran it again. Same numbers.", "chunk": 6},
-{"say": "So how can one car pass in a lab, and fail on the road?", "chunk": 7},
-{"say": "Regulators asked Volkswagen. Volkswagen blamed technical problems, and recalled cars. It didn't fix it.", "chunk": 8},
-{"say": "In July twenty fifteen, regulators said no more new diesels until they got real answers.", "chunk": 8},
-{"say": "And in early September, a Volkswagen supervisor finally admitted it.", "chunk": 9},
-{"say": "The software was watching. The steering wheel. The speed. How long the engine had run.", "chunk": 10},
-{"say": "On a test, those signs all match. So the pollution controls switched on. On the road, they switched off.", "chunk": 10},
-{"say": "On the eighteenth of September, twenty fifteen, America's environmental agency went public.", "chunk": 11},
-{"say": "Five days later, the boss, Martin Winterkorn, resigned. He said he knew of no wrongdoing on his part.", "chunk": 11},
-{"say": "Volkswagen said about eleven million cars around the world had the software.", "chunk": 12},
-{"say": "In America alone, the bill passed twenty five billion dollars.", "chunk": 12},
-{"say": "A manager named Oliver Schmidt got seven years in prison. In court he said, I made bad decisions, and I'm sorry.", "chunk": 13},
-{"say": "A seventy thousand dollar road trip.", "chunk": 14},
-{"say": "So if a machine behaves only when it's tested, how would you ever know what it does when nobody is watching?", "chunk": 15}
+{
+"say": "This car knew when it was being tested. And only then, it behaved.",
+"chunk": 0
+},
+{
+"say": "Here's the rule. A diesel engine makes a polluting gas, so the law sets a limit.",
+"chunk": 1
+},
+{
+"say": "Every new car is tested in a lab, on rollers, with a tube on the exhaust.",
+"chunk": 1
+},
+{
+"say": "Volkswagen's diesels passed. Every time.",
+"chunk": 2
+},
+{
+"say": "Then a European non-profit paid a team at West Virginia University about seventy thousand dollars, to check clean diesels on real roads.",
+"chunk": 3
+},
+{
+"say": "They put a measuring box, the size of a picnic cooler, in a Volkswagen's trunk. And they drove. Around California, and up to Seattle.",
+"chunk": 4
+},
+{
+"say": "The lab said clean. The road said up to thirty five times over the limit.",
+"chunk": 5
+},
+{
+"say": "The lead researcher said a scientist starts by doubting his own results. So they ran it again. Same numbers.",
+"chunk": 6
+},
+{
+"say": "So how can one car pass in a lab, and fail on the road?",
+"chunk": 7
+},
+{
+"say": "Regulators asked Volkswagen. Volkswagen blamed technical problems, and recalled cars. It didn't fix it.",
+"chunk": 8
+},
+{
+"say": "In early September twenty fifteen, a Volkswagen supervisor finally admitted it.",
+"chunk": 9
+},
+{
+"say": "The software watched the steering wheel, the speed, how long the engine had run. On a test, those all match. So the pollution controls switched on. On the road, they switched off.",
+"chunk": 10
+},
+{
+"say": "Days after it went public, the boss, Martin Winterkorn, resigned.",
+"chunk": 11
+},
+{
+"say": "Volkswagen said eleven million cars around the world had the software. In America alone, the bill passed twenty five billion dollars.",
+"chunk": 12
+},
+{
+"say": "A manager named Oliver Schmidt got seven years in prison.",
+"chunk": 13
+},
+{
+"say": "So if a machine behaves only when it's tested, how would you ever know what it does when nobody is watching?",
+"chunk": 14
+}
 ]
