@@ -1,5 +1,6 @@
 {
- "eng": {"sex":"male","race":{"asian":0.5,"caucasian":0.5},"age":34,"skin":"young_asian_male","hair":"culturalibre_hair_05","outfit":"male_casualsuit05","outfitSolid":1,"outfitColor":"#3a6f8f"},
- "mnt": {"sex":"male","race":{"caucasian":1},"age":52,"skin":"middleage_caucasian_male","hair":"short02","outfit":"male_casualsuit01","eyes":"blue","outfitSolid":1,"outfitColor":"#8a6a4a"},
- "new": {"sex":"female","race":{"african":0.6,"asian":0.4},"age":29,"skin":"young_african_female","hair":"ponytail01","outfit":"toigo_female_suit"}
+ "eng": {"sex":"male","race":{"caucasian":1},"age":36,"skin":"young_caucasian_male","hair":"short04","outfit":"male_casualsuit04","outfitSolid":1,"outfitColor":"#2f6a78","eyes":"blue","eyebrows":"eyebrow006"},
+ "hlp": {"sex":"male","race":{"caucasian":0.6,"african":0.4},"age":30,"skin":"young_caucasian_male2","hair":"short02","outfit":"male_casualsuit02","outfitSolid":1,"outfitColor":"#b5622c","eyes":"brown"},
+ "d1": {"sex":"female","race":{"african":1},"age":31,"skin":"young_african_female","hair":"braid01","outfit":"female_casualsuit02","outfitSolid":1,"outfitColor":"#d9a62e"},
+ "d2": {"sex":"male","race":{"caucasian":1},"age":56,"skin":"middleage_caucasian_male","hair":"short01","outfit":"male_casualsuit01","eyes":"blue","outfitSolid":1,"outfitColor":"#4f7d5a"}
 }
