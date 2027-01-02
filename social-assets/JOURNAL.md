@@ -1,4 +1,33 @@
 # Account journal (daily review, newest first)
+## 2027-01-02: Dieselgate reached 19,159 views
+Read about 04:40 UTC. Followers **43** (34 yesterday). All posts: `metrics/2027-01-02.csv`.
+
+| Post | Age | Views | Reach | Avg watch | Share of length | Skipped in 3 s | Likes | Comments | Shares | Saves |
+|---|---|---|---|---|---|---|---|---|---|---|
+| v4-dieselgate (108.7 s) | **20 h** | **19,159** | 14,350 | **68.3 s** | 63% | **14%** | 597 | 9 | 21 | 35 |
+| v4-great-seal (109.4 s) | **20 h** | 159 | 136 | 29.5 s | 27% | 21% | 4 | 0 | 0 | 1 |
+| v4-mood-test (28.5 s) | 26 h | 1,340 | 1,071 | 12.8 s | 45% | 21% | 9 | 2 | 0 | 4 |
+| v4-xz-backdoor (23.8 s) | 27 h | 1,421 | 1,003 | 11.6 s | 49% | 36% | 25 | 0 | 0 | 2 |
+| v4-faceid (22.2 s) | 27 h | 172 | 129 | 10.5 s | 47% | 26% | 3 | 0 | 0 | 0 |
+| v3-y2k (28.8 s) | 46 h | 1,454 | 1,041 | 14.0 s | 48% | 32% | 8 | 0 | 1 | 0 |
+| v3-recaptcha, v3-faceid | 39-42 h | 139, 159 | | 11.8, 9.1 s | 48%, 39% | 35%, 29% | 0 | 0 | 0 | 0 |
+| All 20 3D posts over 24 h old | | median 160 | | median 11.9 s | | median 33% | | | | |
+
+Account views on 1 Jan: **19,937** so far (19,907 from non-followers), against 2,834 on 31 Dec and 1,505 on 30 Dec. Instagram's day seems to end at 08:00 UTC, so the 1 Jan total may still rise. Nearly all of it is one video.
+- **Best: Dieselgate.** About 13 times our previous best (1,454). It is 20 h old, but 19,159 views is not a handful. First 3 s: a blue car on test rollers, a yellow hose whips onto the exhaust, orange gas pours out; then the same car from the front under a board reading 2.7x, which falls to a green PASS as the voice says "it behaved". **You watch the machine cheat before you know why.** The same blue car is in almost every shot to the end, and nobody needs any background to follow it.
+- **Weakest full story: Great Seal**, 159 views. First 3 s: three stiff figures hold a wooden eagle, nearly still, then a dive into a metal disc, then a snowy "Moscow 1945" sign. Nothing visibly goes wrong, and you must know what an ambassador's seal is. It still held people 29.5 s, far above our old 12 s.
+- **These two are close to a fair pair:** posted 22 minutes apart, same look, same voice, same length. So hour, length, style and voice do not explain the gap. What differs: story, opening, and luck. My reading: a product people own, a famous company, a visible cheat and real punishment beat a 1945 spy story. Medium-low confidence: one pair.
+- **Last experiment (full story, 55 s or more): worked on both posts, provisional at 20 h.** 68.3 s and 29.5 s watched, against a line of 12 s and an old best of 17.4 s. Keep the length. It did not guarantee reach.
+- **Wrongdoing beats "how it works", mostly.** Among the last six short posts, the three where something went wrong or was hidden got 1,340-1,454 views; the three explainers 139-172. Exceptions: tap-to-pay (an explainer, 1,427), and CrowdStrike, Ariane, moth and Great Seal (trouble stories, 118-169). So the subject must also be a thing viewers own or use.
+- Short-film test, final at 24 h+: median watch 11.7 s on six posts. For the record only.
+- **Comments (11, two of them look like replies from our side).** People argue about whether pollution rules are good, and one man said a car cannot know it is being tested; he already has a good sourced answer. No questions and no topic requests, so nothing to reply to. Lesson: show the source earlier in the film when the claim sounds impossible.
+- Recommendation: over 99% of views are from strangers, so no sign of an eligibility block.
+- **Vizio:** the old post (18125083646104553) is no longer in the data, so it looks deleted and the repost can go first. The posting run must still do its own check.
+- **The open question: the look.** Our one runaway hit is in the drawn 3D look (v4) that was retired on 1 Jan when it had about 2,200 views. No v5 film has a fair number yet. I have not changed Abraham's decision; I have asked him. Until he answers, v5 stays.
+- **Experiment today: the machine gives itself away.** In every NEW v5 film, the first 3 seconds show the product itself (not a stock actor reacting) doing the hidden thing, with one readout that visibly flips on the key word, as in Dieselgate (2.7x -> PASS). The same object comes back through the whole film, including the last shot. Log `"opening": "machine"`. The three finished films (Vizio, batterygate, cuckoo) go out unchanged and are the comparison; they open on people or coins (log `"opening": "other"`). Judge at 24 h: skip rate 20% or less, average watch 30 s or more; then views. Not proof, as the stories differ too.
+- Ideas: five new checked stories of this kind are in FACTS.md, and IDEAS.md is reordered.
+- No craft reading today (done 30 and 31 Dec, and on length 1 Jan); next around 4 Jan.
+
 ## 2027-01-01: Y2K broke out, and the new v4 look starts well
 Read about 04:40 UTC. Followers 34, no change. All posts: `metrics/2027-01-01.csv`.
 

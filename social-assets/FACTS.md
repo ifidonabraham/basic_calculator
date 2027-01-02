@@ -241,3 +241,56 @@ Written by the daily review. Every line below was read on the page linked, on th
 - Walmart completed the purchase on 3 December 2024 for about $2.3 billion; its release says Platform+, "largely" advertising, "now accounts for all the company's gross profit". (Walmart)
 - 2024 study (UCL, UC Davis, Madrid): Samsung and LG TVs took snapshots, also of a laptop or console on HDMI; on by default; it stopped after opting out (UCL); Netflix-type apps were not captured.
 - Links: https://www.ftc.gov/system/files/documents/cases/170206_vizio_2017.02.06_complaint.pdf · https://www.pbs.org/newshour/nation/vizio-tracked-sold-user-data-millions-smart-tvs-ftc-says · https://corporate.walmart.com/news/2024/12/03/walmart-completes-acquisition-of-vizio · https://www.ucl.ac.uk/news/2024/nov/smart-tv-tracking-raises-privacy-concerns/ · https://www.ucdavis.edu/news/your-smart-tv-watching-what-you-watch
+
+## GM, OnStar and Smart Driver (checked 2027-01-02)
+- The US regulator (FTC) alleged that GM collected, used and sold precise location and driving behaviour data from millions of vehicles without proper consent, after a "misleading enrollment process" for OnStar and Smart Driver. (FTC)
+- How often: "sometimes as often as every three seconds" (FTC chair Lina Khan, in TechCrunch and Fortune).
+- What: hard braking, late-night driving, speeding (TechCrunch, citing the New York Times); also acceleration and trip length. (Fortune)
+- Who got it: the data companies LexisNexis and Verisk. (Fortune, GM statement in TechCrunch) Drivers then saw insurance go up, and in some cases lost cover, according to the FTC. (Fortune)
+- Smart Driver was sold as a way to drive more safely. Some users said they did not know they had been signed up. (TechCrunch)
+- Exposed by the New York Times in March 2024; GM ended Smart Driver in 2024 and says it stopped selling to both companies. (TechCrunch, Fortune)
+- FTC order proposed January 2025, final 14 January 2026: five-year ban on giving this data to consumer reporting agencies; for 20 years it needs clear consent. (FTC)
+- "But...": GM says the order matches steps it had already taken. (TechCrunch)
+- Avoid: any fine (none reported), a number of drivers, any named driver, "GM admitted", today's GM cars.
+- Links: https://ftc.gov/news-events/news/press-releases/2026/01/ftc-finalizes-order-settling-allegations-gm-onstar-collected-sold-geolocation-data-without-consumers · https://techcrunch.com/2025/01/17/gm-banned-from-sharing-driving-and-location-data-with-insurance-companies · https://fortune.com/2025/01/17/general-motors-ftc-settlement-gm-caught-sellling-driver-data-insurers/
+
+## Newag trains, Poland (checked 2027-01-02)
+- **Newag denies all of it and is suing the hackers and the workshop.** It says it never put such a thing in its software and calls it "slander from our competition". (Railway Technology) Every line about the lock is the hackers' analysis: say "the hackers say", and give the denial in the film.
+- 2022: Impuls trains of a Polish regional railway (Koleje Dolnoslaskie) would not start after service at an independent workshop, SPS. Diagnostics showed no fault. (Kaspersky, iFixit)
+- SPS brought in three friendly hackers, Dragon Sector; one is Michal Kowalczyk. (iFixit) They spent several months on the code. (Kaspersky)
+- They say the code locked a train that stood still for a number of days, at first ten, and checked by GPS whether it was at a rival workshop. Newag's own workshops were listed too, but there the lock did not trigger. (iFixit, Kaspersky)
+- They say pressing a set of keys in the driver's cabin unlocked it. (Kaspersky)
+- They examined 30 trains and say 24 had some hidden lock. (Kaspersky)
+- They presented it at a congress in late December 2023. (Kaspersky) By July 2025 Newag had two court cases, together over $3 million. (iFixit)
+- Avoid: how the cases ended (not found; search first), which keys, "proved", the number of trains stuck (sources differ), which lock was on which train.
+- Links: https://www.kaspersky.com/blog/train-hack-37c3-talk/50321/ · https://www.ifixit.com/News/112008/polish-train-maker-is-suing-the-hackers-who-exposed-its-anti-repair-tricks · https://www.railway-technology.com/news/the-story-of-the-great-polish-train-hack/
+
+## HP printers and other makers' ink (checked 2027-01-02)
+- September 2016: some OfficeJet printers began refusing ink that was not HP's. Many owners saw a message that the cartridge was damaged, "when this was not the case". (ACCC, Australia)
+- An update made the printer check the cartridge's chip, and cartridges that used to work stopped. (HP blog)
+- Buyers were not told at the shop or when they downloaded the update. (ACCC)
+- HP's reason: protection from counterfeit ink and cloned chips. Apology, 28 September 2016: "We should have done a better job of communicating". It offered an optional update that removed the check. (HP blog)
+- Australia, 2018: HP admitted it had likely breached consumer law; $50 to each affected customer, more than 2,000 likely. (ACCC)
+- Italy, December 2020: fine of 10 million euros. (AGCM)
+- Avoid: what HP printers do today (not confirmed), the 2022 European and 2018 US settlements (pages did not open), "all HP printers".
+- Links: https://www.accc.gov.au/media-release/hp-to-compensate-printer-customers · https://en.agcm.it/en/media/press-releases/2020/12/PS11144 · https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html
+
+## Sony BMG music CDs (checked 2027-01-02)
+- 2005: some Sony BMG music CDs put copy-protection software on Windows computers and hid it. Any file whose name began with "$sys$" became invisible. (MIT Technology Review) "Windows" is from general knowledge: confirm before saying it.
+- Mark Russinovich found it on his own PC and published it on 31 October 2005. John Guarino, a computer repairman in Manhattan, had found the hidden files a month earlier. (Technology Review)
+- The software contacted Sony BMG when a protected CD was played. (Technology Review, Wikipedia)
+- Sony BMG's Thomas Hesse on the radio: "Most people, I think, don't even know what a rootkit is, so why should they care about it?" (Technology Review)
+- By 10 November a virus was using the hiding place. (Wikipedia) The first removal tool only made the files visible. (Wikipedia)
+- 11 November: Sony stopped making those CDs; then an exchange programme. (Technology Review) About 2 million discs had the hiding software (XCP), 52 titles. (Wikipedia)
+- January 2007: FTC settlement, up to $150 for damage caused by trying to remove it. (Wikipedia)
+- Avoid: 22 million as the number with the hidden software (that adds a second program), how many computers (estimates vary).
+- Links: https://www.technologyreview.com/2006/05/01/229261/inside-the-spyware-scandal/ · https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal
+
+## Cummins engines in Ram trucks (checked 2027-01-02)
+- US and California alleged that about 630,000 Ram 2500 and 3500 diesel pickups, model years 2013-2019, had software that ran full pollution controls in the test and cut them in other normal driving. (EPA, DOJ)
+- About 330,000 more (2019-2023) had software features that were not disclosed. (EPA)
+- The EPA found it in 2018 in its own lab, after warning in 2015 that it would add special tests. (EPA, DOJ)
+- January 2024: $1.675 billion penalty, the largest ever under the US Clean Air Act; about $2 billion in total. Free software repair for 2013-2019 trucks. (EPA, DOJ)
+- Cummins "has maintained it has not done anything wrong". (CBS) Always say so.
+- Avoid: how much extra pollution (not found), blaming Ram: the engine maker was the one charged.
+- Links: https://epa.gov/enforcement/2024-cummins-inc-vehicle-emission-control-violations-settlement · https://www.justice.gov/opa/pr/united-states-and-california-announce-diesel-engine-manufacturer-cummins-inc-agrees-pay · https://www.cbsnews.com/news/cummins-ram-recall-2-billion-emissions-settlement
