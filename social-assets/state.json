@@ -1,1234 +1,1240 @@
 {
-  "next": 446,
-  "posted": [
-    {
-      "idx": 98,
-      "title": "Phishing attacks: Myth vs Reality",
-      "media_id": "18108402056569673",
-      "posted_at": "2026-11-20T20:11:00Z"
-    },
-    {
-      "idx": 0,
-      "title": "Firewalls: 2005 vs Today",
-      "media_id": "18142291159725243",
-      "posted_at": "2026-11-20T20:42:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 1,
-      "title": "Git and version control: 2005 vs Today",
-      "media_id": "18179879080445689",
-      "posted_at": "2026-11-21T06:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 2,
-      "title": "HTML and CSS evolution: 2005 vs Today",
-      "media_id": "17869101846675693",
-      "posted_at": "2026-11-21T10:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 3,
-      "title": "Networking basics (TCP/IP): 2005 vs Today",
-      "media_id": "17945215416099443",
-      "posted_at": "2026-11-21T13:15:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 4,
-      "title": "Relational databases and SQL: 2005 vs Today",
-      "media_id": "17997626712062071",
-      "posted_at": "2026-11-21T19:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 5,
-      "title": "Machine learning basics: 2005 vs Today",
-      "media_id": "17998174292841477",
-      "posted_at": "2026-11-22T06:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 6,
-      "title": "CS degree vs bootcamp: 2005 vs Today",
-      "media_id": "18124041658740102",
-      "posted_at": "2026-11-22T10:16:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 7,
-      "title": "What Is Firewalls — Explained Twice (Beginner + Technical)",
-      "media_id": "17914837041580212",
-      "posted_at": "2026-11-22T13:13:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 8,
-      "title": "What Is Git? Explained Twice",
-      "media_id": "18167456170494274",
-      "posted_at": "2026-11-22T17:14:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 9,
-      "title": "What Is HTML and CSS? Explained Twice",
-      "media_id": "18105217574544365",
-      "posted_at": "2026-11-22T19:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 10,
-      "title": "What Is TCP/IP? Explained Twice",
-      "media_id": "18043356191839847",
-      "posted_at": "2026-11-23T06:13:56Z",
-      "type": "reel"
-    },
-    {
-      "idx": 11,
-      "title": "What Is a Relational Database? Explained Twice",
-      "media_id": "18198047137399637",
-      "posted_at": "2026-11-23T10:15:01Z",
-      "type": "reel"
-    },
-    {
-      "idx": 12,
-      "title": "What Is Machine Learning? Explained Twice",
-      "media_id": "18003141813031342",
-      "posted_at": "2026-11-23T13:14:19Z",
-      "type": "reel"
-    },
-    {
-      "idx": 13,
-      "title": "CS Degree vs Bootcamp: Explained Twice",
-      "media_id": "18172762414477839",
-      "posted_at": "2026-11-23T17:14:39Z",
-      "type": "reel"
-    },
-    {
-      "idx": 14,
-      "title": "Firewalls: Myth vs Reality",
-      "media_id": "18099872456128029",
-      "posted_at": "2026-11-23T19:15:18Z",
-      "type": "reel"
-    },
-    {
-      "idx": 15,
-      "title": "Git and version control: Myth vs Reality",
-      "media_id": "18496380145109518",
-      "posted_at": "2026-11-24T06:14:18Z",
-      "type": "reel"
-    },
-    {
-      "idx": 16,
-      "title": "HTML and CSS evolution: Myth vs Reality",
-      "media_id": "18123025289285132",
-      "posted_at": "2026-11-24T10:14:20Z",
-      "type": "reel"
-    },
-    {
-      "idx": 17,
-      "title": "Networking basics (TCP/IP): Myth vs Reality",
-      "media_id": "18041146670847766",
-      "posted_at": "2026-11-24T17:14:18Z",
-      "type": "reel"
-    },
-    {
-      "idx": 18,
-      "title": "Relational databases and SQL: Myth vs Reality",
-      "media_id": "18193133950414083",
-      "posted_at": "2026-11-25T06:14:33Z",
-      "type": "reel"
-    },
-    {
-      "idx": 19,
-      "title": "Machine learning basics: Myth vs Reality",
-      "media_id": "18645308344046829",
-      "posted_at": "2026-11-25T10:14:38Z",
-      "type": "reel"
-    },
-    {
-      "idx": 20,
-      "title": "CS degree vs bootcamp: Myth vs Reality",
-      "media_id": "17956122033046982",
-      "posted_at": "2026-11-25T13:14:57Z",
-      "type": "reel"
-    },
-    {
-      "idx": 21,
-      "title": "Firewalls in 5 Minutes: What You Actually Need to Know",
-      "media_id": "17982605063922715",
-      "posted_at": "2026-11-25T17:13:55Z",
-      "type": "reel"
-    },
-    {
-      "idx": 22,
-      "title": "Git and version control in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18122179424060162",
-      "posted_at": "2026-11-25T19:15:11Z",
-      "type": "reel"
-    },
-    {
-      "idx": 23,
-      "title": "HTML and CSS evolution in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18577142503078237",
-      "posted_at": "2026-11-29T06:14:44Z",
-      "type": "reel"
-    },
-    {
-      "idx": 24,
-      "title": "Networking basics (TCP/IP) in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18102073286208173",
-      "posted_at": "2026-11-29T10:13:54Z",
-      "type": "reel"
-    },
-    {
-      "idx": 25,
-      "title": "Relational databases and SQL in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18127812520936152",
-      "posted_at": "2026-11-29T13:14:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 26,
-      "title": "Machine learning basics in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18126181957993596",
-      "posted_at": "2026-11-29T17:13:42Z",
-      "type": "reel"
-    },
-    {
-      "idx": 27,
-      "title": "CS degree vs bootcamp in 5 Minutes: What You Actually Need to Know",
-      "media_id": "17949857052086253",
-      "posted_at": "2026-11-29T19:13:39Z",
-      "type": "reel"
-    },
-    {
-      "idx": 28,
-      "title": "Where Firewalls Actually Show Up in Real Tech Jobs",
-      "media_id": "18106991642412148",
-      "posted_at": "2026-11-30T06:14:33Z",
-      "type": "reel"
-    },
-    {
-      "idx": 29,
-      "title": "Where Git Actually Shows Up in Real Tech Jobs",
-      "media_id": "17921634573548767",
-      "posted_at": "2026-11-30T10:15:47Z",
-      "type": "reel"
-    },
-    {
-      "idx": 30,
-      "title": "Where HTML and CSS evolution Actually Shows Up in Real Tech Jobs",
-      "media_id": "18114131165246418",
-      "posted_at": "2026-11-30T13:14:31Z",
-      "type": "reel"
-    },
-    {
-      "idx": 31,
-      "title": "Where Networking Basics (TCP/IP) Shows Up in Real Tech Jobs",
-      "media_id": "18103661657405473",
-      "posted_at": "2026-11-30T17:14:44Z",
-      "type": "reel"
-    },
-    {
-      "idx": 32,
-      "title": "Where SQL Shows Up in Real Tech Jobs",
-      "media_id": "18659557666018902",
-      "posted_at": "2026-11-30T19:14:12Z",
-      "type": "reel"
-    },
-    {
-      "idx": 33,
-      "title": "Where Machine Learning Basics Actually Shows Up in Real Tech Jobs",
-      "media_id": "18118580429028087",
-      "posted_at": "2026-12-01T06:14:51Z",
-      "type": "reel"
-    },
-    {
-      "idx": 34,
-      "title": "Where CS Degree vs Bootcamp Shows Up in Real Tech Jobs",
-      "media_id": "18121717538046263",
-      "posted_at": "2026-12-01T10:14:52Z",
-      "type": "reel"
-    },
-    {
-      "idx": 35,
-      "title": "The Research Behind Firewalls: What's Actually Changed",
-      "media_id": "17998129314028996",
-      "posted_at": "2026-12-01T13:14:46Z",
-      "type": "reel"
-    },
-    {
-      "idx": 36,
-      "title": "The Research Behind Git: What's Actually Changed",
-      "media_id": "18091254911705587",
-      "posted_at": "2026-12-01T17:14:55Z",
-      "type": "reel"
-    },
-    {
-      "idx": 37,
-      "title": "The Research Behind HTML and CSS evolution: What's Actually Changed",
-      "media_id": "18120208223101271",
-      "posted_at": "2026-12-01T19:14:14Z",
-      "type": "reel"
-    },
-    {
-      "idx": 38,
-      "title": "The Research Behind TCP/IP: What's Actually Changed",
-      "media_id": "17935603020162803",
-      "posted_at": "2026-12-02T06:14:52Z",
-      "type": "reel"
-    },
-    {
-      "idx": 39,
-      "title": "The Research Behind Relational Databases and SQL: What's Actually Changed",
-      "media_id": "17918617011593120",
-      "posted_at": "2026-12-02T10:14:51Z",
-      "type": "reel"
-    },
-    {
-      "idx": 40,
-      "title": "The Research Behind Machine learning basics: What's Actually Changed",
-      "media_id": "17989141101102560",
-      "posted_at": "2026-12-02T13:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 41,
-      "title": "The Research Behind CS degree vs bootcamp: What's Actually Changed",
-      "media_id": "18035508539879145",
-      "posted_at": "2026-12-02T17:14:57Z",
-      "type": "reel"
-    },
-    {
-      "idx": 42,
-      "title": "Antivirus software: 2005 vs Today",
-      "media_id": "18104776631553124",
-      "posted_at": "2026-12-02T19:14:36Z",
-      "type": "reel"
-    },
-    {
-      "idx": 43,
-      "title": "Object-oriented programming: 2005 vs Today",
-      "media_id": "18070440596528935",
-      "posted_at": "2026-12-03T06:14:29Z",
-      "type": "reel"
-    },
-    {
-      "idx": 44,
-      "title": "JavaScript frameworks: 2005 vs Today",
-      "media_id": "18145244728627005",
-      "posted_at": "2026-12-03T10:14:49Z",
-      "type": "reel"
-    },
-    {
-      "idx": 45,
-      "title": "DNS: 2005 vs Today",
-      "media_id": "18110277275531069",
-      "posted_at": "2026-12-03T13:14:35Z",
-      "type": "reel"
-    },
-    {
-      "idx": 46,
-      "title": "NoSQL databases: 2005 vs Today",
-      "media_id": "18003995586018940",
-      "posted_at": "2026-12-03T17:14:56Z",
-      "type": "reel"
-    },
-    {
-      "idx": 47,
-      "title": "Deep learning and neural networks: 2005 vs Today",
-      "media_id": "17918756709373948",
-      "posted_at": "2026-12-03T19:15:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 48,
-      "title": "Self-taught programming paths: 2005 vs Today",
-      "media_id": "18131865085982634",
-      "posted_at": "2026-12-04T06:15:13Z",
-      "type": "reel"
-    },
-    {
-      "idx": 49,
-      "title": "What Is Antivirus? Explained Twice",
-      "media_id": "17997519114023969",
-      "posted_at": "2026-12-04T10:14:16Z",
-      "type": "reel"
-    },
-    {
-      "idx": 50,
-      "title": "What Is Object-oriented programming — Explained Twice (Beginner + Technical)",
-      "media_id": "17974440489191594",
-      "posted_at": "2026-12-04T13:14:52Z",
-      "type": "reel"
-    },
-    {
-      "idx": 51,
-      "title": "What Is JavaScript framework history (jQuery to React) — Explained Twice (Beginner + Technical)",
-      "media_id": "18140727344497327",
-      "posted_at": "2026-12-06T21:13:44Z",
-      "type": "reel"
-    },
-    {
-      "idx": 52,
-      "title": "What Is DNS — Explained Twice (Beginner + Technical)",
-      "media_id": "18648406177009167",
-      "posted_at": "2026-12-07T06:18:38Z",
-      "type": "reel"
-    },
-    {
-      "idx": 53,
-      "title": "What Is NoSQL databases — Explained Twice (Beginner + Technical)",
-      "media_id": "18142820131710965",
-      "posted_at": "2026-12-07T10:19:42Z",
-      "type": "reel"
-    },
-    {
-      "idx": 54,
-      "title": "What Is Deep learning and neural networks — Explained Twice (Beginner + Technical)",
-      "media_id": "17960162259326408",
-      "posted_at": "2026-12-07T13:19:49Z",
-      "type": "reel"
-    },
-    {
-      "idx": 90,
-      "title": "Reading technical papers: 2005 vs Today",
-      "media_id": "18100867811445325",
-      "posted_at": "2026-12-07T17:19:47Z",
-      "type": "reel"
-    },
-    {
-      "idx": 140,
-      "title": "Ransomware: Myth vs Reality",
-      "media_id": "18123621077087814",
-      "posted_at": "2026-12-07T19:18:52Z",
-      "type": "reel"
-    },
-    {
-      "idx": 106,
-      "title": "Functional programming in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18067550738552749",
-      "posted_at": "2026-12-08T06:16:48Z",
-      "type": "reel"
-    },
-    {
-      "idx": 114,
-      "title": "Where Responsive design Actually Shows Up in Real Tech Jobs",
-      "media_id": "17879494875586962",
-      "posted_at": "2026-12-08T13:20:21Z",
-      "type": "reel"
-    },
-    {
-      "idx": 122,
-      "title": "The Research Behind Virtualization: What's Actually Changed",
-      "media_id": "18125645255319483",
-      "posted_at": "2026-12-08T17:24:05Z",
-      "type": "reel"
-    },
-    {
-      "idx": 95,
-      "title": "What Is Data warehousing — Explained Twice (Beginner + Technical)",
-      "media_id": "18133501913492315",
-      "posted_at": "2026-12-08T19:18:28Z",
-      "type": "reel"
-    },
-    {
-      "idx": 89,
-      "title": "Large language models (LLMs): 2005 vs Today",
-      "media_id": "17999294619080516",
-      "posted_at": "2026-12-09T06:18:36Z",
-      "type": "reel"
-    },
-    {
-      "idx": 146,
-      "title": "Tech certifications (CompTIA, AWS, etc.): Myth vs Reality",
-      "media_id": "18138122566794809",
-      "posted_at": "2026-12-09T10:19:54Z",
-      "type": "reel"
-    },
-    {
-      "idx": 189,
-      "title": "Zero-day exploits in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18082106366443210",
-      "posted_at": "2026-12-09T13:17:51Z",
-      "type": "reel"
-    },
-    {
-      "idx": 155,
-      "title": "Where Design patterns Actually Shows Up in Real Tech Jobs",
-      "media_id": "17992823384908182",
-      "posted_at": "2026-12-09T17:20:50Z",
-      "type": "reel"
-    },
-    {
-      "idx": 163,
-      "title": "The Research Behind Progressive Web Apps: What's Actually Changed",
-      "media_id": "18082453115758913",
-      "posted_at": "2026-12-09T19:20:38Z",
-      "type": "reel"
-    },
-    {
-      "idx": 136,
-      "title": "What Is Cloud computing (IaaS/PaaS/SaaS) — Explained Twice (Beginner + Technical)",
-      "media_id": "18022236575747705",
-      "posted_at": "2026-12-10T06:18:12Z",
-      "type": "reel"
-    },
-    {
-      "idx": 130,
-      "title": "Big data (Hadoop/Spark): 2005 vs Today",
-      "media_id": "18119812127581409",
-      "posted_at": "2026-12-10T10:19:43Z",
-      "type": "reel"
-    },
-    {
-      "idx": 145,
-      "title": "Prompt engineering: Myth vs Reality",
-      "media_id": "18116672804272822",
-      "posted_at": "2026-12-11T06:19:55Z",
-      "type": "reel"
-    },
-    {
-      "idx": 195,
-      "title": "Building a developer portfolio in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18149315056595567",
-      "posted_at": "2026-12-11T10:17:32Z",
-      "type": "reel"
-    },
-    {
-      "idx": 238,
-      "title": "Where Multi-factor authentication Actually Shows Up in Real Tech Jobs",
-      "media_id": "18404034646162944",
-      "posted_at": "2026-12-11T17:19:14Z",
-      "type": "reel"
-    },
-    {
-      "idx": 204,
-      "title": "The Research Behind Unit testing and TDD: What's Actually Changed",
-      "media_id": "17909627385683626",
-      "posted_at": "2026-12-12T06:18:47Z",
-      "type": "reel"
-    },
-    {
-      "idx": 177,
-      "title": "What Is Static site generators — Explained Twice (Beginner + Technical)",
-      "media_id": "18138307352506920",
-      "posted_at": "2026-12-13T06:19:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 171,
-      "title": "Data centers: 2005 vs Today",
-      "media_id": "18136938940808620",
-      "posted_at": "2026-12-13T10:19:01Z",
-      "type": "reel"
-    },
-    {
-      "idx": 186,
-      "title": "ETL pipelines: Myth vs Reality",
-      "media_id": "18130197167303084",
-      "posted_at": "2026-12-13T13:20:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 194,
-      "title": "Generative AI (images, video) in 5 Minutes: What You Actually Need to Know",
-      "media_id": "17894221635468624",
-      "posted_at": "2026-12-13T17:18:15Z",
-      "type": "reel"
-    },
-    {
-      "idx": 244,
-      "title": "Where Open source as a learning tool Actually Shows Up in Real Tech Jobs",
-      "media_id": "17978788578187002",
-      "posted_at": "2026-12-13T19:19:31Z",
-      "type": "reel"
-    },
-    {
-      "idx": 287,
-      "title": "The Research Behind VPNs: What's Actually Changed",
-      "media_id": "17946545331100199",
-      "posted_at": "2026-12-14T07:36:03Z",
-      "type": "reel"
-    },
-    {
-      "idx": 218,
-      "title": "What Is Agile and Scrum — Explained Twice (Beginner + Technical)",
-      "media_id": "17888197575526696",
-      "posted_at": "2026-12-14T10:19:39Z",
-      "type": "reel"
-    },
-    {
-      "idx": 212,
-      "title": "Server-side vs client-side rendering: 2005 vs Today",
-      "media_id": "18112285451629486",
-      "posted_at": "2026-12-14T13:18:48Z",
-      "type": "reel"
-    },
-    {
-      "idx": 227,
-      "title": "Help desk and ticketing systems: Myth vs Reality",
-      "media_id": "18614823424068126",
-      "posted_at": "2026-12-14T17:19:25Z",
-      "type": "reel"
-    },
-    {
-      "idx": 235,
-      "title": "Data visualization in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18003468891045505",
-      "posted_at": "2026-12-14T19:20:15Z",
-      "type": "reel"
-    },
-    {
-      "idx": 243,
-      "title": "Where Computer vision Actually Shows Up in Real Tech Jobs",
-      "media_id": "18136661311761437",
-      "posted_at": "2026-12-15T06:19:42Z",
-      "type": "reel"
-    },
-    {
-      "idx": 293,
-      "title": "The Research Behind Internship hunting in tech: What's Actually Changed",
-      "media_id": "18104712449086892",
-      "posted_at": "2026-12-15T17:19:07Z",
-      "type": "reel"
-    },
-    {
-      "idx": 301,
-      "title": "What Is Public key encryption — Explained Twice (Beginner + Technical)",
-      "media_id": "17981204361149720",
-      "posted_at": "2026-12-16T06:19:16Z",
-      "type": "reel"
-    },
-    {
-      "idx": 253,
-      "title": "Waterfall vs Agile: 2005 vs Today",
-      "media_id": "18128624018513948",
-      "posted_at": "2026-12-20T06:18:09Z",
-      "type": "reel"
-    },
-    {
-      "idx": 268,
-      "title": "Web accessibility (WCAG): Myth vs Reality",
-      "media_id": "18115489643622518",
-      "posted_at": "2026-12-20T10:19:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 276,
-      "title": "Remote work IT support in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18149806396608376",
-      "posted_at": "2026-12-20T13:19:47Z",
-      "type": "reel"
-    },
-    {
-      "idx": 284,
-      "title": "Where Business intelligence tools Actually Shows Up in Real Tech Jobs",
-      "media_id": "17955668979369717",
-      "posted_at": "2026-12-20T17:18:30Z",
-      "type": "reel"
-    },
-    {
-      "idx": 292,
-      "title": "The Research Behind Natural language processing: What's Actually Changed",
-      "media_id": "18125121874970444",
-      "posted_at": "2026-12-20T19:20:11Z",
-      "type": "reel"
-    },
-    {
-      "idx": 307,
-      "title": "What Is Tech interviews and DSA prep — Explained Twice (Beginner + Technical)",
-      "media_id": "18039271082855054",
-      "posted_at": "2026-12-21T06:17:42Z",
-      "type": "reel"
-    },
-    {
-      "idx": 336,
-      "title": "Password managers: 2005 vs Today",
-      "media_id": "18126622475062678",
-      "posted_at": "2026-12-21T13:19:30Z",
-      "type": "reel"
-    },
-    {
-      "idx": 309,
-      "title": "Microservices architecture: Myth vs Reality",
-      "media_id": "18130026322934540",
-      "posted_at": "2026-12-21T19:17:57Z",
-      "type": "reel"
-    },
-    {
-      "idx": 317,
-      "title": "Web performance optimization in 5 Minutes: What You Actually Need to Know",
-      "media_id": "17923755138498174",
-      "posted_at": "2026-12-22T06:22:47Z",
-      "type": "reel"
-    },
-    {
-      "idx": 325,
-      "title": "Where OS evolution (Windows, Linux, macOS) Actually Shows Up in Real Tech Jobs",
-      "media_id": "18101946215442495",
-      "posted_at": "2026-12-22T10:17:52Z",
-      "type": "reel"
-    },
-    {
-      "idx": 333,
-      "title": "The Research Behind Data cleaning: What's Actually Changed",
-      "media_id": "18166224247498425",
-      "posted_at": "2026-12-22T14:20:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 306,
-      "title": "What Is Robotic process automation (RPA) — Explained Twice (Beginner + Technical)",
-      "media_id": "18004526903822835",
-      "posted_at": "2026-12-22T17:20:10Z",
-      "type": "reel"
-    },
-    {
-      "idx": 342,
-      "title": "Freelancing in tech: 2005 vs Today",
-      "media_id": "18137843876308619",
-      "posted_at": "2026-12-22T19:20:29Z",
-      "type": "reel"
-    },
-    {
-      "idx": 392,
-      "title": "SQL injection: Myth vs Reality",
-      "media_id": "18659415220045435",
-      "posted_at": "2026-12-23T06:19:21Z",
-      "type": "reel"
-    },
-    {
-      "idx": 358,
-      "title": "Monolithic architecture in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18112189196213626",
-      "posted_at": "2026-12-23T10:20:02Z",
-      "type": "reel"
-    },
-    {
-      "idx": 366,
-      "title": "Where CMS evolution (WordPress era) Actually Shows Up in Real Tech Jobs",
-      "media_id": "18201887902392698",
-      "posted_at": "2026-12-23T13:18:50Z",
-      "type": "reel"
-    },
-    {
-      "idx": 374,
-      "title": "The Research Behind Server administration: What's Actually Changed",
-      "media_id": "18147526273740380",
-      "posted_at": "2026-12-23T17:23:25Z",
-      "type": "reel"
-    },
-    {
-      "idx": 347,
-      "title": "What Is Statistics fundamentals for data work — Explained Twice (Beginner + Technical)",
-      "media_id": "18091909565718910",
-      "posted_at": "2026-12-23T19:19:16Z",
-      "type": "reel"
-    },
-    {
-      "idx": 341,
-      "title": "AI ethics and bias: 2005 vs Today",
-      "media_id": "17880489363588135",
-      "posted_at": "2026-12-24T06:19:29Z",
-      "type": "reel"
-    },
-    {
-      "idx": 398,
-      "title": "Remote tech jobs: Myth vs Reality",
-      "media_id": "18117993359154980",
-      "posted_at": "2026-12-24T10:19:09Z",
-      "type": "reel"
-    },
-    {
-      "idx": 441,
-      "title": "Cross-site scripting (XSS) in 5 Minutes: What You Actually Need to Know",
-      "media_id": "18114842261362999",
-      "posted_at": "2026-12-24T13:20:23Z",
-      "type": "reel"
-    },
-    {
-      "idx": 407,
-      "title": "Where DevOps and CI/CD pipelines Actually Shows Up in Real Tech Jobs",
-      "media_id": "18347510557302325",
-      "posted_at": "2026-12-24T17:19:08Z",
-      "type": "reel"
-    },
-    {
-      "idx": 415,
-      "title": "The Research Behind Headless CMS: What's Actually Changed",
-      "media_id": "18448869331194930",
-      "posted_at": "2026-12-24T19:20:28Z",
-      "type": "reel"
-    },
-    {
-      "idx": 388,
-      "title": "What Is Load balancing — Explained Twice (Beginner + Technical)",
-      "media_id": "18111914537576626",
-      "posted_at": "2026-12-25T06:19:17Z",
-      "type": "reel"
-    },
-    {
-      "idx": 382,
-      "title": "Predictive analytics: 2005 vs Today",
-      "media_id": "18194417914418276",
-      "posted_at": "2026-12-25T10:18:00Z",
-      "type": "reel"
-    },
-    {
-      "idx": 397,
-      "title": "AI in cybersecurity: Myth vs Reality",
-      "media_id": "17901476574615426",
-      "posted_at": "2026-12-25T13:17:40Z",
-      "type": "reel"
-    },
-    {
-      "idx": 447,
-      "title": "Tech conferences and communities in 5 Minutes: What You Actually Need to Know",
-      "media_id": "17922977472542898",
-      "posted_at": "2026-12-25T17:18:20Z",
-      "type": "reel"
-    },
-    {
-      "idx": 490,
-      "title": "Where DDoS attacks Actually Shows Up in Real Tech Jobs",
-      "media_id": "18126772538472034",
-      "posted_at": "2026-12-25T19:18:21Z",
-      "type": "reel"
-    },
-    {
-      "idx": 456,
-      "title": "The Research Behind Code review culture: What's Actually Changed",
-      "media_id": "17971495329221571",
-      "posted_at": "2026-12-26T06:17:56Z",
-      "type": "reel"
-    },
-    {
-      "idx": 429,
-      "title": "What Is Web hosting evolution (shared hosting to serverless) — Explained Twice (Beginner + Technical)",
-      "media_id": "18122124469816288",
-      "posted_at": "2026-12-26T10:19:14Z",
-      "type": "reel"
-    },
-    {
-      "idx": 423,
-      "title": "Backup and disaster recovery: 2005 vs Today",
-      "media_id": "18106210010534336",
-      "posted_at": "2026-12-26T13:18:28Z",
-      "type": "reel"
-    },
-    {
-      "idx": 438,
-      "title": "A/B testing: Myth vs Reality",
-      "media_id": "18119239496165680",
-      "posted_at": "2026-12-26T17:17:37Z",
-      "type": "reel"
-    },
-    {
-      "idx": null,
-      "slug": "v3-ocean-cable",
-      "title": "Your message didn't go to space",
-      "hook": "Your message didn't go to space.",
-      "topic": "submarine internet cables",
-      "seconds": 37.7,
-      "media_id": "18471821125184579",
-      "posted_at": "2026-12-27T13:14:42Z",
-      "type": "reel",
-      "format": "v3"
-    },
-    {
-      "idx": null,
-      "slug": "v3-deleted-photo",
-      "title": "You deleted that photo. It's still there.",
-      "hook": "You deleted that photo. It's still there.",
-      "topic": "what delete really does to a file",
-      "seconds": 37.9,
-      "media_id": "18178321816462574",
-      "posted_at": "2026-12-27T17:38:16Z",
-      "type": "reel",
-      "format": "v3"
-    },
-    {
-      "idx": null,
-      "slug": "v3-lava-lamps",
-      "title": "Part of the internet's lock is a wall of lava lamps",
-      "hook": "Part of the internet's lock is a wall of lava lamps.",
-      "topic": "Cloudflare LavaRand lava lamp randomness",
-      "seconds": 36.9,
-      "media_id": "17999866845114945",
-      "posted_at": "2026-12-27T19:31:28Z",
-      "type": "reel",
-      "format": "v3"
-    },
-    {
-      "idx": null,
-      "slug": "v3-tap-to-pay",
-      "title": "When you tap to pay, a race starts",
-      "hook": "When you tap to pay, a race starts.",
-      "topic": "contactless payments: one-time codes, 4 cm NFC, Visa network",
-      "seconds": 37.7,
-      "media_id": "18110263277535939",
-      "posted_at": "2026-12-28T06:36:48Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "warm"
-    },
-    {
-      "idx": null,
-      "slug": "v3-gps-clocks",
-      "title": "Your phone finds you with clocks, not maps",
-      "hook": "Your phone finds you with clocks, not maps.",
-      "topic": "GPS satellite clocks and relativity (38 microseconds a day)",
-      "seconds": 39.8,
-      "media_id": "17962552107282171",
-      "posted_at": "2026-12-28T10:46:10Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "day"
-    },
-    {
-      "idx": null,
-      "slug": "v3-qr-repair",
-      "title": "A QR code carries its own repair kit",
-      "hook": "Tear a corner off this QR code, and it still scans.",
-      "topic": "QR error correction (Reed-Solomon, 7/15/25/30%, Denso Wave 1994, ISO/IEC 2000)",
-      "seconds": 38.2,
-      "media_id": "18069865058549580",
-      "posted_at": "2026-12-28T13:38:17Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "mint"
-    },
-    {
-      "idx": null,
-      "slug": "v3-password-hash",
-      "title": "Websites don't store your password",
-      "hook": "Websites don't store your password.",
-      "topic": "password hashing, salt, LinkedIn 2012 unsalted SHA-1 breach (6.5M first reported, 117M later)",
-      "seconds": 38.5,
-      "media_id": "18448833640196772",
-      "posted_at": "2026-12-28T17:31:21Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "violet"
-    },
-    {
-      "idx": null,
-      "slug": "v3-moth-bug",
-      "title": "The first computer bug had wings",
-      "hook": "The first computer bug had wings.",
-      "topic": "Harvard Mark II moth, 9 Sept 1947, logbook note, Edison 1878 use of 'bug', Hopper popularised it",
-      "seconds": 36.4,
-      "media_id": "18100981622679794",
-      "posted_at": "2026-12-28T19:36:11Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "dusk"
-    },
-    {
-      "idx": null,
-      "slug": "v3-crowdstrike",
-      "title": "One security update grounded planes around the world",
-      "hook": "A security update grounded planes around the world.",
-      "topic": "CrowdStrike outage 19 Jul 2024: channel file 291, 8.5M Windows devices, 79 min fix, manual repair, $5.4B Fortune 500 insurer estimate, Delta ~$500M",
-      "seconds": 38.8,
-      "media_id": "18130546337006833",
-      "posted_at": "2026-12-29T13:30:15Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "teal",
-      "opening_move": 8.2
-    },
-    {
-      "idx": null,
-      "slug": "v3-contactless-card",
-      "title": "Your bank card has no battery.",
-      "hook": "Your bank card has no battery.",
-      "topic": "contactless card powered by the reader's field: coil, 13.56 MHz, about 10 cm range, LED cards shown at Trustech Paris 1-3 Dec 2026 (one to three LEDs, no battery)",
-      "seconds": 37.9,
-      "media_id": "18100702169162114",
-      "posted_at": "2026-12-30T06:50:11Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "warm",
-      "opening_move": 9.5
-    },
-    {
-      "idx": null,
-      "slug": "v3-touchscreen",
-      "title": "Your touchscreen doesn't feel you press",
-      "hook": "Your touchscreen doesn't feel you press.",
-      "topic": "capacitive touchscreen: electrode grid, finger changes signal, body conducts, cloth gloves fail, water drop can trigger (MIT; FACTS.md)",
-      "seconds": 38.2,
-      "media_id": "18508074373107756",
-      "posted_at": "2026-12-30T10:49:12Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "day",
-      "opening_move": 8.0
-    },
-    {
-      "idx": null,
-      "slug": "v3-ariane-overflow",
-      "title": "A number too big for its box destroyed a rocket",
-      "hook": "A number too big for its box destroyed a rocket.",
-      "topic": "Ariane 5 flight 501, 4 Jun 1996: 64-bit value into 16-bit box (limit 32,767), code reused from Ariane 4, both guidance units halted, alignment function not needed after liftoff (FACTS.md; Arnold page, Wikipedia)",
-      "seconds": 39.6,
-      "media_id": "17972745753249182",
-      "posted_at": "2026-12-30T13:49:18Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "sunrise",
-      "opening_move": 11.1
-    },
-    {
-      "idx": null,
-      "slug": "v3-noise-cancel",
-      "title": "Your headphones fight noise with more noise",
-      "hook": "Your headphones fight noise with more noise.",
-      "topic": "active noise cancelling: mic hears noise, speaker plays flipped wave, cancels; best on steady low sounds, weak on bangs and speech; 1936 patent, Bose 1978 flight (Science Focus, FACTS.md)",
-      "seconds": 37.6,
-      "media_id": "18101746388674976",
-      "posted_at": "2026-12-30T17:47:27Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "violet",
-      "opening_move": 7.7
-    },
-    {
-      "idx": null,
-      "slug": "v3-mpesa",
-      "title": "M-Pesa wasn't built to send money",
-      "hook": "M-Pesa wasn't built to send money.",
-      "topic": "M-Pesa: planned as microfinance loans by phone, Thika prototype, recipients sent money hundreds of miles, rebuilt around transfer, SMS on basic phones, launched March 2007, 31.8M active Kenyan users 2019 (Vodafone, PMI; Safaricom page unreadable, banked-share figure left out)",
-      "seconds": 38.1,
-      "media_id": "18039619475880537",
-      "posted_at": "2026-12-30T19:39:37Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "dusk",
-      "opening_move": 9.0
-    },
-    {
-      "idx": null,
-      "slug": "v3-y2k",
-      "title": "A video shop's computer said a tape was 100 years overdue",
-      "hook": "In 2000, a video shop's computer called a tape a hundred years overdue.",
-      "topic": "Y2K: video shop 100 years overdue, over $91,000 late fee (Mental Floss); two-digit years; US fix cost at least $100B (TIME); 2038 problem 19 Jan 2038 03:14:07 UTC, clock jumps to Dec 1901 (Hackaday)",
-      "seconds": 28.8,
-      "media_id": "18032501414923922",
-      "posted_at": "2026-12-31T06:33:00Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "shop (blue video store, paper, night, cash)",
-      "opening_move": 15.6,
-      "test": "short"
-    },
-    {
-      "idx": null,
-      "slug": "v3-faceid",
-      "title": "Your phone just threw thousands of invisible dots at your face",
-      "hook": "Your phone just threw thousands of invisible dots at your face.",
-      "topic": "Face ID: thousands of invisible dots + infrared depth map, works in total darkness, checks eyes open, data stays on device, under 1 in 1,000,000 for a random person, higher for twins/siblings/under 13, passcode advice (Apple support page, CNBC, Macworld)",
-      "seconds": 23.17,
-      "media_id": "18045833354846229",
-      "posted_at": "2026-12-31T10:32:16Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "violet bedroom",
-      "opening_move": 8.8,
-      "test": "short"
-    },
-    {
-      "idx": null,
-      "slug": "v3-recaptcha",
-      "title": "You helped type out old books without knowing it",
-      "hook": "You helped type out old books without knowing it.",
-      "topic": "reCAPTCHA: control word + unknown scanned word, Carnegie Mellon, 440M words first year, 17,600 books, >99% accuracy, NYT archive back to 1851 (ScienceDaily, NPR; FACTS.md)",
-      "seconds": 24.7,
-      "media_id": "17929575996451330",
-      "posted_at": "2026-12-31T13:28:30Z",
-      "type": "reel",
-      "format": "v3",
-      "world": "mint library / warm / teal / day",
-      "opening_move": 10.3,
-      "test": "short"
-    },
-    {
-      "idx": null,
-      "slug": "v4-faceid",
-      "title": "Your iPhone just fired thousands of invisible dots at your face",
-      "hook": "Your iPhone just fired thousands of invisible dots at your face.",
-      "topic": "Face ID remake in the v4 style, approved by Abraham; same story as v3-faceid (Apple support page, CNBC, Macworld)",
-      "seconds": 22.2,
-      "media_id": "18118675433177611",
-      "posted_at": "2027-01-01T01:18:43Z",
-      "type": "reel",
-      "format": "v4",
-      "world": "bedroom at night, realistic people",
-      "test": "short"
-    },
-    {
-      "idx": null,
-      "slug": "v4-xz-backdoor",
-      "title": "Half a second stopped a huge hack",
-      "hook": "Half a second stopped a huge hack.",
-      "topic": "XZ Utils backdoor, March 2024 (Openwall, Wikipedia, InfoQ)",
-      "seconds": 23.8,
-      "media_id": "17983255830174749",
-      "posted_at": "2027-01-01T01:57:06Z",
-      "type": "reel",
-      "format": "v4",
-      "world": "red/teal server aisle, dark office, globe",
-      "test": "short"
-    },
-    {
-      "idx": null,
-      "slug": "v4-mood-test",
-      "title": "Facebook secretly tested people's moods",
-      "hook": "Facebook once tried to change people's moods. In secret.",
-      "topic": "Facebook emotional contagion experiment, January 2012 (PNAS 2014)",
-      "seconds": 28.5,
-      "media_id": "17953726497074853",
-      "posted_at": "2027-01-01T03:02:16Z",
-      "type": "reel",
-      "format": "v4",
-      "world": "cold blue feed light / New Year gold",
-      "voice": "pocket-michael",
-      "test": "true conspiracy + closing question"
-    },
-    {
-      "idx": null,
-      "slug": "v4-great-seal",
-      "title": "The gift that was listening",
-      "hook": "A group of children gave an ambassador a gift. It was listening.",
-      "topic": "The Great Seal bug, Moscow 1945-1952 (CIA, Cryptomuseum, UCL, NSA)",
-      "seconds": 109.4,
-      "media_id": "18124575490784228",
-      "posted_at": "2027-01-01T08:27:34Z",
-      "type": "reel",
-      "format": "v4",
-      "world": "1940s wood-panelled Moscow residence, blue snow outside",
-      "voice": "chatterbox-fenrir",
-      "test": "full story"
-    },
-    {
-      "idx": null,
-      "slug": "v4-dieselgate",
-      "title": "This car knew when it was being tested",
-      "hook": "This car knew when it was being tested. And only then, it behaved.",
-      "topic": "Volkswagen emissions test software",
-      "seconds": 108.7,
-      "media_id": "18189186184442390",
-      "posted_at": "2027-01-01T08:49:34Z",
-      "type": "reel",
-      "format": "v4",
-      "world": "dyno lab / dusk highway",
-      "voice": "chatterbox-fenrir",
-      "test": "full story"
-    },
-    {
-      "idx": null,
-      "slug": "v5-vizio",
-      "title": "Your TV was watching you",
-      "hook": "Your TV was watching you. And then it sold what it saw.",
-      "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
-      "seconds": 123.3,
-      "media_id": "18125083646104553",
-      "posted_at": "2027-01-01T14:30:46Z",
-      "type": "reel",
-      "format": "v5",
-      "world": "real stock clips + AI stills, living room at night",
-      "voice": "qwen3-story_b",
-      "test": "full story",
-      "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit; 5 views at 2.5 h, Abraham asked to delete and repost on 2 Jan (he deletes it in the app: the API cannot)"
-    },
-    {
-      "idx": null,
-      "slug": "v5-vizio",
-      "title": "Your TV was watching you",
-      "hook": "Your TV was watching you. And then it sold what it saw.",
-      "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
-      "seconds": 123.3,
-      "media_id": "18125964802758201",
-      "posted_at": "2027-01-02T06:15:25Z",
-      "type": "reel",
-      "format": "v5",
-      "world": "real stock clips + AI stills, living room at night",
-      "voice": "qwen3-story_b",
-      "test": "full story",
-      "opening": "other",
-      "note": "REPOST of 18125083646104553 (deleted by Abraham in the app; absent from get_data on 2 Jan). First post of Lagos 2 Jan."
-    },
-    {
-      "idx": null,
-      "slug": "v5-batterygate",
-      "title": "Apple slowed your old iPhone and didn't tell you",
-      "hook": "Your old iPhone didn't just get slow. Apple slowed it down. And didn't tell you.",
-      "topic": "Apple iPhone slowdown, iOS 10.2.1 (Geekbench 2017, Apple letter 2017, France DGCCRF 2020, US settlements 2020)",
-      "seconds": 135.9,
-      "media_id": "18108239492553452",
-      "posted_at": "2027-01-02T10:14:35Z",
-      "type": "reel",
-      "format": "v5",
-      "test": "full story",
-      "opening": "other",
-      "note": "Posted from ready; second post of Lagos 2 Jan."
-    },
-    {
-      "idx": null,
-      "slug": "v5-cuckoo",
-      "title": "75 cents led to a KGB hacker",
-      "hook": "A computer bill was off by seventy five cents. It led to a spy selling secrets to the KGB.",
-      "topic": "Cliff Stoll and the 75-cent error, Berkeley 1986, Markus Hess and the KGB (AP/Deseret 1989, Harvard Crimson 1989, California magazine 2016, Wikipedia)",
-      "seconds": 151.2,
-      "media_id": "17927830419531326",
-      "posted_at": "2027-01-02T13:15:07Z",
-      "type": "reel",
-      "format": "v5",
-      "test": "full story",
-      "opening": "other"
-    }
-  ],
-  "failures": [
-    {
-      "time": "2026-12-29T06:18:01Z",
-      "step": "5 fact check (contactless card idea)",
-      "error": "WebFetch/web-fetch agent refused every page (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned titles only. No facts confirmed, so no video made."
-    },
-    {
-      "time": "2026-12-29T10:30:00Z",
-      "step": "5 fact check (contactless induction idea)",
-      "error": "Page reading refused again (PROVENANCE_REQUIRED, permission prompt unanswered) for Wikipedia; only TDK page read, confirming no battery, reader field induces current, Faraday 1831. Frequency, range and power figures unconfirmed, so no video made."
-    },
-    {
-      "time": "2026-12-29T17:20:00Z",
-      "step": "5 fact check (contactless card idea)",
-      "error": "web-fetch agent refused Wikipedia pages (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned only patent PDF titles. No facts confirmed, so no video made."
-    },
-    {
-      "time": "2026-12-29T20:20:00Z",
-      "step": "5 fact check (contactless induction idea)",
-      "error": "web-fetch agent refused Wikipedia pages again (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned only patent PDF titles. No facts confirmed, so no video made."
-    },
-    {
-      "time": "2026-12-31T17:27:01Z",
-      "step": "7 quality gate (xz-backdoor, v4)",
-      "error": "Built script, cast and 10 new 3D shots (tools/v4/xz-backdoor.js/html, scripts/v4-xz-backdoor.*). Facts confirmed at Openwall and InfoQ. Stills judged mid: toy-like conveyor shot (laptops unreadable, flat blocks), plain brown desk in shots 1 and 9, crude door, rack/calendar framing only fair. Below v4-faceid, so not rendered or posted. To resume: fix the conveyor shot (L6) and door model, rerun voice.py for the tl file, then film.py render. IDEAS.md XZ idea left unticked."
-    },
-    {
-      "time": "2026-12-31T20:35:00Z",
-      "step": "7 quality gate (xz-backdoor, v4, second try)",
-      "error": "Reran voice (20.3 s, clarity ok) and rebuilt; stills still fail: frame 1 is a near-empty brown desk with the stopwatch cut off at the top, door model is a flat orange slab, conveyor shot (17-18 s) is toy-like with the red package cut off, length 20 s is under the 22-27 s test. Not rendered or posted. To resume: rebuild shots 1, 8 and the door in tools/v4/xz-backdoor.js, add ~3 s of script, rerun voice.py, then film.py render. Consider taking the webcam coffee-pot idea instead."
-    },
-    {
-      "time": "2027-01-01T07:10:00Z",
-      "step": "7b escalation (v4-dieselgate)",
-      "error": "Facts (FACTS.md), 263-word script, cast done; Chatterbox voice running in /tmp/w (slow, ~10 min per line). Scene foundation in tools/v4/parts/dg1.js (shots 0-1 only) judged toy-like: blocky car, no visible hose/smoke. tools/v4/tl_dieselgate.js is a FAKE estimated timeline until voice3 overwrites it. Handed to an opus sub-agent."
-    }
-  ],
-  "ready": [],
-  "in_progress": []
+ "next": 446,
+ "posted": [
+  {
+   "idx": 98,
+   "title": "Phishing attacks: Myth vs Reality",
+   "media_id": "18108402056569673",
+   "posted_at": "2026-11-20T20:11:00Z"
+  },
+  {
+   "idx": 0,
+   "title": "Firewalls: 2005 vs Today",
+   "media_id": "18142291159725243",
+   "posted_at": "2026-11-20T20:42:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 1,
+   "title": "Git and version control: 2005 vs Today",
+   "media_id": "18179879080445689",
+   "posted_at": "2026-11-21T06:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 2,
+   "title": "HTML and CSS evolution: 2005 vs Today",
+   "media_id": "17869101846675693",
+   "posted_at": "2026-11-21T10:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 3,
+   "title": "Networking basics (TCP/IP): 2005 vs Today",
+   "media_id": "17945215416099443",
+   "posted_at": "2026-11-21T13:15:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 4,
+   "title": "Relational databases and SQL: 2005 vs Today",
+   "media_id": "17997626712062071",
+   "posted_at": "2026-11-21T19:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 5,
+   "title": "Machine learning basics: 2005 vs Today",
+   "media_id": "17998174292841477",
+   "posted_at": "2026-11-22T06:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 6,
+   "title": "CS degree vs bootcamp: 2005 vs Today",
+   "media_id": "18124041658740102",
+   "posted_at": "2026-11-22T10:16:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 7,
+   "title": "What Is Firewalls — Explained Twice (Beginner + Technical)",
+   "media_id": "17914837041580212",
+   "posted_at": "2026-11-22T13:13:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 8,
+   "title": "What Is Git? Explained Twice",
+   "media_id": "18167456170494274",
+   "posted_at": "2026-11-22T17:14:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 9,
+   "title": "What Is HTML and CSS? Explained Twice",
+   "media_id": "18105217574544365",
+   "posted_at": "2026-11-22T19:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 10,
+   "title": "What Is TCP/IP? Explained Twice",
+   "media_id": "18043356191839847",
+   "posted_at": "2026-11-23T06:13:56Z",
+   "type": "reel"
+  },
+  {
+   "idx": 11,
+   "title": "What Is a Relational Database? Explained Twice",
+   "media_id": "18198047137399637",
+   "posted_at": "2026-11-23T10:15:01Z",
+   "type": "reel"
+  },
+  {
+   "idx": 12,
+   "title": "What Is Machine Learning? Explained Twice",
+   "media_id": "18003141813031342",
+   "posted_at": "2026-11-23T13:14:19Z",
+   "type": "reel"
+  },
+  {
+   "idx": 13,
+   "title": "CS Degree vs Bootcamp: Explained Twice",
+   "media_id": "18172762414477839",
+   "posted_at": "2026-11-23T17:14:39Z",
+   "type": "reel"
+  },
+  {
+   "idx": 14,
+   "title": "Firewalls: Myth vs Reality",
+   "media_id": "18099872456128029",
+   "posted_at": "2026-11-23T19:15:18Z",
+   "type": "reel"
+  },
+  {
+   "idx": 15,
+   "title": "Git and version control: Myth vs Reality",
+   "media_id": "18496380145109518",
+   "posted_at": "2026-11-24T06:14:18Z",
+   "type": "reel"
+  },
+  {
+   "idx": 16,
+   "title": "HTML and CSS evolution: Myth vs Reality",
+   "media_id": "18123025289285132",
+   "posted_at": "2026-11-24T10:14:20Z",
+   "type": "reel"
+  },
+  {
+   "idx": 17,
+   "title": "Networking basics (TCP/IP): Myth vs Reality",
+   "media_id": "18041146670847766",
+   "posted_at": "2026-11-24T17:14:18Z",
+   "type": "reel"
+  },
+  {
+   "idx": 18,
+   "title": "Relational databases and SQL: Myth vs Reality",
+   "media_id": "18193133950414083",
+   "posted_at": "2026-11-25T06:14:33Z",
+   "type": "reel"
+  },
+  {
+   "idx": 19,
+   "title": "Machine learning basics: Myth vs Reality",
+   "media_id": "18645308344046829",
+   "posted_at": "2026-11-25T10:14:38Z",
+   "type": "reel"
+  },
+  {
+   "idx": 20,
+   "title": "CS degree vs bootcamp: Myth vs Reality",
+   "media_id": "17956122033046982",
+   "posted_at": "2026-11-25T13:14:57Z",
+   "type": "reel"
+  },
+  {
+   "idx": 21,
+   "title": "Firewalls in 5 Minutes: What You Actually Need to Know",
+   "media_id": "17982605063922715",
+   "posted_at": "2026-11-25T17:13:55Z",
+   "type": "reel"
+  },
+  {
+   "idx": 22,
+   "title": "Git and version control in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18122179424060162",
+   "posted_at": "2026-11-25T19:15:11Z",
+   "type": "reel"
+  },
+  {
+   "idx": 23,
+   "title": "HTML and CSS evolution in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18577142503078237",
+   "posted_at": "2026-11-29T06:14:44Z",
+   "type": "reel"
+  },
+  {
+   "idx": 24,
+   "title": "Networking basics (TCP/IP) in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18102073286208173",
+   "posted_at": "2026-11-29T10:13:54Z",
+   "type": "reel"
+  },
+  {
+   "idx": 25,
+   "title": "Relational databases and SQL in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18127812520936152",
+   "posted_at": "2026-11-29T13:14:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 26,
+   "title": "Machine learning basics in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18126181957993596",
+   "posted_at": "2026-11-29T17:13:42Z",
+   "type": "reel"
+  },
+  {
+   "idx": 27,
+   "title": "CS degree vs bootcamp in 5 Minutes: What You Actually Need to Know",
+   "media_id": "17949857052086253",
+   "posted_at": "2026-11-29T19:13:39Z",
+   "type": "reel"
+  },
+  {
+   "idx": 28,
+   "title": "Where Firewalls Actually Show Up in Real Tech Jobs",
+   "media_id": "18106991642412148",
+   "posted_at": "2026-11-30T06:14:33Z",
+   "type": "reel"
+  },
+  {
+   "idx": 29,
+   "title": "Where Git Actually Shows Up in Real Tech Jobs",
+   "media_id": "17921634573548767",
+   "posted_at": "2026-11-30T10:15:47Z",
+   "type": "reel"
+  },
+  {
+   "idx": 30,
+   "title": "Where HTML and CSS evolution Actually Shows Up in Real Tech Jobs",
+   "media_id": "18114131165246418",
+   "posted_at": "2026-11-30T13:14:31Z",
+   "type": "reel"
+  },
+  {
+   "idx": 31,
+   "title": "Where Networking Basics (TCP/IP) Shows Up in Real Tech Jobs",
+   "media_id": "18103661657405473",
+   "posted_at": "2026-11-30T17:14:44Z",
+   "type": "reel"
+  },
+  {
+   "idx": 32,
+   "title": "Where SQL Shows Up in Real Tech Jobs",
+   "media_id": "18659557666018902",
+   "posted_at": "2026-11-30T19:14:12Z",
+   "type": "reel"
+  },
+  {
+   "idx": 33,
+   "title": "Where Machine Learning Basics Actually Shows Up in Real Tech Jobs",
+   "media_id": "18118580429028087",
+   "posted_at": "2026-12-01T06:14:51Z",
+   "type": "reel"
+  },
+  {
+   "idx": 34,
+   "title": "Where CS Degree vs Bootcamp Shows Up in Real Tech Jobs",
+   "media_id": "18121717538046263",
+   "posted_at": "2026-12-01T10:14:52Z",
+   "type": "reel"
+  },
+  {
+   "idx": 35,
+   "title": "The Research Behind Firewalls: What's Actually Changed",
+   "media_id": "17998129314028996",
+   "posted_at": "2026-12-01T13:14:46Z",
+   "type": "reel"
+  },
+  {
+   "idx": 36,
+   "title": "The Research Behind Git: What's Actually Changed",
+   "media_id": "18091254911705587",
+   "posted_at": "2026-12-01T17:14:55Z",
+   "type": "reel"
+  },
+  {
+   "idx": 37,
+   "title": "The Research Behind HTML and CSS evolution: What's Actually Changed",
+   "media_id": "18120208223101271",
+   "posted_at": "2026-12-01T19:14:14Z",
+   "type": "reel"
+  },
+  {
+   "idx": 38,
+   "title": "The Research Behind TCP/IP: What's Actually Changed",
+   "media_id": "17935603020162803",
+   "posted_at": "2026-12-02T06:14:52Z",
+   "type": "reel"
+  },
+  {
+   "idx": 39,
+   "title": "The Research Behind Relational Databases and SQL: What's Actually Changed",
+   "media_id": "17918617011593120",
+   "posted_at": "2026-12-02T10:14:51Z",
+   "type": "reel"
+  },
+  {
+   "idx": 40,
+   "title": "The Research Behind Machine learning basics: What's Actually Changed",
+   "media_id": "17989141101102560",
+   "posted_at": "2026-12-02T13:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 41,
+   "title": "The Research Behind CS degree vs bootcamp: What's Actually Changed",
+   "media_id": "18035508539879145",
+   "posted_at": "2026-12-02T17:14:57Z",
+   "type": "reel"
+  },
+  {
+   "idx": 42,
+   "title": "Antivirus software: 2005 vs Today",
+   "media_id": "18104776631553124",
+   "posted_at": "2026-12-02T19:14:36Z",
+   "type": "reel"
+  },
+  {
+   "idx": 43,
+   "title": "Object-oriented programming: 2005 vs Today",
+   "media_id": "18070440596528935",
+   "posted_at": "2026-12-03T06:14:29Z",
+   "type": "reel"
+  },
+  {
+   "idx": 44,
+   "title": "JavaScript frameworks: 2005 vs Today",
+   "media_id": "18145244728627005",
+   "posted_at": "2026-12-03T10:14:49Z",
+   "type": "reel"
+  },
+  {
+   "idx": 45,
+   "title": "DNS: 2005 vs Today",
+   "media_id": "18110277275531069",
+   "posted_at": "2026-12-03T13:14:35Z",
+   "type": "reel"
+  },
+  {
+   "idx": 46,
+   "title": "NoSQL databases: 2005 vs Today",
+   "media_id": "18003995586018940",
+   "posted_at": "2026-12-03T17:14:56Z",
+   "type": "reel"
+  },
+  {
+   "idx": 47,
+   "title": "Deep learning and neural networks: 2005 vs Today",
+   "media_id": "17918756709373948",
+   "posted_at": "2026-12-03T19:15:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 48,
+   "title": "Self-taught programming paths: 2005 vs Today",
+   "media_id": "18131865085982634",
+   "posted_at": "2026-12-04T06:15:13Z",
+   "type": "reel"
+  },
+  {
+   "idx": 49,
+   "title": "What Is Antivirus? Explained Twice",
+   "media_id": "17997519114023969",
+   "posted_at": "2026-12-04T10:14:16Z",
+   "type": "reel"
+  },
+  {
+   "idx": 50,
+   "title": "What Is Object-oriented programming — Explained Twice (Beginner + Technical)",
+   "media_id": "17974440489191594",
+   "posted_at": "2026-12-04T13:14:52Z",
+   "type": "reel"
+  },
+  {
+   "idx": 51,
+   "title": "What Is JavaScript framework history (jQuery to React) — Explained Twice (Beginner + Technical)",
+   "media_id": "18140727344497327",
+   "posted_at": "2026-12-06T21:13:44Z",
+   "type": "reel"
+  },
+  {
+   "idx": 52,
+   "title": "What Is DNS — Explained Twice (Beginner + Technical)",
+   "media_id": "18648406177009167",
+   "posted_at": "2026-12-07T06:18:38Z",
+   "type": "reel"
+  },
+  {
+   "idx": 53,
+   "title": "What Is NoSQL databases — Explained Twice (Beginner + Technical)",
+   "media_id": "18142820131710965",
+   "posted_at": "2026-12-07T10:19:42Z",
+   "type": "reel"
+  },
+  {
+   "idx": 54,
+   "title": "What Is Deep learning and neural networks — Explained Twice (Beginner + Technical)",
+   "media_id": "17960162259326408",
+   "posted_at": "2026-12-07T13:19:49Z",
+   "type": "reel"
+  },
+  {
+   "idx": 90,
+   "title": "Reading technical papers: 2005 vs Today",
+   "media_id": "18100867811445325",
+   "posted_at": "2026-12-07T17:19:47Z",
+   "type": "reel"
+  },
+  {
+   "idx": 140,
+   "title": "Ransomware: Myth vs Reality",
+   "media_id": "18123621077087814",
+   "posted_at": "2026-12-07T19:18:52Z",
+   "type": "reel"
+  },
+  {
+   "idx": 106,
+   "title": "Functional programming in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18067550738552749",
+   "posted_at": "2026-12-08T06:16:48Z",
+   "type": "reel"
+  },
+  {
+   "idx": 114,
+   "title": "Where Responsive design Actually Shows Up in Real Tech Jobs",
+   "media_id": "17879494875586962",
+   "posted_at": "2026-12-08T13:20:21Z",
+   "type": "reel"
+  },
+  {
+   "idx": 122,
+   "title": "The Research Behind Virtualization: What's Actually Changed",
+   "media_id": "18125645255319483",
+   "posted_at": "2026-12-08T17:24:05Z",
+   "type": "reel"
+  },
+  {
+   "idx": 95,
+   "title": "What Is Data warehousing — Explained Twice (Beginner + Technical)",
+   "media_id": "18133501913492315",
+   "posted_at": "2026-12-08T19:18:28Z",
+   "type": "reel"
+  },
+  {
+   "idx": 89,
+   "title": "Large language models (LLMs): 2005 vs Today",
+   "media_id": "17999294619080516",
+   "posted_at": "2026-12-09T06:18:36Z",
+   "type": "reel"
+  },
+  {
+   "idx": 146,
+   "title": "Tech certifications (CompTIA, AWS, etc.): Myth vs Reality",
+   "media_id": "18138122566794809",
+   "posted_at": "2026-12-09T10:19:54Z",
+   "type": "reel"
+  },
+  {
+   "idx": 189,
+   "title": "Zero-day exploits in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18082106366443210",
+   "posted_at": "2026-12-09T13:17:51Z",
+   "type": "reel"
+  },
+  {
+   "idx": 155,
+   "title": "Where Design patterns Actually Shows Up in Real Tech Jobs",
+   "media_id": "17992823384908182",
+   "posted_at": "2026-12-09T17:20:50Z",
+   "type": "reel"
+  },
+  {
+   "idx": 163,
+   "title": "The Research Behind Progressive Web Apps: What's Actually Changed",
+   "media_id": "18082453115758913",
+   "posted_at": "2026-12-09T19:20:38Z",
+   "type": "reel"
+  },
+  {
+   "idx": 136,
+   "title": "What Is Cloud computing (IaaS/PaaS/SaaS) — Explained Twice (Beginner + Technical)",
+   "media_id": "18022236575747705",
+   "posted_at": "2026-12-10T06:18:12Z",
+   "type": "reel"
+  },
+  {
+   "idx": 130,
+   "title": "Big data (Hadoop/Spark): 2005 vs Today",
+   "media_id": "18119812127581409",
+   "posted_at": "2026-12-10T10:19:43Z",
+   "type": "reel"
+  },
+  {
+   "idx": 145,
+   "title": "Prompt engineering: Myth vs Reality",
+   "media_id": "18116672804272822",
+   "posted_at": "2026-12-11T06:19:55Z",
+   "type": "reel"
+  },
+  {
+   "idx": 195,
+   "title": "Building a developer portfolio in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18149315056595567",
+   "posted_at": "2026-12-11T10:17:32Z",
+   "type": "reel"
+  },
+  {
+   "idx": 238,
+   "title": "Where Multi-factor authentication Actually Shows Up in Real Tech Jobs",
+   "media_id": "18404034646162944",
+   "posted_at": "2026-12-11T17:19:14Z",
+   "type": "reel"
+  },
+  {
+   "idx": 204,
+   "title": "The Research Behind Unit testing and TDD: What's Actually Changed",
+   "media_id": "17909627385683626",
+   "posted_at": "2026-12-12T06:18:47Z",
+   "type": "reel"
+  },
+  {
+   "idx": 177,
+   "title": "What Is Static site generators — Explained Twice (Beginner + Technical)",
+   "media_id": "18138307352506920",
+   "posted_at": "2026-12-13T06:19:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 171,
+   "title": "Data centers: 2005 vs Today",
+   "media_id": "18136938940808620",
+   "posted_at": "2026-12-13T10:19:01Z",
+   "type": "reel"
+  },
+  {
+   "idx": 186,
+   "title": "ETL pipelines: Myth vs Reality",
+   "media_id": "18130197167303084",
+   "posted_at": "2026-12-13T13:20:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 194,
+   "title": "Generative AI (images, video) in 5 Minutes: What You Actually Need to Know",
+   "media_id": "17894221635468624",
+   "posted_at": "2026-12-13T17:18:15Z",
+   "type": "reel"
+  },
+  {
+   "idx": 244,
+   "title": "Where Open source as a learning tool Actually Shows Up in Real Tech Jobs",
+   "media_id": "17978788578187002",
+   "posted_at": "2026-12-13T19:19:31Z",
+   "type": "reel"
+  },
+  {
+   "idx": 287,
+   "title": "The Research Behind VPNs: What's Actually Changed",
+   "media_id": "17946545331100199",
+   "posted_at": "2026-12-14T07:36:03Z",
+   "type": "reel"
+  },
+  {
+   "idx": 218,
+   "title": "What Is Agile and Scrum — Explained Twice (Beginner + Technical)",
+   "media_id": "17888197575526696",
+   "posted_at": "2026-12-14T10:19:39Z",
+   "type": "reel"
+  },
+  {
+   "idx": 212,
+   "title": "Server-side vs client-side rendering: 2005 vs Today",
+   "media_id": "18112285451629486",
+   "posted_at": "2026-12-14T13:18:48Z",
+   "type": "reel"
+  },
+  {
+   "idx": 227,
+   "title": "Help desk and ticketing systems: Myth vs Reality",
+   "media_id": "18614823424068126",
+   "posted_at": "2026-12-14T17:19:25Z",
+   "type": "reel"
+  },
+  {
+   "idx": 235,
+   "title": "Data visualization in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18003468891045505",
+   "posted_at": "2026-12-14T19:20:15Z",
+   "type": "reel"
+  },
+  {
+   "idx": 243,
+   "title": "Where Computer vision Actually Shows Up in Real Tech Jobs",
+   "media_id": "18136661311761437",
+   "posted_at": "2026-12-15T06:19:42Z",
+   "type": "reel"
+  },
+  {
+   "idx": 293,
+   "title": "The Research Behind Internship hunting in tech: What's Actually Changed",
+   "media_id": "18104712449086892",
+   "posted_at": "2026-12-15T17:19:07Z",
+   "type": "reel"
+  },
+  {
+   "idx": 301,
+   "title": "What Is Public key encryption — Explained Twice (Beginner + Technical)",
+   "media_id": "17981204361149720",
+   "posted_at": "2026-12-16T06:19:16Z",
+   "type": "reel"
+  },
+  {
+   "idx": 253,
+   "title": "Waterfall vs Agile: 2005 vs Today",
+   "media_id": "18128624018513948",
+   "posted_at": "2026-12-20T06:18:09Z",
+   "type": "reel"
+  },
+  {
+   "idx": 268,
+   "title": "Web accessibility (WCAG): Myth vs Reality",
+   "media_id": "18115489643622518",
+   "posted_at": "2026-12-20T10:19:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 276,
+   "title": "Remote work IT support in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18149806396608376",
+   "posted_at": "2026-12-20T13:19:47Z",
+   "type": "reel"
+  },
+  {
+   "idx": 284,
+   "title": "Where Business intelligence tools Actually Shows Up in Real Tech Jobs",
+   "media_id": "17955668979369717",
+   "posted_at": "2026-12-20T17:18:30Z",
+   "type": "reel"
+  },
+  {
+   "idx": 292,
+   "title": "The Research Behind Natural language processing: What's Actually Changed",
+   "media_id": "18125121874970444",
+   "posted_at": "2026-12-20T19:20:11Z",
+   "type": "reel"
+  },
+  {
+   "idx": 307,
+   "title": "What Is Tech interviews and DSA prep — Explained Twice (Beginner + Technical)",
+   "media_id": "18039271082855054",
+   "posted_at": "2026-12-21T06:17:42Z",
+   "type": "reel"
+  },
+  {
+   "idx": 336,
+   "title": "Password managers: 2005 vs Today",
+   "media_id": "18126622475062678",
+   "posted_at": "2026-12-21T13:19:30Z",
+   "type": "reel"
+  },
+  {
+   "idx": 309,
+   "title": "Microservices architecture: Myth vs Reality",
+   "media_id": "18130026322934540",
+   "posted_at": "2026-12-21T19:17:57Z",
+   "type": "reel"
+  },
+  {
+   "idx": 317,
+   "title": "Web performance optimization in 5 Minutes: What You Actually Need to Know",
+   "media_id": "17923755138498174",
+   "posted_at": "2026-12-22T06:22:47Z",
+   "type": "reel"
+  },
+  {
+   "idx": 325,
+   "title": "Where OS evolution (Windows, Linux, macOS) Actually Shows Up in Real Tech Jobs",
+   "media_id": "18101946215442495",
+   "posted_at": "2026-12-22T10:17:52Z",
+   "type": "reel"
+  },
+  {
+   "idx": 333,
+   "title": "The Research Behind Data cleaning: What's Actually Changed",
+   "media_id": "18166224247498425",
+   "posted_at": "2026-12-22T14:20:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 306,
+   "title": "What Is Robotic process automation (RPA) — Explained Twice (Beginner + Technical)",
+   "media_id": "18004526903822835",
+   "posted_at": "2026-12-22T17:20:10Z",
+   "type": "reel"
+  },
+  {
+   "idx": 342,
+   "title": "Freelancing in tech: 2005 vs Today",
+   "media_id": "18137843876308619",
+   "posted_at": "2026-12-22T19:20:29Z",
+   "type": "reel"
+  },
+  {
+   "idx": 392,
+   "title": "SQL injection: Myth vs Reality",
+   "media_id": "18659415220045435",
+   "posted_at": "2026-12-23T06:19:21Z",
+   "type": "reel"
+  },
+  {
+   "idx": 358,
+   "title": "Monolithic architecture in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18112189196213626",
+   "posted_at": "2026-12-23T10:20:02Z",
+   "type": "reel"
+  },
+  {
+   "idx": 366,
+   "title": "Where CMS evolution (WordPress era) Actually Shows Up in Real Tech Jobs",
+   "media_id": "18201887902392698",
+   "posted_at": "2026-12-23T13:18:50Z",
+   "type": "reel"
+  },
+  {
+   "idx": 374,
+   "title": "The Research Behind Server administration: What's Actually Changed",
+   "media_id": "18147526273740380",
+   "posted_at": "2026-12-23T17:23:25Z",
+   "type": "reel"
+  },
+  {
+   "idx": 347,
+   "title": "What Is Statistics fundamentals for data work — Explained Twice (Beginner + Technical)",
+   "media_id": "18091909565718910",
+   "posted_at": "2026-12-23T19:19:16Z",
+   "type": "reel"
+  },
+  {
+   "idx": 341,
+   "title": "AI ethics and bias: 2005 vs Today",
+   "media_id": "17880489363588135",
+   "posted_at": "2026-12-24T06:19:29Z",
+   "type": "reel"
+  },
+  {
+   "idx": 398,
+   "title": "Remote tech jobs: Myth vs Reality",
+   "media_id": "18117993359154980",
+   "posted_at": "2026-12-24T10:19:09Z",
+   "type": "reel"
+  },
+  {
+   "idx": 441,
+   "title": "Cross-site scripting (XSS) in 5 Minutes: What You Actually Need to Know",
+   "media_id": "18114842261362999",
+   "posted_at": "2026-12-24T13:20:23Z",
+   "type": "reel"
+  },
+  {
+   "idx": 407,
+   "title": "Where DevOps and CI/CD pipelines Actually Shows Up in Real Tech Jobs",
+   "media_id": "18347510557302325",
+   "posted_at": "2026-12-24T17:19:08Z",
+   "type": "reel"
+  },
+  {
+   "idx": 415,
+   "title": "The Research Behind Headless CMS: What's Actually Changed",
+   "media_id": "18448869331194930",
+   "posted_at": "2026-12-24T19:20:28Z",
+   "type": "reel"
+  },
+  {
+   "idx": 388,
+   "title": "What Is Load balancing — Explained Twice (Beginner + Technical)",
+   "media_id": "18111914537576626",
+   "posted_at": "2026-12-25T06:19:17Z",
+   "type": "reel"
+  },
+  {
+   "idx": 382,
+   "title": "Predictive analytics: 2005 vs Today",
+   "media_id": "18194417914418276",
+   "posted_at": "2026-12-25T10:18:00Z",
+   "type": "reel"
+  },
+  {
+   "idx": 397,
+   "title": "AI in cybersecurity: Myth vs Reality",
+   "media_id": "17901476574615426",
+   "posted_at": "2026-12-25T13:17:40Z",
+   "type": "reel"
+  },
+  {
+   "idx": 447,
+   "title": "Tech conferences and communities in 5 Minutes: What You Actually Need to Know",
+   "media_id": "17922977472542898",
+   "posted_at": "2026-12-25T17:18:20Z",
+   "type": "reel"
+  },
+  {
+   "idx": 490,
+   "title": "Where DDoS attacks Actually Shows Up in Real Tech Jobs",
+   "media_id": "18126772538472034",
+   "posted_at": "2026-12-25T19:18:21Z",
+   "type": "reel"
+  },
+  {
+   "idx": 456,
+   "title": "The Research Behind Code review culture: What's Actually Changed",
+   "media_id": "17971495329221571",
+   "posted_at": "2026-12-26T06:17:56Z",
+   "type": "reel"
+  },
+  {
+   "idx": 429,
+   "title": "What Is Web hosting evolution (shared hosting to serverless) — Explained Twice (Beginner + Technical)",
+   "media_id": "18122124469816288",
+   "posted_at": "2026-12-26T10:19:14Z",
+   "type": "reel"
+  },
+  {
+   "idx": 423,
+   "title": "Backup and disaster recovery: 2005 vs Today",
+   "media_id": "18106210010534336",
+   "posted_at": "2026-12-26T13:18:28Z",
+   "type": "reel"
+  },
+  {
+   "idx": 438,
+   "title": "A/B testing: Myth vs Reality",
+   "media_id": "18119239496165680",
+   "posted_at": "2026-12-26T17:17:37Z",
+   "type": "reel"
+  },
+  {
+   "idx": null,
+   "slug": "v3-ocean-cable",
+   "title": "Your message didn't go to space",
+   "hook": "Your message didn't go to space.",
+   "topic": "submarine internet cables",
+   "seconds": 37.7,
+   "media_id": "18471821125184579",
+   "posted_at": "2026-12-27T13:14:42Z",
+   "type": "reel",
+   "format": "v3"
+  },
+  {
+   "idx": null,
+   "slug": "v3-deleted-photo",
+   "title": "You deleted that photo. It's still there.",
+   "hook": "You deleted that photo. It's still there.",
+   "topic": "what delete really does to a file",
+   "seconds": 37.9,
+   "media_id": "18178321816462574",
+   "posted_at": "2026-12-27T17:38:16Z",
+   "type": "reel",
+   "format": "v3"
+  },
+  {
+   "idx": null,
+   "slug": "v3-lava-lamps",
+   "title": "Part of the internet's lock is a wall of lava lamps",
+   "hook": "Part of the internet's lock is a wall of lava lamps.",
+   "topic": "Cloudflare LavaRand lava lamp randomness",
+   "seconds": 36.9,
+   "media_id": "17999866845114945",
+   "posted_at": "2026-12-27T19:31:28Z",
+   "type": "reel",
+   "format": "v3"
+  },
+  {
+   "idx": null,
+   "slug": "v3-tap-to-pay",
+   "title": "When you tap to pay, a race starts",
+   "hook": "When you tap to pay, a race starts.",
+   "topic": "contactless payments: one-time codes, 4 cm NFC, Visa network",
+   "seconds": 37.7,
+   "media_id": "18110263277535939",
+   "posted_at": "2026-12-28T06:36:48Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "warm"
+  },
+  {
+   "idx": null,
+   "slug": "v3-gps-clocks",
+   "title": "Your phone finds you with clocks, not maps",
+   "hook": "Your phone finds you with clocks, not maps.",
+   "topic": "GPS satellite clocks and relativity (38 microseconds a day)",
+   "seconds": 39.8,
+   "media_id": "17962552107282171",
+   "posted_at": "2026-12-28T10:46:10Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "day"
+  },
+  {
+   "idx": null,
+   "slug": "v3-qr-repair",
+   "title": "A QR code carries its own repair kit",
+   "hook": "Tear a corner off this QR code, and it still scans.",
+   "topic": "QR error correction (Reed-Solomon, 7/15/25/30%, Denso Wave 1994, ISO/IEC 2000)",
+   "seconds": 38.2,
+   "media_id": "18069865058549580",
+   "posted_at": "2026-12-28T13:38:17Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "mint"
+  },
+  {
+   "idx": null,
+   "slug": "v3-password-hash",
+   "title": "Websites don't store your password",
+   "hook": "Websites don't store your password.",
+   "topic": "password hashing, salt, LinkedIn 2012 unsalted SHA-1 breach (6.5M first reported, 117M later)",
+   "seconds": 38.5,
+   "media_id": "18448833640196772",
+   "posted_at": "2026-12-28T17:31:21Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "violet"
+  },
+  {
+   "idx": null,
+   "slug": "v3-moth-bug",
+   "title": "The first computer bug had wings",
+   "hook": "The first computer bug had wings.",
+   "topic": "Harvard Mark II moth, 9 Sept 1947, logbook note, Edison 1878 use of 'bug', Hopper popularised it",
+   "seconds": 36.4,
+   "media_id": "18100981622679794",
+   "posted_at": "2026-12-28T19:36:11Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "dusk"
+  },
+  {
+   "idx": null,
+   "slug": "v3-crowdstrike",
+   "title": "One security update grounded planes around the world",
+   "hook": "A security update grounded planes around the world.",
+   "topic": "CrowdStrike outage 19 Jul 2024: channel file 291, 8.5M Windows devices, 79 min fix, manual repair, $5.4B Fortune 500 insurer estimate, Delta ~$500M",
+   "seconds": 38.8,
+   "media_id": "18130546337006833",
+   "posted_at": "2026-12-29T13:30:15Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "teal",
+   "opening_move": 8.2
+  },
+  {
+   "idx": null,
+   "slug": "v3-contactless-card",
+   "title": "Your bank card has no battery.",
+   "hook": "Your bank card has no battery.",
+   "topic": "contactless card powered by the reader's field: coil, 13.56 MHz, about 10 cm range, LED cards shown at Trustech Paris 1-3 Dec 2026 (one to three LEDs, no battery)",
+   "seconds": 37.9,
+   "media_id": "18100702169162114",
+   "posted_at": "2026-12-30T06:50:11Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "warm",
+   "opening_move": 9.5
+  },
+  {
+   "idx": null,
+   "slug": "v3-touchscreen",
+   "title": "Your touchscreen doesn't feel you press",
+   "hook": "Your touchscreen doesn't feel you press.",
+   "topic": "capacitive touchscreen: electrode grid, finger changes signal, body conducts, cloth gloves fail, water drop can trigger (MIT; FACTS.md)",
+   "seconds": 38.2,
+   "media_id": "18508074373107756",
+   "posted_at": "2026-12-30T10:49:12Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "day",
+   "opening_move": 8.0
+  },
+  {
+   "idx": null,
+   "slug": "v3-ariane-overflow",
+   "title": "A number too big for its box destroyed a rocket",
+   "hook": "A number too big for its box destroyed a rocket.",
+   "topic": "Ariane 5 flight 501, 4 Jun 1996: 64-bit value into 16-bit box (limit 32,767), code reused from Ariane 4, both guidance units halted, alignment function not needed after liftoff (FACTS.md; Arnold page, Wikipedia)",
+   "seconds": 39.6,
+   "media_id": "17972745753249182",
+   "posted_at": "2026-12-30T13:49:18Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "sunrise",
+   "opening_move": 11.1
+  },
+  {
+   "idx": null,
+   "slug": "v3-noise-cancel",
+   "title": "Your headphones fight noise with more noise",
+   "hook": "Your headphones fight noise with more noise.",
+   "topic": "active noise cancelling: mic hears noise, speaker plays flipped wave, cancels; best on steady low sounds, weak on bangs and speech; 1936 patent, Bose 1978 flight (Science Focus, FACTS.md)",
+   "seconds": 37.6,
+   "media_id": "18101746388674976",
+   "posted_at": "2026-12-30T17:47:27Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "violet",
+   "opening_move": 7.7
+  },
+  {
+   "idx": null,
+   "slug": "v3-mpesa",
+   "title": "M-Pesa wasn't built to send money",
+   "hook": "M-Pesa wasn't built to send money.",
+   "topic": "M-Pesa: planned as microfinance loans by phone, Thika prototype, recipients sent money hundreds of miles, rebuilt around transfer, SMS on basic phones, launched March 2007, 31.8M active Kenyan users 2019 (Vodafone, PMI; Safaricom page unreadable, banked-share figure left out)",
+   "seconds": 38.1,
+   "media_id": "18039619475880537",
+   "posted_at": "2026-12-30T19:39:37Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "dusk",
+   "opening_move": 9.0
+  },
+  {
+   "idx": null,
+   "slug": "v3-y2k",
+   "title": "A video shop's computer said a tape was 100 years overdue",
+   "hook": "In 2000, a video shop's computer called a tape a hundred years overdue.",
+   "topic": "Y2K: video shop 100 years overdue, over $91,000 late fee (Mental Floss); two-digit years; US fix cost at least $100B (TIME); 2038 problem 19 Jan 2038 03:14:07 UTC, clock jumps to Dec 1901 (Hackaday)",
+   "seconds": 28.8,
+   "media_id": "18032501414923922",
+   "posted_at": "2026-12-31T06:33:00Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "shop (blue video store, paper, night, cash)",
+   "opening_move": 15.6,
+   "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v3-faceid",
+   "title": "Your phone just threw thousands of invisible dots at your face",
+   "hook": "Your phone just threw thousands of invisible dots at your face.",
+   "topic": "Face ID: thousands of invisible dots + infrared depth map, works in total darkness, checks eyes open, data stays on device, under 1 in 1,000,000 for a random person, higher for twins/siblings/under 13, passcode advice (Apple support page, CNBC, Macworld)",
+   "seconds": 23.17,
+   "media_id": "18045833354846229",
+   "posted_at": "2026-12-31T10:32:16Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "violet bedroom",
+   "opening_move": 8.8,
+   "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v3-recaptcha",
+   "title": "You helped type out old books without knowing it",
+   "hook": "You helped type out old books without knowing it.",
+   "topic": "reCAPTCHA: control word + unknown scanned word, Carnegie Mellon, 440M words first year, 17,600 books, >99% accuracy, NYT archive back to 1851 (ScienceDaily, NPR; FACTS.md)",
+   "seconds": 24.7,
+   "media_id": "17929575996451330",
+   "posted_at": "2026-12-31T13:28:30Z",
+   "type": "reel",
+   "format": "v3",
+   "world": "mint library / warm / teal / day",
+   "opening_move": 10.3,
+   "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-faceid",
+   "title": "Your iPhone just fired thousands of invisible dots at your face",
+   "hook": "Your iPhone just fired thousands of invisible dots at your face.",
+   "topic": "Face ID remake in the v4 style, approved by Abraham; same story as v3-faceid (Apple support page, CNBC, Macworld)",
+   "seconds": 22.2,
+   "media_id": "18118675433177611",
+   "posted_at": "2027-01-01T01:18:43Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "bedroom at night, realistic people",
+   "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-xz-backdoor",
+   "title": "Half a second stopped a huge hack",
+   "hook": "Half a second stopped a huge hack.",
+   "topic": "XZ Utils backdoor, March 2024 (Openwall, Wikipedia, InfoQ)",
+   "seconds": 23.8,
+   "media_id": "17983255830174749",
+   "posted_at": "2027-01-01T01:57:06Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "red/teal server aisle, dark office, globe",
+   "test": "short"
+  },
+  {
+   "idx": null,
+   "slug": "v4-mood-test",
+   "title": "Facebook secretly tested people's moods",
+   "hook": "Facebook once tried to change people's moods. In secret.",
+   "topic": "Facebook emotional contagion experiment, January 2012 (PNAS 2014)",
+   "seconds": 28.5,
+   "media_id": "17953726497074853",
+   "posted_at": "2027-01-01T03:02:16Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "cold blue feed light / New Year gold",
+   "voice": "pocket-michael",
+   "test": "true conspiracy + closing question"
+  },
+  {
+   "idx": null,
+   "slug": "v4-great-seal",
+   "title": "The gift that was listening",
+   "hook": "A group of children gave an ambassador a gift. It was listening.",
+   "topic": "The Great Seal bug, Moscow 1945-1952 (CIA, Cryptomuseum, UCL, NSA)",
+   "seconds": 109.4,
+   "media_id": "18124575490784228",
+   "posted_at": "2027-01-01T08:27:34Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "1940s wood-panelled Moscow residence, blue snow outside",
+   "voice": "chatterbox-fenrir",
+   "test": "full story"
+  },
+  {
+   "idx": null,
+   "slug": "v4-dieselgate",
+   "title": "This car knew when it was being tested",
+   "hook": "This car knew when it was being tested. And only then, it behaved.",
+   "topic": "Volkswagen emissions test software",
+   "seconds": 108.7,
+   "media_id": "18189186184442390",
+   "posted_at": "2027-01-01T08:49:34Z",
+   "type": "reel",
+   "format": "v4",
+   "world": "dyno lab / dusk highway",
+   "voice": "chatterbox-fenrir",
+   "test": "full story"
+  },
+  {
+   "idx": null,
+   "slug": "v5-vizio",
+   "title": "Your TV was watching you",
+   "hook": "Your TV was watching you. And then it sold what it saw.",
+   "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
+   "seconds": 123.3,
+   "media_id": "18125083646104553",
+   "posted_at": "2027-01-01T14:30:46Z",
+   "type": "reel",
+   "format": "v5",
+   "world": "real stock clips + AI stills, living room at night",
+   "voice": "qwen3-story_b",
+   "test": "full story",
+   "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit; 5 views at 2.5 h, Abraham asked to delete and repost on 2 Jan (he deletes it in the app: the API cannot)"
+  },
+  {
+   "idx": null,
+   "slug": "v5-vizio",
+   "title": "Your TV was watching you",
+   "hook": "Your TV was watching you. And then it sold what it saw.",
+   "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
+   "seconds": 123.3,
+   "media_id": "18125964802758201",
+   "posted_at": "2027-01-02T06:15:25Z",
+   "type": "reel",
+   "format": "v5",
+   "world": "real stock clips + AI stills, living room at night",
+   "voice": "qwen3-story_b",
+   "test": "full story",
+   "opening": "other",
+   "note": "REPOST of 18125083646104553 (deleted by Abraham in the app; absent from get_data on 2 Jan). First post of Lagos 2 Jan."
+  },
+  {
+   "idx": null,
+   "slug": "v5-batterygate",
+   "title": "Apple slowed your old iPhone and didn't tell you",
+   "hook": "Your old iPhone didn't just get slow. Apple slowed it down. And didn't tell you.",
+   "topic": "Apple iPhone slowdown, iOS 10.2.1 (Geekbench 2017, Apple letter 2017, France DGCCRF 2020, US settlements 2020)",
+   "seconds": 135.9,
+   "media_id": "18108239492553452",
+   "posted_at": "2027-01-02T10:14:35Z",
+   "type": "reel",
+   "format": "v5",
+   "test": "full story",
+   "opening": "other",
+   "note": "Posted from ready; second post of Lagos 2 Jan."
+  },
+  {
+   "idx": null,
+   "slug": "v5-cuckoo",
+   "title": "75 cents led to a KGB hacker",
+   "hook": "A computer bill was off by seventy five cents. It led to a spy selling secrets to the KGB.",
+   "topic": "Cliff Stoll and the 75-cent error, Berkeley 1986, Markus Hess and the KGB (AP/Deseret 1989, Harvard Crimson 1989, California magazine 2016, Wikipedia)",
+   "seconds": 151.2,
+   "media_id": "17927830419531326",
+   "posted_at": "2027-01-02T13:15:07Z",
+   "type": "reel",
+   "format": "v5",
+   "test": "full story",
+   "opening": "other"
+  }
+ ],
+ "failures": [
+  {
+   "time": "2026-12-29T06:18:01Z",
+   "step": "5 fact check (contactless card idea)",
+   "error": "WebFetch/web-fetch agent refused every page (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned titles only. No facts confirmed, so no video made."
+  },
+  {
+   "time": "2026-12-29T10:30:00Z",
+   "step": "5 fact check (contactless induction idea)",
+   "error": "Page reading refused again (PROVENANCE_REQUIRED, permission prompt unanswered) for Wikipedia; only TDK page read, confirming no battery, reader field induces current, Faraday 1831. Frequency, range and power figures unconfirmed, so no video made."
+  },
+  {
+   "time": "2026-12-29T17:20:00Z",
+   "step": "5 fact check (contactless card idea)",
+   "error": "web-fetch agent refused Wikipedia pages (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned only patent PDF titles. No facts confirmed, so no video made."
+  },
+  {
+   "time": "2026-12-29T20:20:00Z",
+   "step": "5 fact check (contactless induction idea)",
+   "error": "web-fetch agent refused Wikipedia pages again (PROVENANCE_REQUIRED, permission prompt unanswered); WebSearch returned only patent PDF titles. No facts confirmed, so no video made."
+  },
+  {
+   "time": "2026-12-31T17:27:01Z",
+   "step": "7 quality gate (xz-backdoor, v4)",
+   "error": "Built script, cast and 10 new 3D shots (tools/v4/xz-backdoor.js/html, scripts/v4-xz-backdoor.*). Facts confirmed at Openwall and InfoQ. Stills judged mid: toy-like conveyor shot (laptops unreadable, flat blocks), plain brown desk in shots 1 and 9, crude door, rack/calendar framing only fair. Below v4-faceid, so not rendered or posted. To resume: fix the conveyor shot (L6) and door model, rerun voice.py for the tl file, then film.py render. IDEAS.md XZ idea left unticked."
+  },
+  {
+   "time": "2026-12-31T20:35:00Z",
+   "step": "7 quality gate (xz-backdoor, v4, second try)",
+   "error": "Reran voice (20.3 s, clarity ok) and rebuilt; stills still fail: frame 1 is a near-empty brown desk with the stopwatch cut off at the top, door model is a flat orange slab, conveyor shot (17-18 s) is toy-like with the red package cut off, length 20 s is under the 22-27 s test. Not rendered or posted. To resume: rebuild shots 1, 8 and the door in tools/v4/xz-backdoor.js, add ~3 s of script, rerun voice.py, then film.py render. Consider taking the webcam coffee-pot idea instead."
+  },
+  {
+   "time": "2027-01-01T07:10:00Z",
+   "step": "7b escalation (v4-dieselgate)",
+   "error": "Facts (FACTS.md), 263-word script, cast done; Chatterbox voice running in /tmp/w (slow, ~10 min per line). Scene foundation in tools/v4/parts/dg1.js (shots 0-1 only) judged toy-like: blocky car, no visible hose/smoke. tools/v4/tl_dieselgate.js is a FAKE estimated timeline until voice3 overwrites it. Handed to an opus sub-agent."
+  }
+ ],
+ "ready": [],
+ "in_progress": [
+  {
+   "slug": "v5-newag",
+   "idea": "Trains that would not start after someone else repaired them (Newag)",
+   "started_at": "2027-01-02T17:15:00Z"
+  }
+ ]
 }
