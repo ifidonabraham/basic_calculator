@@ -1144,6 +1144,23 @@
       "voice": "qwen3-story_b",
       "test": "full story",
       "note": "6th post of Lagos 1 Jan: Abraham approved it in chat despite the daily limit; 5 views at 2.5 h, Abraham asked to delete and repost on 2 Jan (he deletes it in the app: the API cannot)"
+    },
+    {
+      "idx": null,
+      "slug": "v5-vizio",
+      "title": "Your TV was watching you",
+      "hook": "Your TV was watching you. And then it sold what it saw.",
+      "topic": "Vizio smart TV viewing data (FTC complaint 2017, PBS, Walmart 2024, UCL 2024)",
+      "seconds": 123.3,
+      "media_id": "18125964802758201",
+      "posted_at": "2027-01-02T06:15:25Z",
+      "type": "reel",
+      "format": "v5",
+      "world": "real stock clips + AI stills, living room at night",
+      "voice": "qwen3-story_b",
+      "test": "full story",
+      "opening": "other",
+      "note": "REPOST of 18125083646104553 (deleted by Abraham in the app; absent from get_data on 2 Jan). First post of Lagos 2 Jan."
     }
   ],
   "failures": [
@@ -1185,15 +1202,6 @@
   ],
   "ready": [
     {
-      "slug": "v5-vizio",
-      "file": "videos/v5-vizio.mp4",
-      "title": "Your TV was watching you",
-      "seconds": 123.3,
-      "thumb_offset": 25500,
-      "caption": "Your TV could tell what you were watching without a camera or a microphone.\n\nFrom 2014, Vizio TVs copied a few pixels from the screen, matched them to a library of shows and adverts, and the data was sold on. In the US government's 2017 case, people who bought one from August 2014 saw no notice on the screen at all. Vizio paid $2.2 million, admitted no wrongdoing and said it never linked the data to names.\n\nHave you ever checked your TV's settings for viewing data?\n\nReal stock clips and AI-made scenes. Sources: FTC complaint (2017), Walmart (2024), UCL (2024).\n\n#smarttv #dataprivacy #vizio",
-      "note": "REPOST, requested by Abraham on 2027-01-01. Post it as the FIRST post of Lagos 2 Jan, but ONLY if the first post (media 18125083646104553) is gone: check get_data instagram media_id for the last 3 days; if 18125083646104553 is still listed, do not post, leave this entry and send Abraham one PushNotification asking him to delete the old one in the Instagram app. After posting, add a new 'posted' entry with the new media id."
-    },
-    {
       "slug": "v5-batterygate",
       "file": "videos/v5-batterygate.mp4",
       "title": "Apple slowed your old iPhone and didn't tell you",
@@ -1220,11 +1228,5 @@
       "note": "Built 1 Jan while Lagos 1 Jan was already at 6 posts. Post after the v5-vizio and v5-batterygate entries above (same Lagos-date limit of 5). Passed the quality gate in the run that built it (contact sheet checked, words checked with a recogniser)."
     }
   ],
-  "in_progress": [
-    {
-      "slug": "v5-vizio",
-      "idea": "repost of v5-vizio from ready",
-      "started_at": "2027-01-02T06:13:37Z"
-    }
-  ]
+  "in_progress": []
 }
